@@ -1,0 +1,6 @@
+Original source: https://github.com/HUST-SLOW/SeaS
+Resolved source: https://github.com/HUST-SLOW/SeaS
+Imported upstream SHA: 4645d3bda982855388bfc46fd1ceebc66b48c3f7
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
