@@ -1,0 +1,6 @@
+Original source: https://github.com/HVision-NKU/OffSeg
+Resolved source: https://github.com/HVision-NKU/OffSeg
+Imported upstream SHA: a203f52fb66399517c49f5acda3aaf931804036e
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
