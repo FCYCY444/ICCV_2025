@@ -1,15 +1,10 @@
 # 仅保留来源的项目
 
-以下 **39** 个项目仅保留来源链接，未复制作者代码；各项具体原因列于表中。
+以下 **33** 个项目仅保留来源链接，未复制作者代码；各项具体原因列于表中。
 
 | 项目 | 原仓库 / 当前有效仓库 | 核查结果 |
 |---|---|---|
-| [yoloe](yoloe/SOURCE.md) | [THU-MIG/yoloe](https://github.com/THU-MIG/yoloe) | License at LICENSE is not an independently reviewed exact custom grant or a recognized standard redistribution grant. Source link only; manual review needed. |
 | [FDAM](FDAM/SOURCE.md) | [Linwei-Chen/FDAM](https://github.com/Linwei-Chen/FDAM) | No explicit root-level or selected-module license file was found at the specified commit. Redistribution not verified; source link only. |
-| [dfq-toolkit](dfq-toolkit/SOURCE.md) | [DFQ-Dojo/dfq-toolkit](https://github.com/DFQ-Dojo/dfq-toolkit) | License at LICENSE is not an independently reviewed exact custom grant or a recognized standard redistribution grant. Source link only; manual review needed. |
-| [variance-based-pruning](variance-based-pruning/SOURCE.md) | [boschresearch/variance-based-pruning](https://github.com/boschresearch/variance-based-pruning) | License at LICENCE is not an independently reviewed exact custom grant or a recognized standard redistribution grant. Source link only; manual review needed. |
-| [OffSeg](OffSeg/SOURCE.md) | [HVision-NKU/OffSeg](https://github.com/HVision-NKU/OffSeg) | License at LICENSE is not an independently reviewed exact custom grant or a recognized standard redistribution grant. Source link only; manual review needed. |
-| [MessDet](MessDet/SOURCE.md) | [Nu1sance/MessDet](https://github.com/Nu1sance/MessDet) | License at LICENSE is not an independently reviewed exact custom grant or a recognized standard redistribution grant. Source link only; manual review needed. |
 | [TinyViM](TinyViM/SOURCE.md) | [xwmaxwma/TinyViM](https://github.com/xwmaxwma/TinyViM) | No explicit root-level or selected-module license file was found at the specified commit. Redistribution not verified; source link only. |
 | [RSST](RSST/SOURCE.md) | [wuxiuzhilianni/RSST](https://github.com/wuxiuzhilianni/RSST) | No explicit root-level or selected-module license file was found at the specified commit. Redistribution not verified; source link only. |
 | [autoeval-det](autoeval-det/SOURCE.md) | [YonseiML/autoeval-det](https://github.com/YonseiML/autoeval-det) | No explicit root-level or selected-module license file was found at the specified commit. Redistribution not verified; source link only. |
@@ -34,7 +29,6 @@
 | [Adaptive-Refinement](Adaptive-Refinement/SOURCE.md) | [han-xuehan/Adaptive-Refinement](https://github.com/han-xuehan/Adaptive-Refinement) | No explicit root-level or selected-module license file was found at the specified commit. Redistribution not verified; source link only. |
 | [inter2former](inter2former/SOURCE.md) | [YouHuang67/inter2former](https://github.com/YouHuang67/inter2former) | No explicit root-level or selected-module license file was found at the specified commit. Redistribution not verified; source link only. |
 | [TF-IDG](TF-IDG/SOURCE.md) | [rubymiaomiao/TF-IDG](https://github.com/rubymiaomiao/TF-IDG) | No explicit root-level or selected-module license file was found at the specified commit. Redistribution not verified; source link only. |
-| [MultiADS](MultiADS/SOURCE.md) | [boschresearch/MultiADS](https://github.com/boschresearch/MultiADS) | License at LICENSE is not an independently reviewed exact custom grant or a recognized standard redistribution grant. Source link only; manual review needed. |
 | [ALHVR.](ALHVR./SOURCE.md) | [ziziyao/ALHVR.](https://github.com/ziziyao/ALHVR.) | No explicit root-level or selected-module license file was found at the specified commit. Redistribution not verified; source link only. |
 | [CorrCLIP](CorrCLIP/SOURCE.md) | [zdk258/CorrCLIP](https://github.com/zdk258/CorrCLIP) | No explicit root-level or selected-module license file was found at the specified commit. Redistribution not verified; source link only. |
 | [cliper.code](cliper.code/SOURCE.md) | [linsun449/cliper.code](https://github.com/linsun449/cliper.code) | No explicit root-level or selected-module license file was found at the specified commit. Redistribution not verified; source link only. |

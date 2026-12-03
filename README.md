@@ -6,9 +6,9 @@
 
 ## 当前状态（2026-12-03）
 
-已导入 **29** 个实际源码快照；**39** 个项目仅保留来源链接；**0** 个导入失败。
+已导入 **35** 个实际源码快照；**33** 个项目仅保留来源链接；**0** 个导入失败。
 
-仓库已保存 **11,822** 个上游文件，其中 **8,772** 个代码文件。实际源码保存状态见下表和导入报告。
+仓库已保存 **15,502** 个上游文件，其中 **11,041** 个代码文件。实际源码保存状态见下表和导入报告。
 
 - [完整导入报告](import-reports/iccv2025-import.md)
 - [项目清单与状态 CSV](projects.csv)
@@ -17,12 +17,12 @@
 
 ## 可直接查看的源码
 
+- [yoloe/app.py](yoloe/app.py)
 - [ICCV_AL4FM/backend/server.py](ICCV_AL4FM/backend/server.py)
 - [TinyNeXt/classification/config.py](TinyNeXt/classification/config.py)
 - [loftup/__init__.py](loftup/__init__.py)
-- [OpenRSD/BaiduPCS_Upload.py](OpenRSD/BaiduPCS_Upload.py)
-- [PiDiViT/eval.py](PiDiViT/eval.py)
-- [PVMamba/classification/config.py](PVMamba/classification/config.py)
+- [dfq-toolkit/resnet/clear.py](dfq-toolkit/resnet/clear.py)
+- [variance-based-pruning/src/evaluate.py](variance-based-pruning/src/evaluate.py)
 
 ## 保存方式
 

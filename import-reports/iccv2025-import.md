@@ -2,9 +2,9 @@
 
 核查日期：2026-12-03。
 
-已导入 **29** 个实际源码快照；**39** 个项目仅保留来源链接；**0** 个导入失败。
+已导入 **35** 个实际源码快照；**33** 个项目仅保留来源链接；**0** 个导入失败。
 
-已复制 **11,822** 个上游文件，其中 **8,772** 个代码文件；省略 **18** 个文件或子模块项。生成的来源说明和提交记录不计入这些数字。
+已复制 **15,502** 个上游文件，其中 **11,041** 个代码文件；省略 **18** 个文件或子模块项。生成的来源说明和提交记录不计入这些数字。
 
 代码文件按源码、脚本和 notebook 扩展名统计；上游文件总数包含原有 README、许可证、配置等。
 
@@ -19,15 +19,15 @@
 
 | 项目 | 状态 | 上游文件 | 代码文件 | 固定提交 / 原因 |
 |---|---|---:|---:|---|
-| [yoloe](iccv2025-results/yoloe.json) | 仅链接 | 0 | 0 | License at LICENSE is not an independently reviewed exact custom grant or a recognized standard redistribution grant. Source link only; manual review needed. |
+| [yoloe](iccv2025-results/yoloe.json) | 已导入 | 1017 | 352 | `40cd606cabdbe2b566d6f14a6b162c89206e9a1b` |
 | [ICCV_AL4FM](iccv2025-results/ICCV_AL4FM.json) | 已导入 | 238 | 161 | `8413435fd5c5e74f0cf93348f3546708107b461a` |
 | [TinyNeXt](iccv2025-results/TinyNeXt.json) | 已导入 | 195 | 102 | `3eb30a847f8e5916b975f139d101a0da1f0d7e67` |
 | [FDAM](iccv2025-results/FDAM.json) | 仅链接 | 0 | 0 | No explicit root-level or selected-module license file was found at the specified commit. Redistribution not verified; source link only. |
 | [loftup](iccv2025-results/loftup.json) | 已导入 | 78 | 54 | `0751a9b3cf7d5d4d1be181abc6f44fe3f43c77d8` |
-| [dfq-toolkit](iccv2025-results/dfq-toolkit.json) | 仅链接 | 0 | 0 | License at LICENSE is not an independently reviewed exact custom grant or a recognized standard redistribution grant. Source link only; manual review needed. |
-| [variance-based-pruning](iccv2025-results/variance-based-pruning.json) | 仅链接 | 0 | 0 | License at LICENCE is not an independently reviewed exact custom grant or a recognized standard redistribution grant. Source link only; manual review needed. |
-| [OffSeg](iccv2025-results/OffSeg.json) | 仅链接 | 0 | 0 | License at LICENSE is not an independently reviewed exact custom grant or a recognized standard redistribution grant. Source link only; manual review needed. |
-| [MessDet](iccv2025-results/MessDet.json) | 仅链接 | 0 | 0 | License at LICENSE is not an independently reviewed exact custom grant or a recognized standard redistribution grant. Source link only; manual review needed. |
+| [dfq-toolkit](iccv2025-results/dfq-toolkit.json) | 已导入 | 396 | 255 | `4dc4857411621480d1fc15b1e9dea7bf205f5f55` |
+| [variance-based-pruning](iccv2025-results/variance-based-pruning.json) | 已导入 | 10 | 5 | `b6834b442b4700ef8df26ed80a2f42526b7f1287` |
+| [OffSeg](iccv2025-results/OffSeg.json) | 已导入 | 1397 | 1185 | `a203f52fb66399517c49f5acda3aaf931804036e` |
+| [MessDet](iccv2025-results/MessDet.json) | 已导入 | 748 | 430 | `094f485b38078bf0a48acce2a677b7b44237e99d` |
 | [OpenRSD](iccv2025-results/OpenRSD.json) | 已导入 | 3140 | 2709 | `0627b8a5b90d98e6d38cc8a8844eb12b158bef9b` |
 | [PiDiViT](iccv2025-results/PiDiViT.json) | 已导入 | 268 | 221 | `c59a130ed357cef0a2ef859a25455a597bd37294` |
 | [PVMamba](iccv2025-results/PVMamba.json) | 已导入 | 190 | 175 | `fe502e5cf4bfd256c9f1457142a6e03d1d31f4c8` |
@@ -71,7 +71,7 @@
 | [Adaptive-Refinement](iccv2025-results/Adaptive-Refinement.json) | 仅链接 | 0 | 0 | No explicit root-level or selected-module license file was found at the specified commit. Redistribution not verified; source link only. |
 | [inter2former](iccv2025-results/inter2former.json) | 仅链接 | 0 | 0 | No explicit root-level or selected-module license file was found at the specified commit. Redistribution not verified; source link only. |
 | [TF-IDG](iccv2025-results/TF-IDG.json) | 仅链接 | 0 | 0 | No explicit root-level or selected-module license file was found at the specified commit. Redistribution not verified; source link only. |
-| [MultiADS](iccv2025-results/MultiADS.json) | 仅链接 | 0 | 0 | License at LICENSE is not an independently reviewed exact custom grant or a recognized standard redistribution grant. Source link only; manual review needed. |
+| [MultiADS](iccv2025-results/MultiADS.json) | 已导入 | 112 | 42 | `90e4ebfb0104117ae21e1c51ca0c46c0b2a90dda` |
 | [DCTTA](iccv2025-results/DCTTA.json) | 已导入 | 363 | 175 | `62b933406454d390394e305af4e6965015b70841` |
 | [SeaS](iccv2025-results/SeaS.json) | 已导入 | 705 | 293 | `4645d3bda982855388bfc46fd1ceebc66b48c3f7` |
 | [ALHVR.](iccv2025-results/ALHVR..json) | 仅链接 | 0 | 0 | No explicit root-level or selected-module license file was found at the specified commit. Redistribution not verified; source link only. |
