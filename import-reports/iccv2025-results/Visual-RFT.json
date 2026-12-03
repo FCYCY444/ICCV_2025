@@ -1,0 +1,1050 @@
+{
+  "folder": "Visual-RFT",
+  "repo": "Liuziyu77/Visual-RFT",
+  "resolved_repo": "Liuziyu77/Visual-RFT",
+  "status": "imported",
+  "upstream_commit": "2ffad63b25ddd79bfe25d3e046645401201c89d6",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "8175e6e46bc06839021cf0e2bbdfb7eec3469e56a5f56c47227b49a9022a2495",
+  "scope_paths": [],
+  "license_label": "Apache-2.0",
+  "source_file_count": 171,
+  "code_file_count": 86,
+  "source_bytes": 33886046,
+  "example_file": "classification/Qwen2_VL_classification_infere.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "mode": "100644",
+      "bytes": 11357
+    },
+    {
+      "path": "README.md",
+      "sha": "43087a2da851eaaceb47ed07d841b52a6649e9c8",
+      "mode": "100644",
+      "bytes": 19084
+    },
+    {
+      "path": "Visual-ARFT/README.md",
+      "sha": "e56291c2e7d8c7204e697c7fa87579462eac2e78",
+      "mode": "100644",
+      "bytes": 11364
+    },
+    {
+      "path": "Visual-ARFT/assets/dataset.png",
+      "sha": "ab83214138fab6aff4b7cb804398aa00c2b4ac10",
+      "mode": "100644",
+      "bytes": 451358
+    },
+    {
+      "path": "Visual-ARFT/assets/framework.png",
+      "sha": "ac0701281ca7a5b4a09881d7f1d6bed250db71d1",
+      "mode": "100644",
+      "bytes": 276353
+    },
+    {
+      "path": "Visual-ARFT/assets/tesear.png",
+      "sha": "ad57584451b74623ffe2c82cdd6db76626862bcc",
+      "mode": "100644",
+      "bytes": 665689
+    },
+    {
+      "path": "Visual-ARFT/assets/test.txt",
+      "sha": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "mode": "100644",
+      "bytes": 1
+    },
+    {
+      "path": "Visual-ARFT/demo/.env",
+      "sha": "3385b8448640acd6a4e1fb91125a563e05184848",
+      "mode": "100644",
+      "bytes": 50
+    },
+    {
+      "path": "Visual-ARFT/demo/README.md",
+      "sha": "1a91666519bb015173fdf0c62a362757b03f1578",
+      "mode": "100644",
+      "bytes": 678
+    },
+    {
+      "path": "Visual-ARFT/demo/cases/23.jpg",
+      "sha": "709ffffe291838a83de5e511e4b637107f512e9c",
+      "mode": "100644",
+      "bytes": 1665800
+    },
+    {
+      "path": "Visual-ARFT/demo/cases/annotation2.jpg",
+      "sha": "d2b252914f78055fa2e96441fc9656244a1d47c4",
+      "mode": "100644",
+      "bytes": 31163
+    },
+    {
+      "path": "Visual-ARFT/demo/cases/coding_case.json",
+      "sha": "0d49b366aeb9574dfdcf5c720d99a5f32ecb5ecf",
+      "mode": "100644",
+      "bytes": 2384
+    },
+    {
+      "path": "Visual-ARFT/demo/cases/crop_13_ori.png",
+      "sha": "76ebd2163cf201dcb0d7371fefe62d35791c8014",
+      "mode": "100644",
+      "bytes": 800757
+    },
+    {
+      "path": "Visual-ARFT/demo/cases/crop_8_ori.png",
+      "sha": "2feac43bf771bd2cf339dd7deeee7ea92ce2be2d",
+      "mode": "100644",
+      "bytes": 286845
+    },
+    {
+      "path": "Visual-ARFT/demo/cases/dark_1_proc.png",
+      "sha": "fe1197febad2228d2ac4d447c7a34ae4292bf6f5",
+      "mode": "100644",
+      "bytes": 988510
+    },
+    {
+      "path": "Visual-ARFT/demo/cases/none_2_proc.png",
+      "sha": "657dc22693bc27ffa9c29830d9fa29a3779071b7",
+      "mode": "100644",
+      "bytes": 269040
+    },
+    {
+      "path": "Visual-ARFT/demo/cases/rotation180_1_proc.png",
+      "sha": "6f808bf2fae8917f68f23913a61fc83e0a6f3377",
+      "mode": "100644",
+      "bytes": 922339
+    },
+    {
+      "path": "Visual-ARFT/demo/cases/rotation90+dark_0_proc.png",
+      "sha": "4371bbe7c39ef101de590d49742bad880b4f0b67",
+      "mode": "100644",
+      "bytes": 362542
+    },
+    {
+      "path": "Visual-ARFT/demo/coding_demo.ipynb",
+      "sha": "6881b280831ce262d0602bb35faa6630289f1183",
+      "mode": "100644",
+      "bytes": 2365435
+    },
+    {
+      "path": "Visual-ARFT/demo/search_demo.ipynb",
+      "sha": "d72e3f9617b9e5e45239510a77ee52164b3f1c57",
+      "mode": "100644",
+      "bytes": 473093
+    },
+    {
+      "path": "Visual-ARFT/demo/web_search.py",
+      "sha": "ba100cfce428ac717d4090942d018f2cc613e971",
+      "mode": "100644",
+      "bytes": 3168
+    },
+    {
+      "path": "Visual-ARFT/evaluation_coding/README.md",
+      "sha": "c3e24d9744b06da01db955426df7b1d1b6539be5",
+      "mode": "100644",
+      "bytes": 2135
+    },
+    {
+      "path": "Visual-ARFT/evaluation_coding/evaluation.ipynb",
+      "sha": "9aff32857e7dcc63557506cd517e68d9618e2c42",
+      "mode": "100644",
+      "bytes": 6293
+    },
+    {
+      "path": "Visual-ARFT/evaluation_coding/evaluation_mat_coding_ngpu_7b_df.py",
+      "sha": "eeed4990bbfc3bb97a2f33b9d85c3ffc7b8d01b1",
+      "mode": "100644",
+      "bytes": 3446
+    },
+    {
+      "path": "Visual-ARFT/evaluation_coding/evaluation_mat_coding_visual_arft.py",
+      "sha": "a4fb9ba2b8c8f97372e58748b43bebe79677e788",
+      "mode": "100644",
+      "bytes": 13171
+    },
+    {
+      "path": "Visual-ARFT/evaluation_coding/evaluation_results/3b_mat_coding_grpo_step1400.json",
+      "sha": "1a650e62fb7546c5162252c7c852789614e3fae7",
+      "mode": "100644",
+      "bytes": 32104
+    },
+    {
+      "path": "Visual-ARFT/evaluation_coding/evaluation_results/3b_mat_coding_grpo_step1400_v2.json",
+      "sha": "02fd3395a791817ce4b1d88cbc775ed0f2db6257",
+      "mode": "100644",
+      "bytes": 32370
+    },
+    {
+      "path": "Visual-ARFT/evaluation_coding/evaluation_results/7b_mat_coding_grpo_step1400.json",
+      "sha": "8ce451e83fde947a286fd94216f75a0db9972415",
+      "mode": "100644",
+      "bytes": 30934
+    },
+    {
+      "path": "Visual-ARFT/evaluation_coding/evaluation_results/7b_mat_coding_grpo_step1400_v2.json",
+      "sha": "ce395703b360344180227cd12852b4fe57e86773",
+      "mode": "100644",
+      "bytes": 31142
+    },
+    {
+      "path": "Visual-ARFT/evaluation_search/.env",
+      "sha": "c5dbeadde4dc78317e3f9c2d459b49ccfb089156",
+      "mode": "100644",
+      "bytes": 40
+    },
+    {
+      "path": "Visual-ARFT/evaluation_search/MAT-Search-Benchmark/evaluation.ipynb",
+      "sha": "a9694e33a0f4df5f399d593113ce6aba73b9e022",
+      "mode": "100644",
+      "bytes": 4133
+    },
+    {
+      "path": "Visual-ARFT/evaluation_search/MAT-Search-Benchmark/evaluation_mat_search_ngpu_7b_df.py",
+      "sha": "4e543fa3c17f5a5995e24f40d9f6dc8fad754061",
+      "mode": "100644",
+      "bytes": 3282
+    },
+    {
+      "path": "Visual-ARFT/evaluation_search/MAT-Search-Benchmark/evaluation_mat_search_ngpu_7b_visual_arft.py",
+      "sha": "f2507a072ed2a1e36724e4b1196362822591dc87",
+      "mode": "100644",
+      "bytes": 7879
+    },
+    {
+      "path": "Visual-ARFT/evaluation_search/README.md",
+      "sha": "58c3e76c986f26e546f53268018b62f514926219",
+      "mode": "100644",
+      "bytes": 3017
+    },
+    {
+      "path": "Visual-ARFT/evaluation_search/evaluation_results/2wiki/3b_step200_2wiki_web_n4.json",
+      "sha": "5c773af70da5b881c45144445d9993946e5f34c1",
+      "mode": "100644",
+      "bytes": 3089643
+    },
+    {
+      "path": "Visual-ARFT/evaluation_search/evaluation_results/2wiki/7b_step200_2wiki_web_n4.json",
+      "sha": "a55a04fad9f6796eda44c471dd927cdc88e5be0f",
+      "mode": "100644",
+      "bytes": 3074985
+    },
+    {
+      "path": "Visual-ARFT/evaluation_search/evaluation_results/MAT-Search/3b_step200_mat_search_web_n4.json",
+      "sha": "81c92a0ffd7f22f71ffba311ad3fa3cf3ba0dc0c",
+      "mode": "100644",
+      "bytes": 31095
+    },
+    {
+      "path": "Visual-ARFT/evaluation_search/evaluation_results/MAT-Search/7b_step200_mat_search_web_n4.json",
+      "sha": "4053ca43efd599ee3a17be3225dcb8080d2a77a5",
+      "mode": "100644",
+      "bytes": 28717
+    },
+    {
+      "path": "Visual-ARFT/evaluation_search/evaluation_results/bamboogle/3b_step200_bamboogle_web_n4.json",
+      "sha": "8293a8c379d18141d5ae62d3f191659c7215809f",
+      "mode": "100644",
+      "bytes": 24551
+    },
+    {
+      "path": "Visual-ARFT/evaluation_search/evaluation_results/bamboogle/7b_step200_bamboogle_web_n4.json",
+      "sha": "0d2458d1a09bb7bd579d032c95e825edcb267b8c",
+      "mode": "100644",
+      "bytes": 24629
+    },
+    {
+      "path": "Visual-ARFT/evaluation_search/evaluation_results/hotpotqa/3b_step200_hotpotqa_web_n4.json",
+      "sha": "941609bd571cda8452f8abd03292285fc240dc57",
+      "mode": "100644",
+      "bytes": 1662952
+    },
+    {
+      "path": "Visual-ARFT/evaluation_search/evaluation_results/hotpotqa/7b_step200_hotpotqa_web_n4.json",
+      "sha": "d2421e46f1310f1cb834057fb5512bbb5a2ac23c",
+      "mode": "100644",
+      "bytes": 1658686
+    },
+    {
+      "path": "Visual-ARFT/evaluation_search/evaluation_results/musique/3b_step200_musique_web_n4.json",
+      "sha": "e4e01748f772d5ad31dca143f7cc3516a1a3bd44",
+      "mode": "100644",
+      "bytes": 596312
+    },
+    {
+      "path": "Visual-ARFT/evaluation_search/evaluation_results/musique/7b_step200_musique_web_n4.json",
+      "sha": "be2a5febb0c829209b468402abaa34e248832909",
+      "mode": "100644",
+      "bytes": 675869
+    },
+    {
+      "path": "Visual-ARFT/evaluation_search/tools/web_search.py",
+      "sha": "ba100cfce428ac717d4090942d018f2cc613e971",
+      "mode": "100644",
+      "bytes": 3168
+    },
+    {
+      "path": "Visual-ARFT/evaluation_search/traditional_benchmark/evaluation.ipynb",
+      "sha": "064a4d6db442faa6473d2effda3298aee5a0ec58",
+      "mode": "100644",
+      "bytes": 4879
+    },
+    {
+      "path": "Visual-ARFT/evaluation_search/traditional_benchmark/evaluation_2wikimultihopqa_ngpu_7b_df.py",
+      "sha": "67e1ed29c7d979a7209dcaa22b73412a2006b173",
+      "mode": "100644",
+      "bytes": 4774
+    },
+    {
+      "path": "Visual-ARFT/evaluation_search/traditional_benchmark/evaluation_2wikimultihopqa_ngpu_7b_visual_arft.py",
+      "sha": "ac1350db1ee2c12c8c58b4eb5a7ca3f967e37143",
+      "mode": "100644",
+      "bytes": 7711
+    },
+    {
+      "path": "Visual-ARFT/evaluation_search/traditional_benchmark/evaluation_bamboogle_ngpu_7b_df.py",
+      "sha": "c29f42db9b601736cda3be6daf0bde740be75c9b",
+      "mode": "100644",
+      "bytes": 4773
+    },
+    {
+      "path": "Visual-ARFT/evaluation_search/traditional_benchmark/evaluation_bamboogle_ngpu_7b_visual_arft.py",
+      "sha": "9ec1fa1c0cf5d7947167577144bd18717796da73",
+      "mode": "100644",
+      "bytes": 7710
+    },
+    {
+      "path": "Visual-ARFT/evaluation_search/traditional_benchmark/evaluation_hotpotqa_ngpu_7b_df.py",
+      "sha": "54cbc3bc94b6d348dbd269dd498efdb2d57dae25",
+      "mode": "100644",
+      "bytes": 4770
+    },
+    {
+      "path": "Visual-ARFT/evaluation_search/traditional_benchmark/evaluation_hotpotqa_ngpu_7b_visual_arft.py",
+      "sha": "c6fbfe4e9162ca1bd208e17368c6b6dd23729da1",
+      "mode": "100644",
+      "bytes": 7695
+    },
+    {
+      "path": "Visual-ARFT/evaluation_search/traditional_benchmark/evaluation_musique_ngpu_7b_df.py",
+      "sha": "1f45eef12470f008927f89147c9032e8ed057f7d",
+      "mode": "100644",
+      "bytes": 4768
+    },
+    {
+      "path": "Visual-ARFT/evaluation_search/traditional_benchmark/evaluation_musique_ngpu_7b_visual_arft.py",
+      "sha": "e6eee4ca719993f73b1a294853b66151866bea43",
+      "mode": "100644",
+      "bytes": 7748
+    },
+    {
+      "path": "Visual-ARFT/setup.sh",
+      "sha": "15412e1b20ce63e53d22d18a216bd84ed58ba9c7",
+      "mode": "100644",
+      "bytes": 371
+    },
+    {
+      "path": "Visual-ARFT/src/scripts/run_grpo_agent_code_3b_1_2k_new2_gpu8.sh",
+      "sha": "3d9408e2ecb4d7b89d5bf31c17ce8801c542b44d",
+      "mode": "100644",
+      "bytes": 1090
+    },
+    {
+      "path": "Visual-ARFT/src/scripts/run_grpo_agent_code_7b_1_2k_new2_gpu8.sh",
+      "sha": "7616613703d2c24bfda6e7448ee10d116bf78ce3",
+      "mode": "100644",
+      "bytes": 1070
+    },
+    {
+      "path": "Visual-ARFT/src/scripts/run_grpo_agent_search_3b_gpu8.sh",
+      "sha": "ffbb3b2dad626c999fe9a9fbdc450e87043a067d",
+      "mode": "100644",
+      "bytes": 1092
+    },
+    {
+      "path": "Visual-ARFT/src/scripts/run_grpo_agent_search_7b_gpu8.sh",
+      "sha": "fe0723cb8cdf76983467ba2aff2383ac49749ce6",
+      "mode": "100644",
+      "bytes": 1072
+    },
+    {
+      "path": "Visual-ARFT/src/visual_arft/.gitignore",
+      "sha": "5c28ec81a869f992b0db859a957215c1608bfc2a",
+      "mode": "100644",
+      "bytes": 3474
+    },
+    {
+      "path": "Visual-ARFT/src/visual_arft/LICENSE",
+      "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "mode": "100644",
+      "bytes": 11357
+    },
+    {
+      "path": "Visual-ARFT/src/visual_arft/Makefile",
+      "sha": "47999e65c24d98abb5fee6f072a43aa9d6b0c101",
+      "mode": "100644",
+      "bytes": 486
+    },
+    {
+      "path": "Visual-ARFT/src/visual_arft/configs/ddp.yaml",
+      "sha": "4f0557131aa2c1bded4cb4cfdc1cc58a3b25765b",
+      "mode": "100644",
+      "bytes": 319
+    },
+    {
+      "path": "Visual-ARFT/src/visual_arft/configs/qwen2vl_sft_config.yaml",
+      "sha": "915803b7b86c7be1a182ab8329ddcf5bf91a63ce",
+      "mode": "100644",
+      "bytes": 870
+    },
+    {
+      "path": "Visual-ARFT/src/visual_arft/configs/zero2.yaml",
+      "sha": "f4df9d409dfc682961b2e9e970721a75cdd3667f",
+      "mode": "100644",
+      "bytes": 467
+    },
+    {
+      "path": "Visual-ARFT/src/visual_arft/configs/zero3.yaml",
+      "sha": "b5a1201f8a2ee8706b63f0f80c664a1fc61a7d9d",
+      "mode": "100644",
+      "bytes": 498
+    },
+    {
+      "path": "Visual-ARFT/src/visual_arft/local_scripts/create_vision_cot_data.py",
+      "sha": "fec2d7c245b1ddedc615d97a88cf67d6711d3333",
+      "mode": "100644",
+      "bytes": 4963
+    },
+    {
+      "path": "Visual-ARFT/src/visual_arft/local_scripts/lmms_eval_qwen2vl.sh",
+      "sha": "6d38769aa91029d63880a5dfc6f9cf64bb36c31a",
+      "mode": "100644",
+      "bytes": 1973
+    },
+    {
+      "path": "Visual-ARFT/src/visual_arft/local_scripts/prepare_hf_data.py",
+      "sha": "62eab9e0fbba24ce354a10846fb8404abde9feaa",
+      "mode": "100644",
+      "bytes": 4855
+    },
+    {
+      "path": "Visual-ARFT/src/visual_arft/local_scripts/train_aria_moe.sh",
+      "sha": "5a3b6966c4a40ff4760e4d1cb0d7518448c30fae",
+      "mode": "100644",
+      "bytes": 2041
+    },
+    {
+      "path": "Visual-ARFT/src/visual_arft/local_scripts/train_qwen2_vl.sh",
+      "sha": "137310e4438c645bfb6f89f254c50164f23f5a9d",
+      "mode": "100644",
+      "bytes": 1888
+    },
+    {
+      "path": "Visual-ARFT/src/visual_arft/local_scripts/zero1_no_optimizer.json",
+      "sha": "5f36063c686c8436cdec1569052efb5fdf33f8d4",
+      "mode": "100644",
+      "bytes": 625
+    },
+    {
+      "path": "Visual-ARFT/src/visual_arft/local_scripts/zero2.json",
+      "sha": "b5ba7ebea0f236230a5a41d72ec23ae1f64130d6",
+      "mode": "100644",
+      "bytes": 1028
+    },
+    {
+      "path": "Visual-ARFT/src/visual_arft/local_scripts/zero3.json",
+      "sha": "df7214cf3ed2ca6f98bf37ba39ca11046b460b16",
+      "mode": "100644",
+      "bytes": 1103
+    },
+    {
+      "path": "Visual-ARFT/src/visual_arft/local_scripts/zero3.yaml",
+      "sha": "b5a1201f8a2ee8706b63f0f80c664a1fc61a7d9d",
+      "mode": "100644",
+      "bytes": 498
+    },
+    {
+      "path": "Visual-ARFT/src/visual_arft/local_scripts/zero3_offload.json",
+      "sha": "9da12de56b44374047644fe77607a85ced885e7c",
+      "mode": "100644",
+      "bytes": 1288
+    },
+    {
+      "path": "Visual-ARFT/src/visual_arft/run_grpo.sh",
+      "sha": "4c5b21e3a4cdd9f5d2da2f9ae8f7299ee224cf60",
+      "mode": "100644",
+      "bytes": 763
+    },
+    {
+      "path": "Visual-ARFT/src/visual_arft/setup.cfg",
+      "sha": "5fa1d655611f7509de9130ac8dd482fc4b4f2dae",
+      "mode": "100644",
+      "bytes": 696
+    },
+    {
+      "path": "Visual-ARFT/src/visual_arft/setup.py",
+      "sha": "c0c721192c53e56f41143107773b9e14ccda226d",
+      "mode": "100644",
+      "bytes": 4601
+    },
+    {
+      "path": "Visual-ARFT/src/visual_arft/src/open_r1/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "Visual-ARFT/src/visual_arft/src/open_r1/evaluate.py",
+      "sha": "ef3089fff4ecc4753b10b585fe172a2c93af4d9d",
+      "mode": "100644",
+      "bytes": 2453
+    },
+    {
+      "path": "Visual-ARFT/src/visual_arft/src/open_r1/generate.py",
+      "sha": "740621018693a72edfc738ef44291a9d39c18132",
+      "mode": "100644",
+      "bytes": 4806
+    },
+    {
+      "path": "Visual-ARFT/src/visual_arft/src/open_r1/grpo.py",
+      "sha": "6fc8c6307341a9bb5dba3c5babc5913ddd3e9e7c",
+      "mode": "100644",
+      "bytes": 7864
+    },
+    {
+      "path": "Visual-ARFT/src/visual_arft/src/open_r1/grpo_agent_code.py",
+      "sha": "88ebb5fcab2910dd52c2ba835feb31d1dec2368e",
+      "mode": "100644",
+      "bytes": 15748
+    },
+    {
+      "path": "Visual-ARFT/src/visual_arft/src/open_r1/grpo_agent_search.py",
+      "sha": "5746a84113eaee27ea045e68ff5ee80b005c4ce9",
+      "mode": "100644",
+      "bytes": 12146
+    },
+    {
+      "path": "Visual-ARFT/src/visual_arft/src/open_r1/sft.py",
+      "sha": "41011e4e3919e3751936113c299caad146224b6b",
+      "mode": "100644",
+      "bytes": 11100
+    },
+    {
+      "path": "Visual-ARFT/src/visual_arft/src/open_r1/trainer/__init__.py",
+      "sha": "062e3019990ed3a446ba415f3687bfe39271f21b",
+      "mode": "100644",
+      "bytes": 548
+    },
+    {
+      "path": "Visual-ARFT/src/visual_arft/src/open_r1/trainer/grpo_trainer.py",
+      "sha": "b35f8baef7d5495e05402c3928781cb2b3189c04",
+      "mode": "100644",
+      "bytes": 30126
+    },
+    {
+      "path": "Visual-ARFT/src/visual_arft/src/open_r1/trainer/grpo_trainer_aid.py",
+      "sha": "d5dfddd16e2844a7fa60e77ecdedf8d82afce3b1",
+      "mode": "100644",
+      "bytes": 30346
+    },
+    {
+      "path": "Visual-ARFT/src/visual_arft/src/open_r1/trainer/grpo_trainer_mp.py",
+      "sha": "bf07776d90dd6762f30251837cd82b7ea9807f29",
+      "mode": "100644",
+      "bytes": 31600
+    },
+    {
+      "path": "Visual-ARFT/src/visual_arft/src/open_r1/trainer/vllm_grpo_trainer.py",
+      "sha": "21404d5b8bb7c0427fd6557bd4633eb177dc5d22",
+      "mode": "100644",
+      "bytes": 37272
+    },
+    {
+      "path": "Visual-ARFT/src/visual_arft/src/open_r1/trainer/vllm_grpo_trainer_modified.py",
+      "sha": "ed69382735a4a4a45037b729d6ed7bff5851bd2f",
+      "mode": "100644",
+      "bytes": 35475
+    },
+    {
+      "path": "Visual-ARFT/src/visual_arft/temp_image.png",
+      "sha": "c9c9064bb0d02c8f1602e08f2b2a3e8cee3f0302",
+      "mode": "100644",
+      "bytes": 147401
+    },
+    {
+      "path": "assets/case_cls.png",
+      "sha": "14a96839bff05fcc74f836f685857a5b349d12b8",
+      "mode": "100644",
+      "bytes": 618287
+    },
+    {
+      "path": "assets/case_lisa.png",
+      "sha": "7f3dfd89fef6ed0e97f971a5055bbc0a3aa043e3",
+      "mode": "100644",
+      "bytes": 1009411
+    },
+    {
+      "path": "assets/framework.png",
+      "sha": "99c310065c0d2a280b0fc7cf34c6057f03910a41",
+      "mode": "100644",
+      "bytes": 425482
+    },
+    {
+      "path": "assets/pokeymon.jpg",
+      "sha": "a47bf04d48e5c0eaf9c20630fd52178e464b4cd1",
+      "mode": "100644",
+      "bytes": 15948
+    },
+    {
+      "path": "assets/radar.png",
+      "sha": "d7a0288c892f95d950e3e4e3f6b7a7cd943616bc",
+      "mode": "100644",
+      "bytes": 233187
+    },
+    {
+      "path": "assets/teaser.png",
+      "sha": "e2bc2890c0c72d72b08a7acf4d11b4d2657c2ff5",
+      "mode": "100644",
+      "bytes": 732552
+    },
+    {
+      "path": "classification/Qwen2_VL_classification_infere.py",
+      "sha": "f93f6c728c5aac771d2ae57e55e961901f9c4659",
+      "mode": "100644",
+      "bytes": 10711
+    },
+    {
+      "path": "classification/val_data/fgvc_aircraft.pth",
+      "sha": "fae3ea52fd33b87e5bd113ea03240204efbe5a8e",
+      "mode": "100644",
+      "bytes": 1399125
+    },
+    {
+      "path": "classification/val_data/fgvc_aircraft.txt",
+      "sha": "67f21b557da3466f866b013a4da3e1bbfed160ef",
+      "mode": "100644",
+      "bytes": 845
+    },
+    {
+      "path": "classification/val_data/oxford_flowers.pth",
+      "sha": "03c6ac25487c603b7a44d814490c72bf2c31bc19",
+      "mode": "100644",
+      "bytes": 1038392
+    },
+    {
+      "path": "classification/val_data/oxford_flowers.txt",
+      "sha": "2991fe1ef9bd3a19b2522c3c8efddf5478109821",
+      "mode": "100644",
+      "bytes": 1298
+    },
+    {
+      "path": "classification/val_data/pets.pth",
+      "sha": "7e98513ac6f511f23f210ccf9e63d5cf0c8a002d",
+      "mode": "100644",
+      "bytes": 1560999
+    },
+    {
+      "path": "classification/val_data/pets.txt",
+      "sha": "04ad3c04079797ab91812b5037ea3679fe2030f9",
+      "mode": "100644",
+      "bytes": 468
+    },
+    {
+      "path": "classification/val_data/stanford_cars.pth",
+      "sha": "03c0626229824dc29bedf8ac2d1d82949b8baa2d",
+      "mode": "100644",
+      "bytes": 3384751
+    },
+    {
+      "path": "classification/val_data/stanford_cars.txt",
+      "sha": "6b144f73ff6cd0f9952231abaeb678860d70b137",
+      "mode": "100644",
+      "bytes": 5453
+    },
+    {
+      "path": "coco_evaluation/Qwen2_VL_coco_infere.py",
+      "sha": "e001ca046b9eb8c314ec9159dbaa326312b989dc",
+      "mode": "100644",
+      "bytes": 13036
+    },
+    {
+      "path": "coco_evaluation/coco_evaluation.py",
+      "sha": "1cdbbbb2c8df9f783219035fc859826b914395f9",
+      "mode": "100644",
+      "bytes": 5426
+    },
+    {
+      "path": "coco_evaluation/evaluation.ipynb",
+      "sha": "96f6a1d228af903c0d8c43c586cebaa41ced55cb",
+      "mode": "100644",
+      "bytes": 2349
+    },
+    {
+      "path": "coco_evaluation/exist_map_coco_Qwen2_vl_2B_baseline.json",
+      "sha": "64afbaec7cad4dea2b6d8427de2c20a84072a4c7",
+      "mode": "100644",
+      "bytes": 565296
+    },
+    {
+      "path": "coco_evaluation/exist_map_coco_Qwen2_vl_7B_baseline.json",
+      "sha": "1a83b6ea4527bcbe8e3a0622352996b6ecb89fb2",
+      "mode": "100644",
+      "bytes": 236860
+    },
+    {
+      "path": "dataset/README.md",
+      "sha": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "mode": "100644",
+      "bytes": 1
+    },
+    {
+      "path": "dataset/build_dataset.ipynb",
+      "sha": "6fe6eb94612e88ffa37a8e77ee9e4369d45e56da",
+      "mode": "100644",
+      "bytes": 3027
+    },
+    {
+      "path": "demo/README.md",
+      "sha": "0f53b30830a04e9d72aaf696ee52fc423ec17d79",
+      "mode": "100644",
+      "bytes": 2597
+    },
+    {
+      "path": "demo/lisa_demo.ipynb",
+      "sha": "68e70d18bcfe711fc3ef535fa5fddfb2e25534dc",
+      "mode": "100644",
+      "bytes": 191462
+    },
+    {
+      "path": "lisa_evaluation/Qwen2_VL_lisa_infere.py",
+      "sha": "114fca83eef76663a683b2af39d325f45275a7d4",
+      "mode": "100644",
+      "bytes": 5681
+    },
+    {
+      "path": "lisa_evaluation/Qwen2_VL_lisa_infere.sh",
+      "sha": "2902f2e73a5c92117e2d8e6bd4788dc53c6e6c9f",
+      "mode": "100644",
+      "bytes": 609
+    },
+    {
+      "path": "lisa_evaluation/README.md",
+      "sha": "a01a03bbce03fb6aa59f08d9cc92370beeef8277",
+      "mode": "100644",
+      "bytes": 1013
+    },
+    {
+      "path": "lisa_evaluation/box2mask.py",
+      "sha": "6207d5ae7364adcd0249ba7ae899b5b41fd6200a",
+      "mode": "100644",
+      "bytes": 2430
+    },
+    {
+      "path": "lisa_evaluation/evaluation.ipynb",
+      "sha": "96f6a1d228af903c0d8c43c586cebaa41ced55cb",
+      "mode": "100644",
+      "bytes": 2349
+    },
+    {
+      "path": "lisa_evaluation/gen_box_ann.py",
+      "sha": "dd80dba0199e88a1dbae68c1e9da4e63b74b3598",
+      "mode": "100644",
+      "bytes": 1016
+    },
+    {
+      "path": "lisa_evaluation/gen_sft.py",
+      "sha": "45144331fc69bd735a590f31a64ce6c918992f46",
+      "mode": "100644",
+      "bytes": 910
+    },
+    {
+      "path": "lisa_evaluation/mask_iou.py",
+      "sha": "063c4ea9ec2e6f93ff96250ae49a5ed404006e2c",
+      "mode": "100644",
+      "bytes": 2383
+    },
+    {
+      "path": "lisa_evaluation/merge_eval.py",
+      "sha": "037299b50bdda29ffed0be78acd54df9b86be976",
+      "mode": "100644",
+      "bytes": 196
+    },
+    {
+      "path": "lvis_evaluation/Qwen2_VL_lvis_infere.py",
+      "sha": "012a7ccd649f851e7e56e250664148641e9b79d3",
+      "mode": "100644",
+      "bytes": 12437
+    },
+    {
+      "path": "lvis_evaluation/exist_map_lvis_Qwen2_vl_2B_baseline.json",
+      "sha": "1eaa3a7eb3d0662a78621724dcead5c874451f12",
+      "mode": "100644",
+      "bytes": 453447
+    },
+    {
+      "path": "lvis_evaluation/exist_map_lvis_Qwen2_vl_7B_baseline.json",
+      "sha": "b3c88fbb5142caa8e0b948640d942d4772d01b3e",
+      "mode": "100644",
+      "bytes": 493429
+    },
+    {
+      "path": "setup.sh",
+      "sha": "7c3f732e466fe6134d7e3c064a79588baadfa0e8",
+      "mode": "100644",
+      "bytes": 365
+    },
+    {
+      "path": "src/scripts/2B_aircraft_4_shot.sh",
+      "sha": "c2f480b9da7acfa29c5bb75e58f6e6281dede5d2",
+      "mode": "100644",
+      "bytes": 1032
+    },
+    {
+      "path": "src/scripts/2B_base65cate_6k.sh",
+      "sha": "ccb7e14ba051bad699ff347aae6bceeaf6f0be2b",
+      "mode": "100644",
+      "bytes": 1079
+    },
+    {
+      "path": "src/scripts/2B_lisa_grounding.sh",
+      "sha": "7719f2abdf1f7deacc7bd3624952e8642f70b201",
+      "mode": "100644",
+      "bytes": 959
+    },
+    {
+      "path": "src/scripts/7B_base65cate_6k.sh",
+      "sha": "7f0e631adf0a09daf1db9b1dd11d19e6edea5018",
+      "mode": "100644",
+      "bytes": 1078
+    },
+    {
+      "path": "src/scripts/example.sh",
+      "sha": "d39560cf3119ba6c7b8492f16223666ea53f09c5",
+      "mode": "100644",
+      "bytes": 1013
+    },
+    {
+      "path": "src/virft/.gitignore",
+      "sha": "5c28ec81a869f992b0db859a957215c1608bfc2a",
+      "mode": "100644",
+      "bytes": 3474
+    },
+    {
+      "path": "src/virft/LICENSE",
+      "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "mode": "100644",
+      "bytes": 11357
+    },
+    {
+      "path": "src/virft/Makefile",
+      "sha": "47999e65c24d98abb5fee6f072a43aa9d6b0c101",
+      "mode": "100644",
+      "bytes": 486
+    },
+    {
+      "path": "src/virft/README.md",
+      "sha": "aa9a7b8f824e23dbabcca5d32290aee11757152b",
+      "mode": "100644",
+      "bytes": 13
+    },
+    {
+      "path": "src/virft/configs/ddp.yaml",
+      "sha": "4f0557131aa2c1bded4cb4cfdc1cc58a3b25765b",
+      "mode": "100644",
+      "bytes": 319
+    },
+    {
+      "path": "src/virft/configs/zero2.yaml",
+      "sha": "f4df9d409dfc682961b2e9e970721a75cdd3667f",
+      "mode": "100644",
+      "bytes": 467
+    },
+    {
+      "path": "src/virft/configs/zero3.yaml",
+      "sha": "b5a1201f8a2ee8706b63f0f80c664a1fc61a7d9d",
+      "mode": "100644",
+      "bytes": 498
+    },
+    {
+      "path": "src/virft/local_scripts/create_vision_cot_data.py",
+      "sha": "fec2d7c245b1ddedc615d97a88cf67d6711d3333",
+      "mode": "100644",
+      "bytes": 4963
+    },
+    {
+      "path": "src/virft/local_scripts/lmms_eval_qwen2vl.sh",
+      "sha": "6d38769aa91029d63880a5dfc6f9cf64bb36c31a",
+      "mode": "100644",
+      "bytes": 1973
+    },
+    {
+      "path": "src/virft/local_scripts/prepare_hf_data.py",
+      "sha": "62eab9e0fbba24ce354a10846fb8404abde9feaa",
+      "mode": "100644",
+      "bytes": 4855
+    },
+    {
+      "path": "src/virft/local_scripts/train_aria_moe.sh",
+      "sha": "5a3b6966c4a40ff4760e4d1cb0d7518448c30fae",
+      "mode": "100644",
+      "bytes": 2041
+    },
+    {
+      "path": "src/virft/local_scripts/train_qwen2_vl.sh",
+      "sha": "137310e4438c645bfb6f89f254c50164f23f5a9d",
+      "mode": "100644",
+      "bytes": 1888
+    },
+    {
+      "path": "src/virft/local_scripts/zero2.json",
+      "sha": "b5ba7ebea0f236230a5a41d72ec23ae1f64130d6",
+      "mode": "100644",
+      "bytes": 1028
+    },
+    {
+      "path": "src/virft/local_scripts/zero3.json",
+      "sha": "02d343165ec0eec3af55d3285f45911769af6109",
+      "mode": "100644",
+      "bytes": 1101
+    },
+    {
+      "path": "src/virft/local_scripts/zero3.yaml",
+      "sha": "b5a1201f8a2ee8706b63f0f80c664a1fc61a7d9d",
+      "mode": "100644",
+      "bytes": 498
+    },
+    {
+      "path": "src/virft/local_scripts/zero3_offload.json",
+      "sha": "9da12de56b44374047644fe77607a85ced885e7c",
+      "mode": "100644",
+      "bytes": 1288
+    },
+    {
+      "path": "src/virft/setup.cfg",
+      "sha": "5fa1d655611f7509de9130ac8dd482fc4b4f2dae",
+      "mode": "100644",
+      "bytes": 696
+    },
+    {
+      "path": "src/virft/setup.py",
+      "sha": "e3ab774afdf6859216176d87bea9c8bbd03a4c25",
+      "mode": "100644",
+      "bytes": 4801
+    },
+    {
+      "path": "src/virft/slurm/evaluate.slurm",
+      "sha": "421a96cbf9e8cf0e8ddabd7cffb6ad294c08ebc5",
+      "mode": "100644",
+      "bytes": 1345
+    },
+    {
+      "path": "src/virft/slurm/generate.slurm",
+      "sha": "a7d4ab5fecd5e64f1d38813d072b8bb40aeb0620",
+      "mode": "100644",
+      "bytes": 5473
+    },
+    {
+      "path": "src/virft/slurm/sft.slurm",
+      "sha": "e2c61e9282bd38638b7f7dfc7319633434e89857",
+      "mode": "100644",
+      "bytes": 2489
+    },
+    {
+      "path": "src/virft/src/open_r1/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "src/virft/src/open_r1/evaluate.py",
+      "sha": "ef3089fff4ecc4753b10b585fe172a2c93af4d9d",
+      "mode": "100644",
+      "bytes": 2453
+    },
+    {
+      "path": "src/virft/src/open_r1/generate.py",
+      "sha": "740621018693a72edfc738ef44291a9d39c18132",
+      "mode": "100644",
+      "bytes": 4806
+    },
+    {
+      "path": "src/virft/src/open_r1/grpo.py",
+      "sha": "e8be0d541c0a919eac50ef98ed82495048f91e9b",
+      "mode": "100644",
+      "bytes": 17389
+    },
+    {
+      "path": "src/virft/src/open_r1/grpo_classification.py",
+      "sha": "6e6fdec620ed35fb9476dce3b191abc8026e62a2",
+      "mode": "100644",
+      "bytes": 7803
+    },
+    {
+      "path": "src/virft/src/open_r1/grpo_lisa.py",
+      "sha": "a580827957c3e78c044c5c438cf605af606904de",
+      "mode": "100644",
+      "bytes": 10132
+    },
+    {
+      "path": "src/virft/src/open_r1/sft.py",
+      "sha": "cb68b94eac968c0261fc024de3e78cae77be2d1a",
+      "mode": "100644",
+      "bytes": 3364
+    },
+    {
+      "path": "src/virft/src/open_r1/trainer/__init__.py",
+      "sha": "40a998114f1fe94b36bf9c2b5f17e030876b21cd",
+      "mode": "100644",
+      "bytes": 315
+    },
+    {
+      "path": "src/virft/src/open_r1/trainer/grpo_trainer.py",
+      "sha": "b35f8baef7d5495e05402c3928781cb2b3189c04",
+      "mode": "100644",
+      "bytes": 30126
+    },
+    {
+      "path": "src/virft/src/open_r1/trainer/grpo_trainer_aid.py",
+      "sha": "d5dfddd16e2844a7fa60e77ecdedf8d82afce3b1",
+      "mode": "100644",
+      "bytes": 30346
+    },
+    {
+      "path": "src/virft/src/open_r1/trainer/grpo_trainer_mp.py",
+      "sha": "bf07776d90dd6762f30251837cd82b7ea9807f29",
+      "mode": "100644",
+      "bytes": 31600
+    },
+    {
+      "path": "src/virft/src/open_r1/trainer/history/grpo_trainer_v1.py",
+      "sha": "add7b91353b7589a17087c4a0cb8bc7404dda5fc",
+      "mode": "100644",
+      "bytes": 31409
+    },
+    {
+      "path": "src/virft/src/open_r1/trainer/history/vllm_grpo_trainer_v1.py",
+      "sha": "aebefacc9ef3e428af9d1663d585de4d77ff32b8",
+      "mode": "100644",
+      "bytes": 36350
+    },
+    {
+      "path": "src/virft/src/open_r1/trainer/vllm_grpo_trainer.py",
+      "sha": "21404d5b8bb7c0427fd6557bd4633eb177dc5d22",
+      "mode": "100644",
+      "bytes": 37272
+    },
+    {
+      "path": "src/virft/src/open_r1/trainer/vllm_grpo_trainer_modified.py",
+      "sha": "ed69382735a4a4a45037b729d6ed7bff5851bd2f",
+      "mode": "100644",
+      "bytes": 35475
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}

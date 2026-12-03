@@ -1,0 +1,6 @@
+Original source: https://github.com/Liuziyu77/Visual-RFT
+Resolved source: https://github.com/Liuziyu77/Visual-RFT
+Imported upstream SHA: 2ffad63b25ddd79bfe25d3e046645401201c89d6
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
