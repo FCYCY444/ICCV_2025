@@ -1,0 +1,6 @@
+Original source: https://github.com/Nu1sance/MessDet
+Resolved source: https://github.com/Nu1sance/MessDet
+Imported upstream SHA: 094f485b38078bf0a48acce2a677b7b44237e99d
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
