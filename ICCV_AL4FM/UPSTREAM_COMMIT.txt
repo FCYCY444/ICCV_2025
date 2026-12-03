@@ -1,0 +1,6 @@
+Original source: https://github.com/mburges-cvl/ICCV_AL4FM
+Resolved source: https://github.com/mburges-cvl/ICCV_AL4FM
+Imported upstream SHA: 8413435fd5c5e74f0cf93348f3546708107b461a
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03

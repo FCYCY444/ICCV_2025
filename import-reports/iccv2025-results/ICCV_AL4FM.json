@@ -1,0 +1,1459 @@
+{
+  "folder": "ICCV_AL4FM",
+  "repo": "mburges-cvl/ICCV_AL4FM",
+  "resolved_repo": "mburges-cvl/ICCV_AL4FM",
+  "status": "imported",
+  "upstream_commit": "8413435fd5c5e74f0cf93348f3546708107b461a",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "bf26827c7e2afdd6199615aac366d0e113b55c4cf5faad033ef9570e23ca96d2",
+  "scope_paths": [],
+  "license_label": "MIT",
+  "source_file_count": 238,
+  "code_file_count": 161,
+  "source_bytes": 21820001,
+  "example_file": "backend/server.py",
+  "omitted": [
+    {
+      "path": "backend/object_detectors/geography-aware-ssl",
+      "sha": "425173156d33a9e26ec1682e4ddee6712406308c",
+      "mode": "160000",
+      "reason": "submodule"
+    }
+  ],
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha": "76dd45c6133de3ad1952f26d7f9dc009915e77ac",
+      "mode": "100644",
+      "bytes": 4999
+    },
+    {
+      "path": "LICENSE",
+      "sha": "5263fdcdeccf97de56e783ab2a2c405475a6c6aa",
+      "mode": "100644",
+      "bytes": 1070
+    },
+    {
+      "path": "README.md",
+      "sha": "d45caaa5218e1f9b25a21fb144ac8b3ae8cfee96",
+      "mode": "100644",
+      "bytes": 11368
+    },
+    {
+      "path": "assets/active_learning.png",
+      "sha": "5480ae9f8361b24daa0fe0c4f530ecb2d32b5188",
+      "mode": "100644",
+      "bytes": 1275317
+    },
+    {
+      "path": "assets/al_interface.png",
+      "sha": "6e62c96134d1e31a3bd51c52f96dbf61959b5c8a",
+      "mode": "100644",
+      "bytes": 364291
+    },
+    {
+      "path": "assets/dior_AP50_curve.svg",
+      "sha": "b8719dfe2223f44680dff7fe66fc9e1cd307998b",
+      "mode": "100644",
+      "bytes": 42551
+    },
+    {
+      "path": "assets/dotav2_AP50_curve.svg",
+      "sha": "0c250e3046ed3d86540448a44fe2988d93d147ac",
+      "mode": "100644",
+      "bytes": 42255
+    },
+    {
+      "path": "assets/fair1m_AP50_curve.svg",
+      "sha": "577cf3fbe6fd8bbb957a5590caf3e784ad720c81",
+      "mode": "100644",
+      "bytes": 43029
+    },
+    {
+      "path": "assets/hrsc2016_AP50_curve.svg",
+      "sha": "4cc5895cadc74c149fc66f18072d0580840b9c05",
+      "mode": "100644",
+      "bytes": 42443
+    },
+    {
+      "path": "assets/wafflehome_AP50_curve.svg",
+      "sha": "595040f993d08ed46cdbe651ae4f814291a8a123",
+      "mode": "100644",
+      "bytes": 52682
+    },
+    {
+      "path": "backend/README.md",
+      "sha": "6bde62d6daa35f3c5c0b69f5ab3642f20c21f789",
+      "mode": "100644",
+      "bytes": 7505
+    },
+    {
+      "path": "backend/al_methods/FAST/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "backend/al_methods/FAST/box_ops.py",
+      "sha": "2dadfc5f32d96337b657e33e086c2b24ac376ce3",
+      "mode": "100644",
+      "bytes": 1617
+    },
+    {
+      "path": "backend/al_methods/FAST/diversity_sampler.py",
+      "sha": "899df15f826790259b626c59ae104489e0b5f87e",
+      "mode": "100644",
+      "bytes": 12796
+    },
+    {
+      "path": "backend/al_methods/FAST/matcher.py",
+      "sha": "5022705ed044d57cbf143350d2560993da9a206e",
+      "mode": "100644",
+      "bytes": 8837
+    },
+    {
+      "path": "backend/al_methods/FAST/sample_fast_main.py",
+      "sha": "782441708663c704ecc610f26d36637c65ce5b9c",
+      "mode": "100644",
+      "bytes": 8199
+    },
+    {
+      "path": "backend/al_methods/FAST/uncertainty_sampler.py",
+      "sha": "d0e862ad4a6da51b04151138a6897cd864799519",
+      "mode": "100644",
+      "bytes": 3026
+    },
+    {
+      "path": "backend/environment.yml",
+      "sha": "75b30858b03770bd66c7b53be088aa247c2f8ed9",
+      "mode": "100644",
+      "bytes": 339
+    },
+    {
+      "path": "backend/object_detectors/rf-detr/CITATION.cff",
+      "sha": "602a3315e63d8f6b3f8d6171de7bbd6b4836ac97",
+      "mode": "100644",
+      "bytes": 762
+    },
+    {
+      "path": "backend/object_detectors/rf-detr/CONTRIBUTING.md",
+      "sha": "086034bc3bf2e712e1456688110b71a9abebbc5a",
+      "mode": "100644",
+      "bytes": 4253
+    },
+    {
+      "path": "backend/object_detectors/rf-detr/LICENSE",
+      "sha": "56db37c53b61c7976042682a83d85383a6bf6007",
+      "mode": "100644",
+      "bytes": 11345
+    },
+    {
+      "path": "backend/object_detectors/rf-detr/README.md",
+      "sha": "f84550aae6645f3244df12ffcaf4b70e2d776cae",
+      "mode": "100644",
+      "bytes": 27325
+    },
+    {
+      "path": "backend/object_detectors/rf-detr/__init__.py",
+      "sha": "d6c953700e1a047eb16985cc121affb1d5c2f2d1",
+      "mode": "100644",
+      "bytes": 459
+    },
+    {
+      "path": "backend/object_detectors/rf-detr/assets/results.png",
+      "sha": "7b82f029fa5992e9189b018d080f49d3d22a4910",
+      "mode": "100644",
+      "bytes": 183171
+    },
+    {
+      "path": "backend/object_detectors/rf-detr/assets/test.jpg",
+      "sha": "cc09413e61e9d2b967a131fc1bbd6a7a6c128060",
+      "mode": "100644",
+      "bytes": 3399344
+    },
+    {
+      "path": "backend/object_detectors/rf-detr/assets/test_annotated.jpg",
+      "sha": "dfe32200f86af7efa01cd5ef0e4ee54d1f25f740",
+      "mode": "100644",
+      "bytes": 944151
+    },
+    {
+      "path": "backend/object_detectors/rf-detr/cli/main.py",
+      "sha": "5a9114ad8d1a1a5b1b142aeed2a0b16bfc99cb3d",
+      "mode": "100644",
+      "bytes": 3062
+    },
+    {
+      "path": "backend/object_detectors/rf-detr/config.py",
+      "sha": "ba6df1bfa19bbf8396f42aab69860cac66983286",
+      "mode": "100644",
+      "bytes": 3147
+    },
+    {
+      "path": "backend/object_detectors/rf-detr/datasets/__init__.py",
+      "sha": "e904693cb9248d86e74ce013108e3d1e4e2f4888",
+      "mode": "100644",
+      "bytes": 1497
+    },
+    {
+      "path": "backend/object_detectors/rf-detr/datasets/coco.py",
+      "sha": "e4169b87a2f47f98316e0c9b985c63b47e7d31e5",
+      "mode": "100644",
+      "bytes": 9943
+    },
+    {
+      "path": "backend/object_detectors/rf-detr/datasets/coco_eval.py",
+      "sha": "7d0c009dcb16c7d91b60ae774d50931cc7fd6f53",
+      "mode": "100644",
+      "bytes": 9657
+    },
+    {
+      "path": "backend/object_detectors/rf-detr/datasets/o365.py",
+      "sha": "b9327fe890c471edcc66d184ce69b15f34b182a7",
+      "mode": "100644",
+      "bytes": 2220
+    },
+    {
+      "path": "backend/object_detectors/rf-detr/datasets/transforms.py",
+      "sha": "19adb7720ea42ffff9cab242061371004ffb8bc9",
+      "mode": "100644",
+      "bytes": 15775
+    },
+    {
+      "path": "backend/object_detectors/rf-detr/deploy/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "backend/object_detectors/rf-detr/deploy/_onnx/__init__.py",
+      "sha": "65713d872b1fe1f7e48a7c3b9431bb2c40dfe5c5",
+      "mode": "100644",
+      "bytes": 461
+    },
+    {
+      "path": "backend/object_detectors/rf-detr/deploy/_onnx/optimizer.py",
+      "sha": "4a511ea60709d14e05ed573d3d9bc6fff355f7b3",
+      "mode": "100644",
+      "bytes": 34238
+    },
+    {
+      "path": "backend/object_detectors/rf-detr/deploy/_onnx/symbolic.py",
+      "sha": "467b6e11a3e894d5a6d5244691b960519d76a45e",
+      "mode": "100644",
+      "bytes": 1145
+    },
+    {
+      "path": "backend/object_detectors/rf-detr/deploy/benchmark.py",
+      "sha": "5a3dbcf11314ff7dfa7f304dc325840c38474715",
+      "mode": "100644",
+      "bytes": 21803
+    },
+    {
+      "path": "backend/object_detectors/rf-detr/deploy/export.py",
+      "sha": "e1b325cfde5b58618c238f31f5a638e9520749ff",
+      "mode": "100644",
+      "bytes": 10213
+    },
+    {
+      "path": "backend/object_detectors/rf-detr/deploy/requirements.txt",
+      "sha": "77d9360b29396d623d1419df0a4e9ce4c298e16f",
+      "mode": "100644",
+      "bytes": 93
+    },
+    {
+      "path": "backend/object_detectors/rf-detr/detr.py",
+      "sha": "b2c7ff70aac0ee6b7569cdda76379f998c602aeb",
+      "mode": "100644",
+      "bytes": 13077
+    },
+    {
+      "path": "backend/object_detectors/rf-detr/engine.py",
+      "sha": "8dc9c638d0eb80ad9d939c143ecc16ca9afac5ac",
+      "mode": "100644",
+      "bytes": 12433
+    },
+    {
+      "path": "backend/object_detectors/rf-detr/main.py",
+      "sha": "62595970c223276a1f885576c3ad013aba9d2042",
+      "mode": "100644",
+      "bytes": 49975
+    },
+    {
+      "path": "backend/object_detectors/rf-detr/models/__init__.py",
+      "sha": "ba018eb63e1d04e9d83187dea9f07c07c507ba04",
+      "mode": "100644",
+      "bytes": 956
+    },
+    {
+      "path": "backend/object_detectors/rf-detr/models/backbone/__init__.py",
+      "sha": "9c465641d29764d12a91547f946b40c970e2e4e7",
+      "mode": "100644",
+      "bytes": 3119
+    },
+    {
+      "path": "backend/object_detectors/rf-detr/models/backbone/backbone.py",
+      "sha": "4bd6db3b2dd8db25ab3a3ed6e9a3e0126f9edfad",
+      "mode": "100644",
+      "bytes": 7505
+    },
+    {
+      "path": "backend/object_detectors/rf-detr/models/backbone/base.py",
+      "sha": "70c7a5af918a8a8409d7851f878b109790e0e333",
+      "mode": "100644",
+      "bytes": 719
+    },
+    {
+      "path": "backend/object_detectors/rf-detr/models/backbone/dinov2.py",
+      "sha": "b5cfaa832db7ac6446f88597101165f83f0fe17e",
+      "mode": "100644",
+      "bytes": 6818
+    },
+    {
+      "path": "backend/object_detectors/rf-detr/models/backbone/dinov2_configs/dinov2_base.json",
+      "sha": "1bcba88ac59b69dfbb2bf48aa3d986918b59e9a8",
+      "mode": "100644",
+      "bytes": 591
+    },
+    {
+      "path": "backend/object_detectors/rf-detr/models/backbone/dinov2_configs/dinov2_large.json",
+      "sha": "9a9c7d228e9119ab6898af188815e5236d98a46b",
+      "mode": "100644",
+      "bytes": 592
+    },
+    {
+      "path": "backend/object_detectors/rf-detr/models/backbone/dinov2_configs/dinov2_small.json",
+      "sha": "aa05bd92ba5e00ca4ba1893afd4538c8d4df5bc6",
+      "mode": "100644",
+      "bytes": 590
+    },
+    {
+      "path": "backend/object_detectors/rf-detr/models/backbone/dinov2_configs/dinov2_with_registers_base.json",
+      "sha": "b01f45b32ac1c6b650b5a0a3aef493eec9d4b46b",
+      "mode": "100644",
+      "bytes": 1129
+    },
+    {
+      "path": "backend/object_detectors/rf-detr/models/backbone/dinov2_configs/dinov2_with_registers_large.json",
+      "sha": "ea63daa9320337770fb20727e1958da767fd786f",
+      "mode": "100644",
+      "bytes": 1098
+    },
+    {
+      "path": "backend/object_detectors/rf-detr/models/backbone/dinov2_configs/dinov2_with_registers_small.json",
+      "sha": "55c93122b935d75f39c7c5cb616d76799f18fa5c",
+      "mode": "100644",
+      "bytes": 1096
+    },
+    {
+      "path": "backend/object_detectors/rf-detr/models/backbone/dinov2_with_windowed_attn.py",
+      "sha": "ee2bd7a8bcb01b26961d004d981cd9460c19a0ed",
+      "mode": "100644",
+      "bytes": 54304
+    },
+    {
+      "path": "backend/object_detectors/rf-detr/models/backbone/projector.py",
+      "sha": "dbf41719fabcd4a1a08793577a936cd457439f36",
+      "mode": "100644",
+      "bytes": 12806
+    },
+    {
+      "path": "backend/object_detectors/rf-detr/models/lwdetr.py",
+      "sha": "7cda316544512ef1a087d98dac1beee7e057f4d0",
+      "mode": "100644",
+      "bytes": 32804
+    },
+    {
+      "path": "backend/object_detectors/rf-detr/models/matcher.py",
+      "sha": "92c022eda0d7b8e17850482f7174e1c1a025f502",
+      "mode": "100644",
+      "bytes": 6576
+    },
+    {
+      "path": "backend/object_detectors/rf-detr/models/ops/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "backend/object_detectors/rf-detr/models/ops/functions/__init__.py",
+      "sha": "3799be9a4dea6eb2633a7dab4a15150de069c08a",
+      "mode": "100644",
+      "bytes": 969
+    },
+    {
+      "path": "backend/object_detectors/rf-detr/models/ops/functions/ms_deform_attn_func.py",
+      "sha": "6394331715837aefd80afa1228adde1fddc00a8b",
+      "mode": "100644",
+      "bytes": 2750
+    },
+    {
+      "path": "backend/object_detectors/rf-detr/models/ops/modules/__init__.py",
+      "sha": "f82cb1ad9d634a87b54ba6a71b58a230bcade5fe",
+      "mode": "100644",
+      "bytes": 584
+    },
+    {
+      "path": "backend/object_detectors/rf-detr/models/ops/modules/ms_deform_attn.py",
+      "sha": "74cf90159e9cc96260fff11592187f0c69925469",
+      "mode": "100644",
+      "bytes": 7300
+    },
+    {
+      "path": "backend/object_detectors/rf-detr/models/position_encoding.py",
+      "sha": "82250196267d943624e3ce66b54ce6f1069f1865",
+      "mode": "100644",
+      "bytes": 6084
+    },
+    {
+      "path": "backend/object_detectors/rf-detr/models/transformer.py",
+      "sha": "2bf65eb5df6657122c797c9992b5768d87f1b706",
+      "mode": "100644",
+      "bytes": 27038
+    },
+    {
+      "path": "backend/object_detectors/rf-detr/py.typed",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "backend/object_detectors/rf-detr/pyproject.toml",
+      "sha": "e452de6a62e2a626bffecdaf9489a3634c736c74",
+      "mode": "100644",
+      "bytes": 2194
+    },
+    {
+      "path": "backend/object_detectors/rf-detr/util/__init__.py",
+      "sha": "c299cbb02686a10e8c5961571b36aa2dd5547f46",
+      "mode": "100644",
+      "bytes": 715
+    },
+    {
+      "path": "backend/object_detectors/rf-detr/util/benchmark.py",
+      "sha": "3d78ee42bbf563df608103b9562e5b1bd9665ac4",
+      "mode": "100644",
+      "bytes": 21687
+    },
+    {
+      "path": "backend/object_detectors/rf-detr/util/box_ops.py",
+      "sha": "bb940e933f9b133ab5fce4d01fa458c6ab713ee6",
+      "mode": "100644",
+      "bytes": 3183
+    },
+    {
+      "path": "backend/object_detectors/rf-detr/util/coco_classes.py",
+      "sha": "b09dd9718df9d3bd9be7631caef55d01c71416ee",
+      "mode": "100644",
+      "bytes": 1511
+    },
+    {
+      "path": "backend/object_detectors/rf-detr/util/drop_scheduler.py",
+      "sha": "a2ade55b3ae67d82e3d543cfa883f98618994a6d",
+      "mode": "100644",
+      "bytes": 1396
+    },
+    {
+      "path": "backend/object_detectors/rf-detr/util/early_stopping.py",
+      "sha": "b0172cee7d330238975dd3422b023c25c49b55da",
+      "mode": "100644",
+      "bytes": 2999
+    },
+    {
+      "path": "backend/object_detectors/rf-detr/util/files.py",
+      "sha": "ba6e461d529d91b7ba314504ceed59a251c1df9a",
+      "mode": "100644",
+      "bytes": 507
+    },
+    {
+      "path": "backend/object_detectors/rf-detr/util/get_param_dicts.py",
+      "sha": "f70e068efbac2c1b0d5771e3d7095db1ce7e973e",
+      "mode": "100644",
+      "bytes": 2747
+    },
+    {
+      "path": "backend/object_detectors/rf-detr/util/metrics.py",
+      "sha": "11978d707f295d4c119e49a0da03ede76ac00501",
+      "mode": "100644",
+      "bytes": 10850
+    },
+    {
+      "path": "backend/object_detectors/rf-detr/util/misc.py",
+      "sha": "d75dff72e63a155ddc8b86b201d67951e79dfeef",
+      "mode": "100644",
+      "bytes": 17430
+    },
+    {
+      "path": "backend/object_detectors/rf-detr/util/obj365_to_coco_model.py",
+      "sha": "f811b95765e41fe9bfd354b809bba76a92dec783",
+      "mode": "100644",
+      "bytes": 8753
+    },
+    {
+      "path": "backend/object_detectors/rf-detr/util/utils.py",
+      "sha": "3cac580d47e7103e8a475a747a2428a540776895",
+      "mode": "100644",
+      "bytes": 3993
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/LICENSE",
+      "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "mode": "100644",
+      "bytes": 11357
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/README.md",
+      "sha": "9063f80ccc388946bef58c752c31a0c4abfe922b",
+      "mode": "100644",
+      "bytes": 8944
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/README_cn.md",
+      "sha": "8571b46c05638864384b126c78b46b3d2da86fb1",
+      "mode": "100644",
+      "bytes": 3729
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/configs/dataset/coco_detection.yml",
+      "sha": "b986717cb3e283e03d2f9a745cce9f5e905c7da2",
+      "mode": "100644",
+      "bytes": 931
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/configs/dataset/dior_detection.yml",
+      "sha": "c8338b91866899947b275cbe4d4372312b19b286",
+      "mode": "100644",
+      "bytes": 993
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/configs/dataset/dotav2_detection.yml",
+      "sha": "cb9c9a515588ae03494b9b7c158619c15231c69a",
+      "mode": "100644",
+      "bytes": 966
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/configs/dataset/voc_detection.yml",
+      "sha": "e6ba2dc4888562c7f363ad138cd718da155e92e5",
+      "mode": "100644",
+      "bytes": 700
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/configs/rtdetr/include/dataloader.yml",
+      "sha": "152e24d1dbd8d5a7ec8fd9603a070b15ca174b78",
+      "mode": "100644",
+      "bytes": 945
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/configs/rtdetr/include/optimizer.yml",
+      "sha": "29abdd8b7e3076a92a71f88220a645b3bf88f9a9",
+      "mode": "100644",
+      "bytes": 611
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/configs/rtdetr/include/rtdetr_r50vd.yml",
+      "sha": "f21615e83a90d07aed135b6853da5b64c1358984",
+      "mode": "100644",
+      "bytes": 1224
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/configs/rtdetr/readme.md",
+      "sha": "46ccd52fa6754a034db4f408132766a688144577",
+      "mode": "100644",
+      "bytes": 5648
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/configs/rtdetr/rtdetr_r101vd_6x_coco.yml",
+      "sha": "82dc545c82dd020de979e72ff10fa6e6547fe738",
+      "mode": "100644",
+      "bytes": 621
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/configs/rtdetr/rtdetr_r18vd_6x_coco.yml",
+      "sha": "5e4f95a6e68ee42fbdb67fc6909caa3e5803faf0",
+      "mode": "100644",
+      "bytes": 772
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/configs/rtdetr/rtdetr_r34vd_6x_coco.yml",
+      "sha": "f857644ce34bb547b9f3e493294192a8a137ceae",
+      "mode": "100644",
+      "bytes": 772
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/configs/rtdetr/rtdetr_r50vd_6x_coco.yml",
+      "sha": "bc39f4a653b57a3fd28789397ba998a870af00ac",
+      "mode": "100644",
+      "bytes": 211
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/configs/rtdetr/rtdetr_r50vd_m_6x_coco.yml",
+      "sha": "25d5ad849d06da160bada36446eb562932d25a12",
+      "mode": "100644",
+      "bytes": 579
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/configs/rtdetrv2/include/dataloader.yml",
+      "sha": "2bb532df3e944bc2fc02b13e2ad1f28e3b6ff19f",
+      "mode": "100644",
+      "bytes": 1184
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/configs/rtdetrv2/include/optimizer.yml",
+      "sha": "189a9a1dd2637931656a6f352cc87a398b423ac9",
+      "mode": "100644",
+      "bytes": 514
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/configs/rtdetrv2/include/rtdetrv2_r50_fmow.yml",
+      "sha": "8cffeea92f6324e494ce5743c6d4ad6671db74b4",
+      "mode": "100644",
+      "bytes": 1470
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/configs/rtdetrv2/include/rtdetrv2_r50vd.yml",
+      "sha": "a5c14909b35f90071ba0088f3a90ad7a4644961c",
+      "mode": "100644",
+      "bytes": 1370
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/configs/rtdetrv2/rtdetrv2_hgnetv2_h_6x_coco.yml",
+      "sha": "7bb3546126170ba2613c5517b07dc9e9025a8b36",
+      "mode": "100644",
+      "bytes": 761
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/configs/rtdetrv2/rtdetrv2_hgnetv2_l_6x_coco.yml",
+      "sha": "5602496ebad8b1c7a91a6faf00c39aead1be0aea",
+      "mode": "100644",
+      "bytes": 611
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/configs/rtdetrv2/rtdetrv2_hgnetv2_x_6x_coco.yml",
+      "sha": "b85d8a504e17c9ffb447548bf39dae2f086a7c36",
+      "mode": "100644",
+      "bytes": 738
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/configs/rtdetrv2/rtdetrv2_r101vd_6x_coco.yml",
+      "sha": "f0171debebb724a533e4f15d70103aaeb0979c1c",
+      "mode": "100644",
+      "bytes": 626
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/configs/rtdetrv2/rtdetrv2_r18vd_120e_coco.yml",
+      "sha": "0a4557bcf4bb1b982ebc4f0140529214b2a6ac69",
+      "mode": "100644",
+      "bytes": 643
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/configs/rtdetrv2/rtdetrv2_r18vd_120e_voc.yml",
+      "sha": "28b9873b11fce5fd18e15d9ba10af37a8f4dabee",
+      "mode": "100644",
+      "bytes": 664
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/configs/rtdetrv2/rtdetrv2_r18vd_dsp_3x_coco.yml",
+      "sha": "a3a3a58bc9f988e7ef5d97aeceb9d84ccb471c61",
+      "mode": "100644",
+      "bytes": 792
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/configs/rtdetrv2/rtdetrv2_r18vd_sp1_120e_coco.yml",
+      "sha": "ed029c1162d570507c1a238f456a58839e5879b1",
+      "mode": "100644",
+      "bytes": 671
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/configs/rtdetrv2/rtdetrv2_r18vd_sp2_120e_coco.yml",
+      "sha": "c75d0d77c413c98e1ad33540a08f03ee6a5511e8",
+      "mode": "100644",
+      "bytes": 671
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/configs/rtdetrv2/rtdetrv2_r18vd_sp3_120e_coco.yml",
+      "sha": "2a00b1c4bb943fa15e52e33de14017f7a7ec68af",
+      "mode": "100644",
+      "bytes": 671
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/configs/rtdetrv2/rtdetrv2_r34vd_120e_coco.yml",
+      "sha": "348c0e952105dab1dc2bdeddda3843011fedb071",
+      "mode": "100644",
+      "bytes": 908
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/configs/rtdetrv2/rtdetrv2_r34vd_dsp_1x_coco.yml",
+      "sha": "064d5f365aa5bac5718617cdf0093bcc896e6f94",
+      "mode": "100644",
+      "bytes": 1037
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/configs/rtdetrv2/rtdetrv2_r50_fmow_dior.yml",
+      "sha": "26d789bf952e2a891b0172f6ae5f512765aed61e",
+      "mode": "100644",
+      "bytes": 1608
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/configs/rtdetrv2/rtdetrv2_r50_fmow_dotav2.yml",
+      "sha": "bdc379bc69c1b8566ac80677cc3fc0b9a034fc52",
+      "mode": "100644",
+      "bytes": 1640
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/configs/rtdetrv2/rtdetrv2_r50vd_6x_coco.yml",
+      "sha": "63f0bd6901179a62bb97674e7e385c9bd34b78df",
+      "mode": "100644",
+      "bytes": 473
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/configs/rtdetrv2/rtdetrv2_r50vd_dsp_1x_coco.yml",
+      "sha": "1c1cfadcaafb44da034753ac64aa29133000bfa8",
+      "mode": "100644",
+      "bytes": 494
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/configs/rtdetrv2/rtdetrv2_r50vd_m_7x_coco.yml",
+      "sha": "43ab1136ed8a7c7e339b05e6655291639b962ae9",
+      "mode": "100644",
+      "bytes": 702
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/configs/rtdetrv2/rtdetrv2_r50vd_m_dsp_3x_coco.yml",
+      "sha": "af617ff5a1b0c8ae50d071d6fd29560c84e206df",
+      "mode": "100644",
+      "bytes": 835
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/configs/runtime.yml",
+      "sha": "4217b9e96b29f6b942fc6152fffdff072a0a725d",
+      "mode": "100644",
+      "bytes": 234
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/dataset/readme.md",
+      "sha": "98caafc2fa5864ad1a020d06bd8abf9deb5a881e",
+      "mode": "100644",
+      "bytes": 83
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/hubconf.py",
+      "sha": "84a664c26d837e35314aab835d5e85a2e3d10a20",
+      "mode": "100644",
+      "bytes": 5800
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/references/deploy/readme.md",
+      "sha": "ed3c9a4c825f36f59bae392886d04baebff34c1a",
+      "mode": "100644",
+      "bytes": 14
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/references/deploy/rtdetrv2_onnxruntime.py",
+      "sha": "04602b294af34429affb6ccb3f504a978ce869cc",
+      "mode": "100644",
+      "bytes": 1756
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/references/deploy/rtdetrv2_openvino.py",
+      "sha": "57cb066400d47fe813a207d5da71d7c41142cd36",
+      "mode": "100644",
+      "bytes": 123
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/references/deploy/rtdetrv2_tensorrt.py",
+      "sha": "8ca3f834fe68817768c504bba8ac43e55046609e",
+      "mode": "100644",
+      "bytes": 7740
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/references/deploy/rtdetrv2_torch.py",
+      "sha": "751618c93edaf72af18313c4454ae381e02faca5",
+      "mode": "100644",
+      "bytes": 2637
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/requirements.txt",
+      "sha": "f8ecc1e7bbd90107ed8ee84dc5efb73531de7c55",
+      "mode": "100644",
+      "bytes": 75
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/__init__.py",
+      "sha": "9000c508259d81d193c827233604070c654378ef",
+      "mode": "100644",
+      "bytes": 153
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/core/__init__.py",
+      "sha": "83900d47e492495cdc042a9a9e16f781d886c5f9",
+      "mode": "100644",
+      "bytes": 205
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/core/_config.py",
+      "sha": "0a5a6767960dc5ef0d565861aea92b8ca74a7bb2",
+      "mode": "100644",
+      "bytes": 9167
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/core/workspace.py",
+      "sha": "abed1942728e438ec3137b2ed00ad03d5806da5b",
+      "mode": "100644",
+      "bytes": 5483
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/core/yaml_config.py",
+      "sha": "827af81b0f570f3d926d56797f040258e8886320",
+      "mode": "100644",
+      "bytes": 7043
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/core/yaml_utils.py",
+      "sha": "4977b896d11afbb40a03e75805b81df43fee7109",
+      "mode": "100644",
+      "bytes": 3041
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/data/__init__.py",
+      "sha": "be1dc0f12529416f99c5cffebe7f4c801d1db11c",
+      "mode": "100644",
+      "bytes": 470
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/data/_misc.py",
+      "sha": "df3f3f010989ac82d361687dcfa830ed9ddc9b18",
+      "mode": "100644",
+      "bytes": 1931
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/data/dataloader.py",
+      "sha": "369983d5468eaf8db7125d2b2e4355f8dc19fda8",
+      "mode": "100644",
+      "bytes": 2919
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/data/dataset/__init__.py",
+      "sha": "61985ffbd10e2ba5f0d15f55fc18088e956bf3c7",
+      "mode": "100644",
+      "bytes": 457
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/data/dataset/_dataset.py",
+      "sha": "85f98e6132d4205f30f5c7039d5899b3669ba305",
+      "mode": "100644",
+      "bytes": 670
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/data/dataset/cifar_dataset.py",
+      "sha": "dcb44263f9cbf4bf0d4941922721d76c9a79725f",
+      "mode": "100644",
+      "bytes": 556
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/data/dataset/coco_dataset.py",
+      "sha": "cfcbeb9d80cf313e3cbdf5eec4b4ea8faf36d85a",
+      "mode": "100644",
+      "bytes": 7959
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/data/dataset/coco_eval.py",
+      "sha": "2684e1aa5f8393c04632e2ca530df16ac22a24b5",
+      "mode": "100644",
+      "bytes": 7294
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/data/dataset/coco_utils.py",
+      "sha": "c82118274c16316dbe69454c531e4a638c43ceb4",
+      "mode": "100644",
+      "bytes": 6794
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/data/dataset/voc_detection.py",
+      "sha": "bc69b2674af7b3f7413aae7ff41e2d9f92af0484",
+      "mode": "100644",
+      "bytes": 2957
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/data/dataset/voc_eval.py",
+      "sha": "5fcb01bae764cfe5c0961e34a5c6d9b207464010",
+      "mode": "100644",
+      "bytes": 163
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/data/transforms/__init__.py",
+      "sha": "e52c5812b84b131d90203546b4764af397a8a750",
+      "mode": "100644",
+      "bytes": 383
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/data/transforms/_transforms.py",
+      "sha": "107a6f1c62c2038ec3f2ba7a43eae0194009d877",
+      "mode": "100644",
+      "bytes": 4752
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/data/transforms/container.py",
+      "sha": "3c1822d4eaa145db9d697914b0bc7ee91f94b523",
+      "mode": "100644",
+      "bytes": 2883
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/data/transforms/functional.py",
+      "sha": "d040a9c93c7ffa11014a91887624cc0509e86b4c",
+      "mode": "100644",
+      "bytes": 5915
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/data/transforms/mosaic.py",
+      "sha": "5d609a60948eba986d8d5b59668a3b8fdaced4cc",
+      "mode": "100644",
+      "bytes": 2549
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/data/transforms/presets.py",
+      "sha": "982082d12a78f90fa554ad8bec37098c34bc297b",
+      "mode": "100644",
+      "bytes": 57
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/misc/__init__.py",
+      "sha": "6badd23a4d625024747caa9e4e5851b90cf93766",
+      "mode": "100644",
+      "bytes": 186
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/misc/box_ops.py",
+      "sha": "48cff3baeefb362743c48210684cce6e42bf1386",
+      "mode": "100644",
+      "bytes": 2847
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/misc/dist_utils.py",
+      "sha": "1015963ed3c7db26ce7dbca68d3e254606695d5c",
+      "mode": "100644",
+      "bytes": 7130
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/misc/lazy_loader.py",
+      "sha": "46ee2c01e992e520091b486ebf05ea0c3ebe7a28",
+      "mode": "100644",
+      "bytes": 2365
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/misc/logger.py",
+      "sha": "9dfef1f57a8554c09263f5ca5a5a0522d50880fb",
+      "mode": "100644",
+      "bytes": 8242
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/misc/profiler_utils.py",
+      "sha": "53af257715fe6dab8e83177cc5521a7ed6b27677",
+      "mode": "100644",
+      "bytes": 1712
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/misc/visualizer.py",
+      "sha": "285a16b21df32bf984c3f2677926e5f249822146",
+      "mode": "100644",
+      "bytes": 885
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/nn/__init__.py",
+      "sha": "063720803675fdb3c78a03b022fd867c135713c9",
+      "mode": "100644",
+      "bytes": 253
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/nn/arch/__init__.py",
+      "sha": "60dd444d084ef1988e60af2112e76c5026c0be24",
+      "mode": "100644",
+      "bytes": 133
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/nn/arch/classification.py",
+      "sha": "9310d9f3189935d6a78a671a83da3cd7aa470e32",
+      "mode": "100644",
+      "bytes": 955
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/nn/arch/yolo.py",
+      "sha": "0177b505b6adbae4d863048f79cec50e47870072",
+      "mode": "100644",
+      "bytes": 747
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/nn/backbone/__init__.py",
+      "sha": "22cff18328d3d86439b65f6ceb6a4d5902f51b95",
+      "mode": "100644",
+      "bytes": 402
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/nn/backbone/common.py",
+      "sha": "d817bd610d9d4d9ea8aa7d6d4dccd55c710f11d4",
+      "mode": "100644",
+      "bytes": 3007
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/nn/backbone/csp_darknet.py",
+      "sha": "df43fb21a533567f55af8974bc753e7cd81d07cc",
+      "mode": "100644",
+      "bytes": 6664
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/nn/backbone/csp_resnet.py",
+      "sha": "77493cec8137b9efe67ce183eab7bb57df044c0d",
+      "mode": "100644",
+      "bytes": 10575
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/nn/backbone/hgnetv2.py",
+      "sha": "fbca43e999dbc4eeb7993a21ae89c7542a43778a",
+      "mode": "100644",
+      "bytes": 13382
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/nn/backbone/presnet.py",
+      "sha": "693834e0fe7642d10a625f5055ae7b8365c44646",
+      "mode": "100644",
+      "bytes": 8050
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/nn/backbone/test_resnet.py",
+      "sha": "d60a79ffa6ffadb30f14fe64ef814c906d598708",
+      "mode": "100644",
+      "bytes": 2789
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/nn/backbone/timm_model.py",
+      "sha": "8c9ed9ebb87cc734d31fa7f5557b47a2cc9a3c35",
+      "mode": "100644",
+      "bytes": 2147
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/nn/backbone/torchvision_model.py",
+      "sha": "6414f53e5ec72db30f71e4277cd6d78ac5997d1b",
+      "mode": "100644",
+      "bytes": 3806
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/nn/backbone/utils.py",
+      "sha": "a49c8e99124c041b3711fedf04c700f9e442649f",
+      "mode": "100644",
+      "bytes": 1847
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/nn/criterion/__init__.py",
+      "sha": "73a92b4bd3d8b366f97bc059b46bc76cb3d06f2f",
+      "mode": "100644",
+      "bytes": 200
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/nn/criterion/det_criterion.py",
+      "sha": "21c1e0b50017c5ad181359fcc81ad22a90e4f436",
+      "mode": "100644",
+      "bytes": 7921
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/nn/postprocessor/__init__.py",
+      "sha": "e00b4d7cd48a9461437410d200a4560a286aab15",
+      "mode": "100644",
+      "bytes": 107
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/nn/postprocessor/box_revert.py",
+      "sha": "be833523a7892fe2c17409e8ff5c4d25405d03b1",
+      "mode": "100644",
+      "bytes": 1783
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/nn/postprocessor/detr_postprocessor.py",
+      "sha": "5a4dc575f8bb0c1cbf74b9a7c002f78cb4c3e5fc",
+      "mode": "100644",
+      "bytes": 2653
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/nn/postprocessor/nms_postprocessor.py",
+      "sha": "f957cdea3a0e9bbf736e67bd76cd5f45fa3bbe49",
+      "mode": "100644",
+      "bytes": 2385
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/optim/__init__.py",
+      "sha": "ecf9f094a3dd7cc2bb8d405f7c282d6b23d94d77",
+      "mode": "100644",
+      "bytes": 137
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/optim/amp.py",
+      "sha": "c1872ef688d4e8acd71b507217fe6c400435e494",
+      "mode": "100644",
+      "bytes": 194
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/optim/ema.py",
+      "sha": "ad5c00e6b06fa828c03d7f844c5c9516f2717699",
+      "mode": "100644",
+      "bytes": 3259
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/optim/optim.py",
+      "sha": "620f02856c49379e6c8667df96b79d95c1d140fe",
+      "mode": "100644",
+      "bytes": 593
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/optim/warmup.py",
+      "sha": "541f801b77a6b6d90e126843316eb79bfedc5c54",
+      "mode": "100644",
+      "bytes": 1586
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/solver/__init__.py",
+      "sha": "5e5263304636aad067d1ecc545ae3d71a7b6e918",
+      "mode": "100644",
+      "bytes": 282
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/solver/_solver.py",
+      "sha": "4358134ef0ec179103772c4e2063ff17a613489c",
+      "mode": "100644",
+      "bytes": 5880
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/solver/clas_engine.py",
+      "sha": "411cb4b7c90ac92a3033917a19e66b6ad38b480d",
+      "mode": "100644",
+      "bytes": 2397
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/solver/clas_solver.py",
+      "sha": "6c5b385b17a03fc8013016811e1361b9903d0c4b",
+      "mode": "100644",
+      "bytes": 2527
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/solver/det_engine.py",
+      "sha": "88d9ceb0f0b339b6fdf46c65cf02f07d9e3699f2",
+      "mode": "100644",
+      "bytes": 5789
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/solver/det_solver.py",
+      "sha": "a442c1898199ee61093a2daec8de215f3ef59501",
+      "mode": "100644",
+      "bytes": 5148
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/zoo/__init__.py",
+      "sha": "ee7783da5d3e0f4afc07f3265674b09c03056634",
+      "mode": "100644",
+      "bytes": 77
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/zoo/rtdetr/__init__.py",
+      "sha": "ff69606d2b3b9f795d5e483f442ff27190c7f8b8",
+      "mode": "100644",
+      "bytes": 415
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/zoo/rtdetr/box_ops.py",
+      "sha": "a3a4649cee55084c11d30bec84d1b46fdc0b5ec5",
+      "mode": "100644",
+      "bytes": 2634
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/zoo/rtdetr/conver_params.py",
+      "sha": "c9399599d0a1956e2c8e24156271d044d57cb399",
+      "mode": "100644",
+      "bytes": 2761
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/zoo/rtdetr/denoising.py",
+      "sha": "4b6f2aa9764b739a0567d6827581f6bf059e89f0",
+      "mode": "100644",
+      "bytes": 4625
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/zoo/rtdetr/hybrid_encoder.py",
+      "sha": "e7740e85749e07d8d7e12b4fac11b125bdd88681",
+      "mode": "100644",
+      "bytes": 13161
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/zoo/rtdetr/matcher.py",
+      "sha": "26664549563021fe66dea67908e46c981b1607c0",
+      "mode": "100644",
+      "bytes": 5319
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/zoo/rtdetr/rtdetr.py",
+      "sha": "7d9b38e7bd130cc7fb4c1224f4451f3abb94d5a5",
+      "mode": "100644",
+      "bytes": 960
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/zoo/rtdetr/rtdetr_criterion.py",
+      "sha": "34f592eb043d4c4d33408e3aeb74d924473c1226",
+      "mode": "100644",
+      "bytes": 13683
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/zoo/rtdetr/rtdetr_decoder.py",
+      "sha": "14ad4219499ef601f25caa28ea42cab1562be7a1",
+      "mode": "100644",
+      "bytes": 24773
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/zoo/rtdetr/rtdetr_postprocessor.py",
+      "sha": "66facdf8183763ccc47d9bcac4ce208d5185ed7a",
+      "mode": "100644",
+      "bytes": 3169
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/zoo/rtdetr/rtdetrv2_criterion.py",
+      "sha": "d9943d3c09a31b1652431787433f991295b2b7e7",
+      "mode": "100644",
+      "bytes": 13706
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/zoo/rtdetr/rtdetrv2_decoder.py",
+      "sha": "4070e7f4f27b05ea4af3973e46d6775714927841",
+      "mode": "100644",
+      "bytes": 26324
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/src/zoo/rtdetr/utils.py",
+      "sha": "475c432ebb9baaf89256541821020764249b2bba",
+      "mode": "100644",
+      "bytes": 6188
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/tools/README.md",
+      "sha": "daf649e46cc0a26268db3911b4b0fb9b063def76",
+      "mode": "100644",
+      "bytes": 649
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/tools/export_onnx.py",
+      "sha": "34617a2227a36f0c929fd9e491172129a3725cea",
+      "mode": "100644",
+      "bytes": 3259
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/tools/run_profile.py",
+      "sha": "9545d1430a0b7fa09b0ff8e76314750a23b4568f",
+      "mode": "100644",
+      "bytes": 2575
+    },
+    {
+      "path": "backend/object_detectors/rt-detr/tools/train.py",
+      "sha": "19587d9c435ac01149f2d7b4246fdeb72ef050ae",
+      "mode": "100644",
+      "bytes": 2329
+    },
+    {
+      "path": "backend/object_detectors/tools/FAIR1M/.gitattributes",
+      "sha": "7c86372433d547a9793c0010ff820763a0b8f6e3",
+      "mode": "100644",
+      "bytes": 2348
+    },
+    {
+      "path": "backend/object_detectors/tools/FAIR1M/README.md",
+      "sha": "fd02536c9395dcbe684406d644d8b0fc7e84a0c5",
+      "mode": "100644",
+      "bytes": 3091
+    },
+    {
+      "path": "backend/object_detectors/tools/active_learning_schematic.ipynb",
+      "sha": "43f7c927efc3ae68275f4841bae0b2e759f605ae",
+      "mode": "100644",
+      "bytes": 1343940
+    },
+    {
+      "path": "backend/object_detectors/tools/benchmark_sam.py",
+      "sha": "404fe90340e65094f9ceaad2d22cfbf9cd61dbc8",
+      "mode": "100644",
+      "bytes": 17573
+    },
+    {
+      "path": "backend/object_detectors/tools/demo_image_sam.ipynb",
+      "sha": "33c219c13f1b66628d4f9c93764eab18d889c446",
+      "mode": "100644",
+      "bytes": 8616
+    },
+    {
+      "path": "backend/object_detectors/tools/dinov3_foreground_segmentation.ipynb",
+      "sha": "62080a0eed5b8a7245a85ec23d127b9b35073632",
+      "mode": "100644",
+      "bytes": 19355
+    },
+    {
+      "path": "backend/object_detectors/tools/dinov3_pca.ipynb",
+      "sha": "61d536fa53b37b7b7c717c0d5dfd3be558a17e13",
+      "mode": "100644",
+      "bytes": 7847571
+    },
+    {
+      "path": "backend/object_detectors/tools/extract_sam_box_masks.py",
+      "sha": "71fa9e69514a771001d840499c9f75aec91c223d",
+      "mode": "100644",
+      "bytes": 9955
+    },
+    {
+      "path": "backend/object_detectors/tools/extract_sam_dense_masks.py",
+      "sha": "70c3dc9fcedcd12f0f16a65842879957e0aa6188",
+      "mode": "100644",
+      "bytes": 12558
+    },
+    {
+      "path": "backend/object_detectors/tools/find_and_plot_overviews.ipynb",
+      "sha": "f8eca3df58fbb77c8e3ffd83ba4f48c96b6e2a7e",
+      "mode": "100644",
+      "bytes": 1528910
+    },
+    {
+      "path": "backend/object_detectors/tools/interactive_od_schematic.ipynb",
+      "sha": "22c0244d0753373cbe92a7dda5fe6927a90d465e",
+      "mode": "100644",
+      "bytes": 603997
+    },
+    {
+      "path": "backend/object_detectors/tools/interpretable_ai_schematic.ipynb",
+      "sha": "e4d5c3ed4f1b9c876f3c322c49685c057d9b9be8",
+      "mode": "100644",
+      "bytes": 1024784
+    },
+    {
+      "path": "backend/object_detectors/tools/make_plots_attention.ipynb",
+      "sha": "19668db2dc673891d97a4c0f0644f046ec478354",
+      "mode": "100644",
+      "bytes": 903289
+    },
+    {
+      "path": "backend/object_detectors/tools/plot_examples_coco_style.ipynb",
+      "sha": "0331aec49ece9babb7ce02feecfab43474dfe60c",
+      "mode": "100644",
+      "bytes": 794501
+    },
+    {
+      "path": "backend/object_detectors/tools/plot_sam_results.ipynb",
+      "sha": "060e7722618d3366799207b3ace292b8ac9fe9e5",
+      "mode": "100644",
+      "bytes": 133731
+    },
+    {
+      "path": "backend/object_detectors/tools/preprocess_fair1m.ipynb",
+      "sha": "83d8e61712ddc30ca503f3bc6aace92c23840218",
+      "mode": "100644",
+      "bytes": 8783
+    },
+    {
+      "path": "backend/object_detectors/tools/preprocess_fmow.ipynb",
+      "sha": "e647fac7b4681da9e2205380df873690067ade2e",
+      "mode": "100644",
+      "bytes": 9415
+    },
+    {
+      "path": "backend/object_detectors/tools/preprocess_hrsc2016.ipynb",
+      "sha": "40ccd131326178f6cdf160d97500d721a2ea7663",
+      "mode": "100644",
+      "bytes": 10445
+    },
+    {
+      "path": "backend/object_detectors/tools/preprocess_xview.ipynb",
+      "sha": "30415ba3a78263041c08278e596dc92f5ec263f5",
+      "mode": "100644",
+      "bytes": 12693
+    },
+    {
+      "path": "backend/requirements.txt",
+      "sha": "21a15d025c1710535952530eda16df1b382e21d7",
+      "mode": "100644",
+      "bytes": 286
+    },
+    {
+      "path": "backend/server.py",
+      "sha": "ff5835904c53840305d913615d66859d1653187a",
+      "mode": "100644",
+      "bytes": 33159
+    },
+    {
+      "path": "backend/server_ml_functions/get_masks_for_new_ids.py",
+      "sha": "22460927c37abdb6e5b229d9a076868018c01ace",
+      "mode": "100644",
+      "bytes": 12528
+    },
+    {
+      "path": "backend/server_ml_functions/train_or_eval_od_model.py",
+      "sha": "8d0e1344c25702e604c2352a0fe1ccf9103cb6f9",
+      "mode": "100644",
+      "bytes": 3764
+    },
+    {
+      "path": "backend/server_ml_functions/utils.py",
+      "sha": "26e0dff0aebfe4132e6fb580b818475d939952e9",
+      "mode": "100644",
+      "bytes": 4755
+    },
+    {
+      "path": "frontend/README.md",
+      "sha": "6b59ed7ae59496a4792b18a3004ba714a9389233",
+      "mode": "100644",
+      "bytes": 6385
+    },
+    {
+      "path": "frontend/environment.yml",
+      "sha": "0a5e1d2d13914c8ac0e431cac0de376d8dd1d4c4",
+      "mode": "100644",
+      "bytes": 195
+    },
+    {
+      "path": "frontend/main.py",
+      "sha": "cc4e652ae262226f014e78b33d3c00ee1b8532cd",
+      "mode": "100644",
+      "bytes": 50745
+    },
+    {
+      "path": "frontend/requirements.txt",
+      "sha": "77e8638b1b17b5c087b7206037123d3a58b61fe2",
+      "mode": "100644",
+      "bytes": 180
+    },
+    {
+      "path": "frontend/utils/dataset_sync_dialogs.py",
+      "sha": "c783c962510a51a69c2c336a7e9b53603ce3d441",
+      "mode": "100644",
+      "bytes": 22767
+    },
+    {
+      "path": "frontend/utils/interactive_bounding_box.py",
+      "sha": "7d2dfe5919dfdf42341513ec24f8d41ef9d41aba",
+      "mode": "100644",
+      "bytes": 10205
+    },
+    {
+      "path": "frontend/utils/startup_dialogs.py",
+      "sha": "2266279f74b158029018ecb9ba6f8c21374061a9",
+      "mode": "100644",
+      "bytes": 36511
+    },
+    {
+      "path": "frontend/utils/synced_graphicsview.py",
+      "sha": "c81c7dc451bb77ba35db20503ff1cca2cd93182b",
+      "mode": "100644",
+      "bytes": 6401
+    },
+    {
+      "path": "frontend/utils/task_worker.py",
+      "sha": "d7cdb1a74d736b24d5fccc405820c89de87427ec",
+      "mode": "100644",
+      "bytes": 3378
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}
