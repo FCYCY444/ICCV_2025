@@ -1,0 +1,6 @@
+Original source: https://github.com/boschresearch/variance-based-pruning
+Resolved source: https://github.com/boschresearch/variance-based-pruning
+Imported upstream SHA: b6834b442b4700ef8df26ed80a2f42526b7f1287
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03

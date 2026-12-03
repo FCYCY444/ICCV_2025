@@ -1,13 +1,84 @@
 {
   "folder": "variance-based-pruning",
   "repo": "boschresearch/variance-based-pruning",
-  "status": "link_only",
   "resolved_repo": "boschresearch/variance-based-pruning",
+  "status": "imported",
+  "upstream_commit": "b6834b442b4700ef8df26ed80a2f42526b7f1287",
+  "ref": "main",
   "checked_on": "2026-12-03",
-  "license_label": "unverified",
-  "reason": "License at LICENCE is not an independently reviewed exact custom grant or a recognized standard redistribution grant. Source link only; manual review needed.",
-  "source_file_count": 0,
-  "code_file_count": 0,
+  "manifest_fingerprint": "b4a20331e4f783889f8a421ac1be9d1f7fb5a0be5aea2a8ca6190ba723afeb54",
+  "scope_paths": [],
+  "license_label": "AGPL-3.0",
+  "source_file_count": 10,
+  "code_file_count": 5,
+  "source_bytes": 214665,
+  "example_file": "src/evaluate.py",
   "omitted": [],
+  "files": [
+    {
+      "path": "3rd-party-licenses.txt",
+      "sha": "b5ccd562ddeab9b9262622d82fdbff40edebe1e4",
+      "mode": "100644",
+      "bytes": 12051
+    },
+    {
+      "path": "LICENCE",
+      "sha": "0ad25db4bd1d86c452db3f9602ccdbe172438f52",
+      "mode": "100644",
+      "bytes": 34523
+    },
+    {
+      "path": "README.md",
+      "sha": "429ad0c8c75fa3c35ae19292ec607825b28695b6",
+      "mode": "100644",
+      "bytes": 6709
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "41ab2dda210c0da026ac738911ec73227d04f417",
+      "mode": "100644",
+      "bytes": 72
+    },
+    {
+      "path": "src/evaluate.py",
+      "sha": "d1821937afd5bb04c31631480bb7f9e3f08d249a",
+      "mode": "100644",
+      "bytes": 1018
+    },
+    {
+      "path": "src/main.py",
+      "sha": "d98faeb56c5c40f72559cab54f5bab81ba80c2b4",
+      "mode": "100644",
+      "bytes": 4176
+    },
+    {
+      "path": "src/pruner.py",
+      "sha": "dd4510934610c6de26d4e3620abb59051d74729c",
+      "mode": "100644",
+      "bytes": 4769
+    },
+    {
+      "path": "src/train.py",
+      "sha": "b01381ef5025ed41ba2f7d458ee18478b210a71c",
+      "mode": "100644",
+      "bytes": 2339
+    },
+    {
+      "path": "src/utils.py",
+      "sha": "05f107b15b59958a905dbebbad40218826680dad",
+      "mode": "100644",
+      "bytes": 2984
+    },
+    {
+      "path": "variance-based-pruning.svg",
+      "sha": "b5bf606fbdc17969d6a53505665008fd01074957",
+      "mode": "100644",
+      "bytes": 146024
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
   "provenance_file": "SOURCE.md"
 }
