@@ -1,0 +1,6 @@
+Original source: https://github.com/andrehuang/loftup
+Resolved source: https://github.com/andrehuang/loftup
+Imported upstream SHA: 0751a9b3cf7d5d4d1be181abc6f44fe3f43c77d8
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
