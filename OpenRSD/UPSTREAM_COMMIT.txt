@@ -1,0 +1,6 @@
+Original source: https://github.com/floatingstarZ/OpenRSD
+Resolved source: https://github.com/floatingstarZ/OpenRSD
+Imported upstream SHA: 0627b8a5b90d98e6d38cc8a8844eb12b158bef9b
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
