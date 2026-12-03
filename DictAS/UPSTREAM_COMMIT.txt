@@ -1,0 +1,6 @@
+Original source: https://github.com/xiaozhen228/DictAS
+Resolved source: https://github.com/xiaozhen228/DictAS
+Imported upstream SHA: 6d417b07240f230b85b62d209497319dd5a84472
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
