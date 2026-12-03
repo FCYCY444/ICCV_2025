@@ -1,0 +1,1470 @@
+{
+  "folder": "SCORE",
+  "repo": "HuangShiqi128/SCORE",
+  "resolved_repo": "HuangShiqi128/SCORE",
+  "status": "imported",
+  "upstream_commit": "562cb5decbcd52a5e61fe990d4571c282dabc8b7",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "b1b31c6ffa86d51acdd824ebb345870fb86d6c0a38ae79b7fa0a8a61f2e42ee5",
+  "scope_paths": [],
+  "license_label": "Apache-2.0",
+  "source_file_count": 241,
+  "code_file_count": 125,
+  "source_bytes": 14901495,
+  "example_file": "train_net.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha": "2cb4db1895c51049d87712b54706a1a93b9c2794",
+      "mode": "100644",
+      "bytes": 3149
+    },
+    {
+      "path": "INSTALL.md",
+      "sha": "dee81a20466fb690685cf00d6d9ec3ef2c452b88",
+      "mode": "100644",
+      "bytes": 1733
+    },
+    {
+      "path": "LICENSE",
+      "sha": "f49a4e16e68b128803cc2dcea614603632b04eac",
+      "mode": "100644",
+      "bytes": 11356
+    },
+    {
+      "path": "README.md",
+      "sha": "9ed744d0aae626c6edf4b0721833a61ac064a4ce",
+      "mode": "100644",
+      "bytes": 2344
+    },
+    {
+      "path": "configs/coco/Base-COCO-InstanceSegmentation.yaml",
+      "sha": "b598a47fdf012cd747563b023e3b9a9d31126ed9",
+      "mode": "100644",
+      "bytes": 1086
+    },
+    {
+      "path": "configs/coco/maskformer2_R50_bs16_50ep.yaml",
+      "sha": "22ca5d6351d3473f2c6874ccff74e824e38f3628",
+      "mode": "100644",
+      "bytes": 1305
+    },
+    {
+      "path": "configs/score_isaid_instance.yaml",
+      "sha": "f662f106816b94d70bdb01ece288514130fb7221",
+      "mode": "100644",
+      "bytes": 1114
+    },
+    {
+      "path": "configs/score_sior_instance.yaml",
+      "sha": "d826f09213ff7b8361f9e36246d10bcbb3bad92a",
+      "mode": "100644",
+      "bytes": 1112
+    },
+    {
+      "path": "eval_isaid.sh",
+      "sha": "7599a0a16e7117e903bac5b49340fa8c717418d2",
+      "mode": "100644",
+      "bytes": 1670
+    },
+    {
+      "path": "eval_sior.sh",
+      "sha": "88104185fe1b0871f31eff3fc7f5460b68faa379",
+      "mode": "100644",
+      "bytes": 1666
+    },
+    {
+      "path": "imgs/framework.png",
+      "sha": "3e7c35a73271b3e2d89fc6d6175b1faa1efea94f",
+      "mode": "100644",
+      "bytes": 3940924
+    },
+    {
+      "path": "imgs/teaser.png",
+      "sha": "0a052d132b3e230ee3d52502789d12ccb1218777",
+      "mode": "100644",
+      "bytes": 67085
+    },
+    {
+      "path": "open_clip_training/.github/workflows/ci.yml",
+      "sha": "2681b943e987fbb2f37fbb80a185177b4d06774c",
+      "mode": "100644",
+      "bytes": 4160
+    },
+    {
+      "path": "open_clip_training/.github/workflows/clear-cache.yml",
+      "sha": "22a1a24618ed339cb429dcce0d6969299fb49cac",
+      "mode": "100644",
+      "bytes": 716
+    },
+    {
+      "path": "open_clip_training/.github/workflows/python-publish.yml",
+      "sha": "f336b13ba685130eff235f414bcecd9594e0d104",
+      "mode": "100644",
+      "bytes": 1004
+    },
+    {
+      "path": "open_clip_training/.gitignore",
+      "sha": "960651015af97b2245b5620fa282931948e3cff3",
+      "mode": "100644",
+      "bytes": 2003
+    },
+    {
+      "path": "open_clip_training/CITATION.cff",
+      "sha": "1072ddd3a6065bbf88346c2c1d6ce7681363fab8",
+      "mode": "100644",
+      "bytes": 824
+    },
+    {
+      "path": "open_clip_training/HISTORY.md",
+      "sha": "fda11a0b165104cbca9d0b11b64479a1be1ecfd8",
+      "mode": "100644",
+      "bytes": 4300
+    },
+    {
+      "path": "open_clip_training/LICENSE",
+      "sha": "5bfbf6c09daad743dbf9a98d303c0402e4099a27",
+      "mode": "100644",
+      "bytes": 1229
+    },
+    {
+      "path": "open_clip_training/MANIFEST.in",
+      "sha": "c74de18e62cf8fe3b8fa777195f7d38c90b13380",
+      "mode": "100644",
+      "bytes": 95
+    },
+    {
+      "path": "open_clip_training/Makefile",
+      "sha": "ff07eccefed3d959c77d007d2571e226a07ace60",
+      "mode": "100644",
+      "bytes": 403
+    },
+    {
+      "path": "open_clip_training/README.md",
+      "sha": "aadbcb393a2ddd4a857fea13286b159010ad52b3",
+      "mode": "100644",
+      "bytes": 28713
+    },
+    {
+      "path": "open_clip_training/docs/Interacting_with_open_clip.ipynb",
+      "sha": "09d001527c62b5e836d9f7c5d08734d25a0ba33e",
+      "mode": "100644",
+      "bytes": 6677789
+    },
+    {
+      "path": "open_clip_training/docs/Interacting_with_open_coca.ipynb",
+      "sha": "c68179335aebe87bfe1b29cb4c1224793735be94",
+      "mode": "100644",
+      "bytes": 62191
+    },
+    {
+      "path": "open_clip_training/docs/LOW_ACC.md",
+      "sha": "adcad6f227bafb115ff4e098da83657965c5038d",
+      "mode": "100644",
+      "bytes": 2841
+    },
+    {
+      "path": "open_clip_training/docs/PRETRAINED.md",
+      "sha": "5bb72a6cb0fb5e5e67aee881b4b4ac8097035de3",
+      "mode": "100644",
+      "bytes": 10810
+    },
+    {
+      "path": "open_clip_training/docs/clip_conceptual_captions.md",
+      "sha": "7ddf3152235c6b716ac08eb65d1213cf55b4d890",
+      "mode": "100644",
+      "bytes": 262
+    },
+    {
+      "path": "open_clip_training/docs/clipa.md",
+      "sha": "1d58c71a87d7cbaeb4c2a0c95ded8493892c17a7",
+      "mode": "100644",
+      "bytes": 7041
+    },
+    {
+      "path": "open_clip_training/docs/datacomp_models.md",
+      "sha": "17cb8bac1354431e1f871425c2d1899322b7aeea",
+      "mode": "100644",
+      "bytes": 7372
+    },
+    {
+      "path": "open_clip_training/docs/openclip_results.csv",
+      "sha": "8d27ffd32681aac2c5b332d4a1d57cf6e95957f6",
+      "mode": "100644",
+      "bytes": 35084
+    },
+    {
+      "path": "open_clip_training/docs/script_examples/clipa/vit_b16/i50_t16_finetune.sh",
+      "sha": "7691742b2b479c6c6f8302141290ff4557e9dfdf",
+      "mode": "100644",
+      "bytes": 719
+    },
+    {
+      "path": "open_clip_training/docs/script_examples/clipa/vit_b16/i50_t16_pretrain.sh",
+      "sha": "662c192d549180b4325a304bef71946470e78158",
+      "mode": "100644",
+      "bytes": 675
+    },
+    {
+      "path": "open_clip_training/docs/script_examples/clipa/vit_l16/i17_t16_finetune.sh",
+      "sha": "a4a03e6d49027f0c11a82d239c64beffd1340b1b",
+      "mode": "100644",
+      "bytes": 803
+    },
+    {
+      "path": "open_clip_training/docs/script_examples/clipa/vit_l16/i17_t16_pretrain.sh",
+      "sha": "ecf0c1f7ccf3a0cb7b51e45744bf3b296371d4a1",
+      "mode": "100644",
+      "bytes": 761
+    },
+    {
+      "path": "open_clip_training/docs/script_examples/clipa/vit_l16/i37_t8_finetune.sh",
+      "sha": "5437a3435488d353d3fc44ced607160e3e620ed0",
+      "mode": "100644",
+      "bytes": 803
+    },
+    {
+      "path": "open_clip_training/docs/script_examples/clipa/vit_l16/i37_t8_pretrain.sh",
+      "sha": "5dcd5c8c2822c2749040519b47f78de8a724bc14",
+      "mode": "100644",
+      "bytes": 767
+    },
+    {
+      "path": "open_clip_training/docs/script_examples/clipav2/vit_h14/i257_t32_finetunex4.sh",
+      "sha": "40b9c4a9ff0212ed0b4a1d3a8705eb5f5526e324",
+      "mode": "100644",
+      "bytes": 1130
+    },
+    {
+      "path": "open_clip_training/docs/script_examples/clipav2/vit_h14/i50_t8_pretrain.sh",
+      "sha": "f98ea9c256230b76db2ac72c25131401d9b91a67",
+      "mode": "100644",
+      "bytes": 1054
+    },
+    {
+      "path": "open_clip_training/docs/script_examples/clipav2/vit_h14/i577_t32_finetunex1.sh",
+      "sha": "232bb8fcf18e03015eb8c3fbe9f5e484819281fd",
+      "mode": "100644",
+      "bytes": 1131
+    },
+    {
+      "path": "open_clip_training/docs/script_examples/stability_example.sh",
+      "sha": "f2801ee080c1d380cecda778b50ff18007230e3f",
+      "mode": "100644",
+      "bytes": 1656
+    },
+    {
+      "path": "open_clip_training/pytest.ini",
+      "sha": "9546b10ce86328ef21697b8d134a6d5865632f35",
+      "mode": "100644",
+      "bytes": 39
+    },
+    {
+      "path": "open_clip_training/scripts/clipav1_vit_l16_i37_t8.sh",
+      "sha": "d3ff0901eb6aa5daea87f5b5e544ec73e9ccb031",
+      "mode": "100644",
+      "bytes": 269
+    },
+    {
+      "path": "open_clip_training/scripts/clipav2_vit_h14_i84_224_336_cl32_gap_datacomp1b.sh",
+      "sha": "7f22386c3223afdf5c465544a304998164a07e0b",
+      "mode": "100644",
+      "bytes": 385
+    },
+    {
+      "path": "open_clip_training/scripts/h14_224_32_finetune.sh",
+      "sha": "7026b6415f5e560efd443e1815faefe9569ba034",
+      "mode": "100644",
+      "bytes": 883
+    },
+    {
+      "path": "open_clip_training/scripts/h14_84_8_pretrain.sh",
+      "sha": "4130ee5f6324d05268df505602b43b164a6b651b",
+      "mode": "100644",
+      "bytes": 892
+    },
+    {
+      "path": "open_clip_training/setup.py",
+      "sha": "00ab400a6679904cc5009ee595738f2e21dfaa14",
+      "mode": "100644",
+      "bytes": 2104
+    },
+    {
+      "path": "open_clip_training/src/clip_adapter/clip_adapter.py",
+      "sha": "2f0407d5259bb9acd26e78f53d55a1a1222d6ed5",
+      "mode": "100644",
+      "bytes": 3959
+    },
+    {
+      "path": "open_clip_training/src/open_clip/__init__.py",
+      "sha": "23856a3f13d8ae592b343131345108b3432e43a3",
+      "mode": "100644",
+      "bytes": 1264
+    },
+    {
+      "path": "open_clip_training/src/open_clip/big_vision.py",
+      "sha": "0d7eaf3fa543dba7d7517ac566c6364a5a893796",
+      "mode": "100644",
+      "bytes": 7711
+    },
+    {
+      "path": "open_clip_training/src/open_clip/bpe_simple_vocab_16e6.txt.gz",
+      "sha": "7b5088a527f720063f044eb928eee315f63b2fc0",
+      "mode": "100644",
+      "bytes": 1356917
+    },
+    {
+      "path": "open_clip_training/src/open_clip/coca_model.py",
+      "sha": "485de1bd57b06319a215e1600b929219c77978c9",
+      "mode": "100644",
+      "bytes": 17837
+    },
+    {
+      "path": "open_clip_training/src/open_clip/constants.py",
+      "sha": "599c48c03f7a1ed97af20cbc482db27984514622",
+      "mode": "100644",
+      "bytes": 256
+    },
+    {
+      "path": "open_clip_training/src/open_clip/factory.py",
+      "sha": "af0f52b6cd476c125d94e834900d4c3475a8fc2c",
+      "mode": "100644",
+      "bytes": 18281
+    },
+    {
+      "path": "open_clip_training/src/open_clip/generation_utils.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "open_clip_training/src/open_clip/hf_configs.py",
+      "sha": "3d2067476500a7c16511af18696fc5e23b066aff",
+      "mode": "100644",
+      "bytes": 2422
+    },
+    {
+      "path": "open_clip_training/src/open_clip/hf_model.py",
+      "sha": "281a06cc5f16f41e17ba0e6ea9b5b29fab5bc076",
+      "mode": "100644",
+      "bytes": 6960
+    },
+    {
+      "path": "open_clip_training/src/open_clip/loss.py",
+      "sha": "5beaab1c32ae2a826261c337b47548adf77b53de",
+      "mode": "100644",
+      "bytes": 15383
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model.py",
+      "sha": "f2b33071dca096b0534461fe97999fbd05e100ba",
+      "mode": "100644",
+      "bytes": 24353
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/EVA01-g-14-plus.json",
+      "sha": "73f46a71e664fce987218b8eb48903e7bd895f41",
+      "mode": "100644",
+      "bytes": 401
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/EVA01-g-14.json",
+      "sha": "9d0e80f290d9491b7c46fafd576201b1258165aa",
+      "mode": "100644",
+      "bytes": 400
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/EVA02-B-16.json",
+      "sha": "3f92357287e1f6600da1e7f391cb6370d7f66de4",
+      "mode": "100644",
+      "bytes": 404
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/EVA02-E-14-plus.json",
+      "sha": "e250c2a404c86ff168c54cfcf71bc2492be1b74c",
+      "mode": "100644",
+      "bytes": 411
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/EVA02-E-14.json",
+      "sha": "4b6648e25092b151a9095e0a66956c7ebf835b16",
+      "mode": "100644",
+      "bytes": 411
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/EVA02-L-14-336.json",
+      "sha": "2bb07f3c082fd88c4e86131b272163aaacfaef9e",
+      "mode": "100644",
+      "bytes": 406
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/EVA02-L-14.json",
+      "sha": "b4c7f377bc543aa92a145358f2630a58ae9be989",
+      "mode": "100644",
+      "bytes": 406
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/RN101-quickgelu.json",
+      "sha": "d0db2c161d13138788c4609d373b023b8454d624",
+      "mode": "100644",
+      "bytes": 388
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/RN101.json",
+      "sha": "b88b4d3acbaa701c614ab0ea65fc88fcfe289c32",
+      "mode": "100644",
+      "bytes": 364
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/RN50-quickgelu.json",
+      "sha": "8c2f91260cdeb043434dc1e893cce81d4ce7f0d1",
+      "mode": "100644",
+      "bytes": 389
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/RN50.json",
+      "sha": "33aa884d54fee0076c33676831e49d5e1ffcb8f2",
+      "mode": "100644",
+      "bytes": 364
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/RN50x16.json",
+      "sha": "3161e1a2c9a839161e652a4d729c2cdc971161db",
+      "mode": "100644",
+      "bytes": 365
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/RN50x4.json",
+      "sha": "e155237f8ce1026aaaeecc80751eabe6f329f0bb",
+      "mode": "100644",
+      "bytes": 365
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/RN50x64.json",
+      "sha": "f5aaa2ee3de21ddb03cbd12766a3419bf34898c7",
+      "mode": "100644",
+      "bytes": 370
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/ViT-B-16-SigLIP-256.json",
+      "sha": "d7ad3acba6bd37701ff8f19ca5f791c6342b73d6",
+      "mode": "100644",
+      "bytes": 710
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/ViT-B-16-SigLIP-384.json",
+      "sha": "df9a25cdca5207a8954801c0f2cf28514c15a1cd",
+      "mode": "100644",
+      "bytes": 710
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/ViT-B-16-SigLIP-512.json",
+      "sha": "88b018528b2e7806cd11b95d5808136786ea0f97",
+      "mode": "100644",
+      "bytes": 710
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/ViT-B-16-SigLIP-i18n-256.json",
+      "sha": "7a28797a7e1487af986540872447a68da0dd69b2",
+      "mode": "100644",
+      "bytes": 720
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/ViT-B-16-SigLIP.json",
+      "sha": "a9f2b654a671c9bd235f351b2a253ca889758549",
+      "mode": "100644",
+      "bytes": 710
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/ViT-B-16-plus-240.json",
+      "sha": "5bbd12bcd01f64d6d0a0aa8316b129327a0d169a",
+      "mode": "100644",
+      "bytes": 295
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/ViT-B-16-plus.json",
+      "sha": "5dc1e09baccef2b15055c1bffeb9903e760101c6",
+      "mode": "100644",
+      "bytes": 295
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/ViT-B-16-quickgelu.json",
+      "sha": "ff5431ea3065d18094de94d3c87d8814d3f651fe",
+      "mode": "100644",
+      "bytes": 318
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/ViT-B-16.json",
+      "sha": "395eea77ec3907c0611531aba63459b193e67b9c",
+      "mode": "100644",
+      "bytes": 294
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/ViT-B-32-256.json",
+      "sha": "80a2597d8f7d5d500df2aacbded9507196dad6da",
+      "mode": "100644",
+      "bytes": 295
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/ViT-B-32-plus-256.json",
+      "sha": "2f09c857de9a4c01ae51297a7e2451984879f9de",
+      "mode": "100644",
+      "bytes": 295
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/ViT-B-32-quickgelu.json",
+      "sha": "ce6bd923593293ed50dfcfb28b73ca7403bcf3c5",
+      "mode": "100644",
+      "bytes": 318
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/ViT-B-32.json",
+      "sha": "07c8e28eb06fa1813ba932fe4eec668262d1c47f",
+      "mode": "100644",
+      "bytes": 294
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/ViT-H-14-378-quickgelu.json",
+      "sha": "e2b2ecf9ae278eeb4f6b20d16e17a6523f961580",
+      "mode": "100644",
+      "bytes": 348
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/ViT-H-14-CLIPA-336.json",
+      "sha": "01fabb29db2bcbd9513e903064d61e3e1974d580",
+      "mode": "100644",
+      "bytes": 604
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/ViT-H-14-CLIPA.json",
+      "sha": "7df0338844bfff4d30f3ca08711311f645dda866",
+      "mode": "100644",
+      "bytes": 604
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/ViT-H-14-quickgelu.json",
+      "sha": "41f22f65bb002c320111790e0cd0f2425a575df7",
+      "mode": "100644",
+      "bytes": 348
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/ViT-H-14.json",
+      "sha": "3e3a7e934e7f02e41f4829996c4950e05f015a74",
+      "mode": "100644",
+      "bytes": 324
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/ViT-H-16.json",
+      "sha": "588485455fdf8193ec16474450b94e31c91ea93c",
+      "mode": "100644",
+      "bytes": 324
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/ViT-L-14-280.json",
+      "sha": "2262deaefa82792d35d73c0d7c8e620525092581",
+      "mode": "100644",
+      "bytes": 296
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/ViT-L-14-336.json",
+      "sha": "8d1f74c2639c3a3705df9865b9c08215675ddc97",
+      "mode": "100644",
+      "bytes": 296
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/ViT-L-14-CLIPA-336.json",
+      "sha": "60a4df589b9e9ed269807204ec9788e613026382",
+      "mode": "100644",
+      "bytes": 576
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/ViT-L-14-CLIPA.json",
+      "sha": "b4dde7b546b6c53d5c55f2abe50b599ff2519964",
+      "mode": "100644",
+      "bytes": 576
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/ViT-L-14-quickgelu.json",
+      "sha": "d5a3fd36aa9cd9cc4a3dc29e362945cec13a02f3",
+      "mode": "100644",
+      "bytes": 320
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/ViT-L-14.json",
+      "sha": "d4a4bbb1dd4ed4edb317d3ace4f3ad13b211c241",
+      "mode": "100644",
+      "bytes": 296
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/ViT-L-16-320.json",
+      "sha": "fc2d13ca9ec7f0b56a886ddaf66c4a7ba7a442ba",
+      "mode": "100644",
+      "bytes": 296
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/ViT-L-16-SigLIP-256.json",
+      "sha": "5ba8f7abb68e5a798d38f976a828c63f74b94ae8",
+      "mode": "100644",
+      "bytes": 713
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/ViT-L-16-SigLIP-384.json",
+      "sha": "fd2cc2e346f7110a5de01cfaf7eae8c94360de3a",
+      "mode": "100644",
+      "bytes": 713
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/ViT-L-16.json",
+      "sha": "82a1cedfa290adacbbdc02bc5d589734c22d41d3",
+      "mode": "100644",
+      "bytes": 296
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/ViT-M-16-alt.json",
+      "sha": "1a317aad8e02d9c26d2decc7cc49a18dfdf9e0d8",
+      "mode": "100644",
+      "bytes": 325
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/ViT-M-16.json",
+      "sha": "f2f3225a46e09237730a151d161f70c86b985172",
+      "mode": "100644",
+      "bytes": 294
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/ViT-M-32-alt.json",
+      "sha": "fd222aeac0f582ef6a1a33f1b3fec70a5b386ac0",
+      "mode": "100644",
+      "bytes": 294
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/ViT-M-32.json",
+      "sha": "4f718642821035d9776d1e006817d65ede074366",
+      "mode": "100644",
+      "bytes": 294
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/ViT-S-16-alt.json",
+      "sha": "a8c056555e4da3ba0d1475a61fc316362ecce76f",
+      "mode": "100644",
+      "bytes": 294
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/ViT-S-16.json",
+      "sha": "1d8504e59658803f3093e5b05de45f30a09b8185",
+      "mode": "100644",
+      "bytes": 294
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/ViT-S-32-alt.json",
+      "sha": "e1dfdec9824df09a2010e991ccfa1d9ee2f45807",
+      "mode": "100644",
+      "bytes": 294
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/ViT-S-32.json",
+      "sha": "9b8b4191b268de267268cfcb90fc01c6b9df07d8",
+      "mode": "100644",
+      "bytes": 294
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/ViT-SO400M-14-SigLIP-384.json",
+      "sha": "4c527f581230938d7b39baf36b6bd749b0e7f169",
+      "mode": "100644",
+      "bytes": 743
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/ViT-SO400M-14-SigLIP.json",
+      "sha": "564eb78a49c8ff31cac047277b9344bbe85fef40",
+      "mode": "100644",
+      "bytes": 743
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/ViT-bigG-14-CLIPA-336.json",
+      "sha": "75ba7675c643cd482f06886e58ded6fb934233fc",
+      "mode": "100644",
+      "bytes": 634
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/ViT-bigG-14-CLIPA.json",
+      "sha": "83ec709f8b8362d892067adafde9a0d78ce4db14",
+      "mode": "100644",
+      "bytes": 634
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/ViT-bigG-14.json",
+      "sha": "2cfba479a2e8f3737e71ce240732bf3bc743d8b7",
+      "mode": "100644",
+      "bytes": 354
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/ViT-e-14.json",
+      "sha": "91a0fe14d25a107fb8ec48dd7faae313fd26ed7b",
+      "mode": "100644",
+      "bytes": 354
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/ViT-g-14.json",
+      "sha": "8c4b7325cc75b6112be7107d36ae2cb5762d9091",
+      "mode": "100644",
+      "bytes": 353
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/coca_ViT-B-32.json",
+      "sha": "7e7eb520a6a0096e5602d509ecd6186e278f4725",
+      "mode": "100644",
+      "bytes": 659
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/coca_ViT-L-14.json",
+      "sha": "3d5ca4ca2338540f06852df5ff35ea6277e64555",
+      "mode": "100644",
+      "bytes": 664
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/coca_base.json",
+      "sha": "cf8c6cecb78a49d7e7140145a0307cbd561077c2",
+      "mode": "100644",
+      "bytes": 669
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/coca_roberta-ViT-B-32.json",
+      "sha": "aa9d3f562057f849e6ced8b495de2dd73387fe61",
+      "mode": "100644",
+      "bytes": 525
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/convnext_base.json",
+      "sha": "bb6dba181d950ea5081155c90d47e72c94816b80",
+      "mode": "100644",
+      "bytes": 421
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/convnext_base_w.json",
+      "sha": "82ea7ae3659e5514f37ff982f0ab1141dff4bd18",
+      "mode": "100644",
+      "bytes": 422
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/convnext_base_w_320.json",
+      "sha": "0a07c4e16abaa4015ecc5f82ec845de16e1f9d88",
+      "mode": "100644",
+      "bytes": 422
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/convnext_large.json",
+      "sha": "c4a1fea73dbead71c218a0e74b9b15f9b252e3ef",
+      "mode": "100644",
+      "bytes": 423
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/convnext_large_d.json",
+      "sha": "ae8fed21b58e1a6a411daf8b792ee50f0ab42346",
+      "mode": "100644",
+      "bytes": 420
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/convnext_large_d_320.json",
+      "sha": "54c3df36a6f56ace0b12ada24c13058de96feed8",
+      "mode": "100644",
+      "bytes": 420
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/convnext_small.json",
+      "sha": "3592c2a5cd21aae8d2544931773cf7603f67ea28",
+      "mode": "100644",
+      "bytes": 422
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/convnext_tiny.json",
+      "sha": "ad11470f5ec40ffec771096971ce58d3d5b9249b",
+      "mode": "100644",
+      "bytes": 422
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/convnext_xlarge.json",
+      "sha": "2a909965932eef994177c829fefc2bdc1c219b3f",
+      "mode": "100644",
+      "bytes": 426
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/convnext_xxlarge.json",
+      "sha": "23a55a681c346d1a315d8a163c1cb6ad495e6a91",
+      "mode": "100644",
+      "bytes": 427
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/convnext_xxlarge_320.json",
+      "sha": "ac5134ca12cbaa97772cde059270d345386a74c7",
+      "mode": "100644",
+      "bytes": 427
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/mt5-base-ViT-B-32.json",
+      "sha": "e22366897aa0a6719a09ff4dc168ef9724a3486c",
+      "mode": "100644",
+      "bytes": 305
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/mt5-xl-ViT-H-14.json",
+      "sha": "f58717cdd5d4980ca2e099d15d5ee1ab7623c230",
+      "mode": "100644",
+      "bytes": 329
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/nllb-clip-base-siglip.json",
+      "sha": "f7152d0bb6b9fd3333b46cb75934e500f1aab348",
+      "mode": "100644",
+      "bytes": 509
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/nllb-clip-base.json",
+      "sha": "57265b33f7cfd21b07741744d50cbf30208017d1",
+      "mode": "100644",
+      "bytes": 371
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/nllb-clip-large-siglip.json",
+      "sha": "0ac3485762b5117597839b3274ed85340a2c76c2",
+      "mode": "100644",
+      "bytes": 512
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/nllb-clip-large.json",
+      "sha": "72d04a73316e513135581f563c74f8cb69dac1c9",
+      "mode": "100644",
+      "bytes": 399
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/roberta-ViT-B-32.json",
+      "sha": "c0c7a55995d50230c6b0f0af5fbd81d5889a3d59",
+      "mode": "100644",
+      "bytes": 323
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/swin_base_patch4_window7_224.json",
+      "sha": "bd6820f0cf2aa655e0a2723287f4b78895a58e6a",
+      "mode": "100644",
+      "bytes": 380
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/vit_medium_patch16_gap_256.json",
+      "sha": "8843eaf08cad16c3e7b5f496fd650715c9573f65",
+      "mode": "100644",
+      "bytes": 377
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/vit_relpos_medium_patch16_cls_224.json",
+      "sha": "ed217b202d5e6071c5307f4547c97ff4cfe2abd1",
+      "mode": "100644",
+      "bytes": 384
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/xlm-roberta-base-ViT-B-32.json",
+      "sha": "375fa9e12f1629ef049a715d43ba2a8b1822ff1c",
+      "mode": "100644",
+      "bytes": 307
+    },
+    {
+      "path": "open_clip_training/src/open_clip/model_configs/xlm-roberta-large-ViT-H-14.json",
+      "sha": "c56b4e89883506ce41d0295d9a700b4a3dd2775f",
+      "mode": "100644",
+      "bytes": 337
+    },
+    {
+      "path": "open_clip_training/src/open_clip/modified_resnet.py",
+      "sha": "d76fcb29c66ddb1f24254d978a22c9d1843f175c",
+      "mode": "100644",
+      "bytes": 7160
+    },
+    {
+      "path": "open_clip_training/src/open_clip/openai.py",
+      "sha": "6c2c0235245c2e4f1217b3b2bfaf2acf78e74981",
+      "mode": "100644",
+      "bytes": 3302
+    },
+    {
+      "path": "open_clip_training/src/open_clip/pos_embed.py",
+      "sha": "5c8082b34df2318dd25a4ec8346b3f9a888f38de",
+      "mode": "100644",
+      "bytes": 4044
+    },
+    {
+      "path": "open_clip_training/src/open_clip/pretrained.py",
+      "sha": "d1e8b58af3721ff23f723fafcdc6d41cdaa5f0b6",
+      "mode": "100644",
+      "bytes": 21797
+    },
+    {
+      "path": "open_clip_training/src/open_clip/push_to_hf_hub.py",
+      "sha": "dcb8a78b587a585dcf3e3518d66cc00b371e4a82",
+      "mode": "100644",
+      "bytes": 10647
+    },
+    {
+      "path": "open_clip_training/src/open_clip/timm_model.py",
+      "sha": "5ddb9a76bf085feeb8c20f3a39a6cfa4c2b643b4",
+      "mode": "100644",
+      "bytes": 5951
+    },
+    {
+      "path": "open_clip_training/src/open_clip/tokenizer.py",
+      "sha": "985c0e03078d33d4b0c520a5fc8fb6be957a50ea",
+      "mode": "100644",
+      "bytes": 17574
+    },
+    {
+      "path": "open_clip_training/src/open_clip/transform.py",
+      "sha": "445aa28dfc8252918c56c6b7628acc1267b222a3",
+      "mode": "100644",
+      "bytes": 18040
+    },
+    {
+      "path": "open_clip_training/src/open_clip/transformer.py",
+      "sha": "d30cf2fb868a3514cd0d5cf3a4599304e1224bfc",
+      "mode": "100644",
+      "bytes": 35291
+    },
+    {
+      "path": "open_clip_training/src/open_clip/utils.py",
+      "sha": "bb0bb8868ae1f2d31493ca32b73accd6bf1d3cdb",
+      "mode": "100644",
+      "bytes": 3472
+    },
+    {
+      "path": "open_clip_training/src/open_clip/version.py",
+      "sha": "fe1f0f4e4a80453c535196f40843cb533ddb9c13",
+      "mode": "100644",
+      "bytes": 23
+    },
+    {
+      "path": "open_clip_training/src/open_clip/zero_shot_classifier.py",
+      "sha": "5693c257f56a885dc8999cca1951c2662d26c566",
+      "mode": "100644",
+      "bytes": 4356
+    },
+    {
+      "path": "open_clip_training/src/open_clip/zero_shot_metadata.py",
+      "sha": "ccb452bbb6e27b71cff1dd27e2bb263259b9363f",
+      "mode": "100644",
+      "bytes": 19245
+    },
+    {
+      "path": "open_clip_training/src/scripts/1cap_finetune_VitL.sh",
+      "sha": "731cf2ec9732c71dece5b365534e0a1a96e5fd3e",
+      "mode": "100644",
+      "bytes": 615
+    },
+    {
+      "path": "open_clip_training/src/scripts/finetune_VitL_with_mask.sh",
+      "sha": "e9c1e27d37a523e942b54c4a57202403a0f094f7",
+      "mode": "100644",
+      "bytes": 633
+    },
+    {
+      "path": "open_clip_training/src/training/.gitignore",
+      "sha": "333c1e910a3e2bef1b9d0d4587392627d8388974",
+      "mode": "100644",
+      "bytes": 6
+    },
+    {
+      "path": "open_clip_training/src/training/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "open_clip_training/src/training/ade150_zeroshot_data.py",
+      "sha": "d29349b67073a0b8cbcb09a6a1be78026f4c2b94",
+      "mode": "100644",
+      "bytes": 8580
+    },
+    {
+      "path": "open_clip_training/src/training/data.py",
+      "sha": "4e0879c12f98b68c0eb8301e9cccf3a4a3eb36aa",
+      "mode": "100644",
+      "bytes": 22287
+    },
+    {
+      "path": "open_clip_training/src/training/distributed.py",
+      "sha": "268a6c7ad75a9ef29c72801dbf59d606f3318a59",
+      "mode": "100644",
+      "bytes": 4444
+    },
+    {
+      "path": "open_clip_training/src/training/file_utils.py",
+      "sha": "395cf7df0acc164c6851f17834d793f5852d4605",
+      "mode": "100644",
+      "bytes": 2686
+    },
+    {
+      "path": "open_clip_training/src/training/main.py",
+      "sha": "2db4c27f6e144beeaef0e188e82c1ce8f6170722",
+      "mode": "100644",
+      "bytes": 21055
+    },
+    {
+      "path": "open_clip_training/src/training/params.py",
+      "sha": "e6f5f089a254076824b6b6a27af2f03724736afb",
+      "mode": "100644",
+      "bytes": 16054
+    },
+    {
+      "path": "open_clip_training/src/training/precision.py",
+      "sha": "a63b92256518d13afd57261df1568e26b1622201",
+      "mode": "100644",
+      "bytes": 383
+    },
+    {
+      "path": "open_clip_training/src/training/profiler.py",
+      "sha": "f10372cdef306e5e199db432b23062df1c098cf9",
+      "mode": "100644",
+      "bytes": 5289
+    },
+    {
+      "path": "open_clip_training/src/training/scheduler.py",
+      "sha": "fba76fcf1720b11d136a5ab6d3a58ab2fbe42f74",
+      "mode": "100644",
+      "bytes": 1747
+    },
+    {
+      "path": "open_clip_training/src/training/train.py",
+      "sha": "830bda9d36355eef1a1a6767882d30e96fd19155",
+      "mode": "100644",
+      "bytes": 23690
+    },
+    {
+      "path": "open_clip_training/src/training/zero_shot.py",
+      "sha": "9f46702e662286da2a85de737d6dfb92c03be26d",
+      "mode": "100644",
+      "bytes": 4255
+    },
+    {
+      "path": "open_clip_training/tests/test_download_pretrained.py",
+      "sha": "6340918ed5b7c56fdbbfb84e2bcb26ccf662c8b5",
+      "mode": "100644",
+      "bytes": 5718
+    },
+    {
+      "path": "open_clip_training/tests/test_hf_model.py",
+      "sha": "1deb00da8d9200d987e64f3b2052419b14b9d64c",
+      "mode": "100644",
+      "bytes": 1040
+    },
+    {
+      "path": "open_clip_training/tests/test_inference.py",
+      "sha": "dca8dc44c49a5513d047924122a190898dad991d",
+      "mode": "100644",
+      "bytes": 5448
+    },
+    {
+      "path": "open_clip_training/tests/test_inference_simple.py",
+      "sha": "312a1d6f6847212f4cff4c1a33a5b0a4d3c6d10c",
+      "mode": "100644",
+      "bytes": 1623
+    },
+    {
+      "path": "open_clip_training/tests/test_num_shards.py",
+      "sha": "70ca8feccd6ff5be4b04a5d9da7b47ab99e36fa3",
+      "mode": "100644",
+      "bytes": 757
+    },
+    {
+      "path": "open_clip_training/tests/test_training_simple.py",
+      "sha": "70998d592d90095d3d6b6cb7f987806dcab378a7",
+      "mode": "100644",
+      "bytes": 2714
+    },
+    {
+      "path": "open_clip_training/tests/test_wds.py",
+      "sha": "3c7f8948a857a0ae024a7dfc1a88fbd990439fdd",
+      "mode": "100644",
+      "bytes": 5050
+    },
+    {
+      "path": "open_clip_training/tests/util_test.py",
+      "sha": "53380ddb1c43a6ced91d573f5fc9922742b28e0b",
+      "mode": "100644",
+      "bytes": 11423
+    },
+    {
+      "path": "open_clip_training/tutorials/int8_tutorial.ipynb",
+      "sha": "3823c1b0134fa2208ab2175e233fdf1e355101f1",
+      "mode": "100644",
+      "bytes": 441581
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "a0df0d5cf9a8fa112317f0143e6f00f549d2d039",
+      "mode": "100644",
+      "bytes": 91
+    },
+    {
+      "path": "score/__init__.py",
+      "sha": "9493c8376add8eb9967704ad796acc9225c5eb0d",
+      "mode": "100644",
+      "bytes": 1492
+    },
+    {
+      "path": "score/config.py",
+      "sha": "3827ef1fddb642c332367febc04ca8cfa90459fa",
+      "mode": "100644",
+      "bytes": 5345
+    },
+    {
+      "path": "score/data/__init__.py",
+      "sha": "54e2ec93d0494174518bc86d5769cea98fab0ea7",
+      "mode": "100644",
+      "bytes": 619
+    },
+    {
+      "path": "score/data/dataset_mappers/__init__.py",
+      "sha": "be75f0cd9568f901b3174ecfb43c0b9f4fa1f77d",
+      "mode": "100644",
+      "bytes": 595
+    },
+    {
+      "path": "score/data/dataset_mappers/coco_instance_new_baseline_dataset_mapper.py",
+      "sha": "2a7fc6f86a3f371f4f32bb35b2189b5837eb9f78",
+      "mode": "100644",
+      "bytes": 7397
+    },
+    {
+      "path": "score/data/dataset_mappers/coco_panoptic_new_baseline_dataset_mapper.py",
+      "sha": "89e616a60434a1d66edd10e73f3c1d53438c6d8d",
+      "mode": "100644",
+      "bytes": 6004
+    },
+    {
+      "path": "score/data/dataset_mappers/mask_former_instance_dataset_mapper.py",
+      "sha": "783cc86c1f87542b69e11db3464fd57afd89a086",
+      "mode": "100644",
+      "bytes": 6893
+    },
+    {
+      "path": "score/data/dataset_mappers/mask_former_panoptic_dataset_mapper.py",
+      "sha": "a3c618ee2ae78484cd7689df49dd481d5a19e94a",
+      "mode": "100644",
+      "bytes": 6528
+    },
+    {
+      "path": "score/data/dataset_mappers/mask_former_semantic_dataset_mapper.py",
+      "sha": "b3f74cb3ba4a4675c173d46cbdb70b3bcef22be9",
+      "mode": "100644",
+      "bytes": 7171
+    },
+    {
+      "path": "score/data/datasets/__init__.py",
+      "sha": "05c18e109a011276a0c11b40a8b9a269b4274234",
+      "mode": "100644",
+      "bytes": 756
+    },
+    {
+      "path": "score/data/datasets/coco_utils.py",
+      "sha": "51db69513a9bcc387a05dff6457385c0cf87e15e",
+      "mode": "100755",
+      "bytes": 9923
+    },
+    {
+      "path": "score/data/datasets/register_isaid_instance.py",
+      "sha": "46ca646068e340b359453914e028e3ba14de6839",
+      "mode": "100644",
+      "bytes": 3307
+    },
+    {
+      "path": "score/data/datasets/register_nwpu_instance.py",
+      "sha": "2972fa9e92d49c123978d0adbae0705226f9a0f0",
+      "mode": "100644",
+      "bytes": 2337
+    },
+    {
+      "path": "score/data/datasets/register_sior_instance.py",
+      "sha": "01b0599489554d0d71a31ab4371d4ac74b5dceb0",
+      "mode": "100644",
+      "bytes": 4334
+    },
+    {
+      "path": "score/data/datasets/register_sota_instance.py",
+      "sha": "9752a15efab94aa6b321371d2dedadbe3449a235",
+      "mode": "100644",
+      "bytes": 2748
+    },
+    {
+      "path": "score/data/datasets/regitser_fast_instance.py",
+      "sha": "1b54d5b0b0a0f79a9d58f892a29ba2c2f0260637",
+      "mode": "100644",
+      "bytes": 4157
+    },
+    {
+      "path": "score/evaluation/__init__.py",
+      "sha": "be75f0cd9568f901b3174ecfb43c0b9f4fa1f77d",
+      "mode": "100644",
+      "bytes": 595
+    },
+    {
+      "path": "score/evaluation/ins_seg_evaluation_gzero_utils/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100755",
+      "bytes": 0
+    },
+    {
+      "path": "score/evaluation/ins_seg_evaluation_gzero_utils/bbox_overlaps.py",
+      "sha": "1b39104fc97874fee54cd98dca4a1d91c28562dd",
+      "mode": "100755",
+      "bytes": 1622
+    },
+    {
+      "path": "score/evaluation/ins_seg_evaluation_gzero_utils/coco_utils.py",
+      "sha": "eedc612dedd37ad6eb3abe159caa02e9f2b34a34",
+      "mode": "100755",
+      "bytes": 12796
+    },
+    {
+      "path": "score/evaluation/ins_seg_evaluation_gzero_utils/cocoeval.py",
+      "sha": "94d3563646859c1bc8e5dc836b33d95fa3dbdeb2",
+      "mode": "100755",
+      "bytes": 26190
+    },
+    {
+      "path": "score/evaluation/ins_seg_evaluation_gzero_utils/recall.py",
+      "sha": "0eeda1980d61a0aae44a332f8d9df699f11e8345",
+      "mode": "100755",
+      "bytes": 5951
+    },
+    {
+      "path": "score/evaluation/ins_seg_evaluation_zsi.py",
+      "sha": "9a58d3db318d18a149c6de2faddbf4c6f33a7a47",
+      "mode": "100755",
+      "bytes": 31269
+    },
+    {
+      "path": "score/modeling/__init__.py",
+      "sha": "8933187c7a59505b3d349aacc39d5eb50e6ba694",
+      "mode": "100644",
+      "bytes": 788
+    },
+    {
+      "path": "score/modeling/backbone/__init__.py",
+      "sha": "be75f0cd9568f901b3174ecfb43c0b9f4fa1f77d",
+      "mode": "100644",
+      "bytes": 595
+    },
+    {
+      "path": "score/modeling/backbone/clip_fcclip.py",
+      "sha": "5f139e7bf440cda4733d1fde1117a5ab6323592a",
+      "mode": "100644",
+      "bytes": 10026
+    },
+    {
+      "path": "score/modeling/backbone/clip_rs.py",
+      "sha": "b1694b66b63bb3ab4695c0050735913947ac2e8b",
+      "mode": "100644",
+      "bytes": 11399
+    },
+    {
+      "path": "score/modeling/criterion.py",
+      "sha": "be6484ebc8f3ff646edf31a5c225328a7bf53ee9",
+      "mode": "100644",
+      "bytes": 10710
+    },
+    {
+      "path": "score/modeling/matcher.py",
+      "sha": "d3fd8f26e24cc925c990ad02bfbee19b6cbacaf3",
+      "mode": "100644",
+      "bytes": 7692
+    },
+    {
+      "path": "score/modeling/meta_arch/__init__.py",
+      "sha": "be75f0cd9568f901b3174ecfb43c0b9f4fa1f77d",
+      "mode": "100644",
+      "bytes": 595
+    },
+    {
+      "path": "score/modeling/meta_arch/score_head.py",
+      "sha": "66510e263830f8551c3d218cb3f6a1567184d426",
+      "mode": "100644",
+      "bytes": 4170
+    },
+    {
+      "path": "score/modeling/pixel_decoder/__init__.py",
+      "sha": "be75f0cd9568f901b3174ecfb43c0b9f4fa1f77d",
+      "mode": "100644",
+      "bytes": 595
+    },
+    {
+      "path": "score/modeling/pixel_decoder/msdeformattn.py",
+      "sha": "91ba0636f546d4c9618796f40a4013271ad210ff",
+      "mode": "100644",
+      "bytes": 16526
+    },
+    {
+      "path": "score/modeling/pixel_decoder/ops/functions/__init__.py",
+      "sha": "2b06b5ac538b63bdb9a6c82e4635b95bb5491d5b",
+      "mode": "100644",
+      "bytes": 734
+    },
+    {
+      "path": "score/modeling/pixel_decoder/ops/functions/ms_deform_attn_func.py",
+      "sha": "fa1243902d41b437bc6f5109a74d149a08487664",
+      "mode": "100644",
+      "bytes": 3722
+    },
+    {
+      "path": "score/modeling/pixel_decoder/ops/make.sh",
+      "sha": "ad65c6c86d78f3c7826e9c1bfa7261ba469b3f8e",
+      "mode": "100755",
+      "bytes": 730
+    },
+    {
+      "path": "score/modeling/pixel_decoder/ops/modules/__init__.py",
+      "sha": "6fdbf03359958f3d67ab00f879bf6b61a6c8f06a",
+      "mode": "100644",
+      "bytes": 720
+    },
+    {
+      "path": "score/modeling/pixel_decoder/ops/modules/ms_deform_attn.py",
+      "sha": "e7b4c42ea504a0859ccadd72646919c941e72f73",
+      "mode": "100644",
+      "bytes": 6805
+    },
+    {
+      "path": "score/modeling/pixel_decoder/ops/setup.py",
+      "sha": "3b57ad313ac8f9b6586892142da8ba943e516cec",
+      "mode": "100644",
+      "bytes": 3038
+    },
+    {
+      "path": "score/modeling/pixel_decoder/ops/src/cpu/ms_deform_attn_cpu.cpp",
+      "sha": "48757e2b0156b2c1513b615d2a17e5aee5172ae7",
+      "mode": "100644",
+      "bytes": 1399
+    },
+    {
+      "path": "score/modeling/pixel_decoder/ops/src/cpu/ms_deform_attn_cpu.h",
+      "sha": "51bb27e9ee828f967e8aa854c2d55574040c6d7e",
+      "mode": "100644",
+      "bytes": 1282
+    },
+    {
+      "path": "score/modeling/pixel_decoder/ops/src/cuda/ms_deform_attn_cuda.cu",
+      "sha": "0c465dab3d636dfd6a44523c63f148b6e15084d9",
+      "mode": "100644",
+      "bytes": 7459
+    },
+    {
+      "path": "score/modeling/pixel_decoder/ops/src/cuda/ms_deform_attn_cuda.h",
+      "sha": "4f0658e8668a11f0e7d71deff9adac71884f2e87",
+      "mode": "100644",
+      "bytes": 1283
+    },
+    {
+      "path": "score/modeling/pixel_decoder/ops/src/cuda/ms_deform_im2col_cuda.cuh",
+      "sha": "c04e0d4ab97d25c1756fcd8d08dd1e5a6d280b7c",
+      "mode": "100644",
+      "bytes": 54837
+    },
+    {
+      "path": "score/modeling/pixel_decoder/ops/src/ms_deform_attn.h",
+      "sha": "2f80a1b294c55b37d13bb3558ff7aeadba3b37de",
+      "mode": "100644",
+      "bytes": 1981
+    },
+    {
+      "path": "score/modeling/pixel_decoder/ops/src/vision.cpp",
+      "sha": "4a08821e0121a77556aa7a263ec8ebfa928b13b6",
+      "mode": "100644",
+      "bytes": 942
+    },
+    {
+      "path": "score/modeling/pixel_decoder/ops/test.py",
+      "sha": "6e1b545459f6fd3235767e721eb5a1090ae14bef",
+      "mode": "100644",
+      "bytes": 4223
+    },
+    {
+      "path": "score/modeling/transformer_decoder/__init__.py",
+      "sha": "8f962f6237fdc7189e4835d468d72c46399ef12e",
+      "mode": "100644",
+      "bytes": 670
+    },
+    {
+      "path": "score/modeling/transformer_decoder/position_encoding.py",
+      "sha": "706eee14fd7c1c983a1bd2880a259f2731bae87d",
+      "mode": "100644",
+      "bytes": 2683
+    },
+    {
+      "path": "score/modeling/transformer_decoder/score_transformer_decoder.py",
+      "sha": "9d40c6be0cacb3e489cc949cd2bcae6f4dc89c17",
+      "mode": "100644",
+      "bytes": 25277
+    },
+    {
+      "path": "score/score.py",
+      "sha": "3a5c0a48d69a641f3cc7cc34e91e600b1c14db19",
+      "mode": "100644",
+      "bytes": 29561
+    },
+    {
+      "path": "score/test_time_augmentation.py",
+      "sha": "76794c4589f196680363cc26dfacfbe0dd7c689d",
+      "mode": "100644",
+      "bytes": 4045
+    },
+    {
+      "path": "score/third_party/bpe_simple_vocab_16e6.txt.gz",
+      "sha": "7b5088a527f720063f044eb928eee315f63b2fc0",
+      "mode": "100644",
+      "bytes": 1356917
+    },
+    {
+      "path": "score/third_party/clip.py",
+      "sha": "49b019874839c0dec1e86988e87a3fef2f319285",
+      "mode": "100644",
+      "bytes": 8942
+    },
+    {
+      "path": "score/third_party/imagenet_templates.py",
+      "sha": "8bf4afbde092d8fc6543e8936b532edb050bfc75",
+      "mode": "100644",
+      "bytes": 5023
+    },
+    {
+      "path": "score/third_party/model.py",
+      "sha": "4f9f6cc8c52fe21075004e2e750e2c52802bf486",
+      "mode": "100644",
+      "bytes": 22371
+    },
+    {
+      "path": "score/third_party/simple_tokenizer.py",
+      "sha": "0a66286b7d5019c6e221932a813768038f839c91",
+      "mode": "100644",
+      "bytes": 4632
+    },
+    {
+      "path": "score/utils/__init__.py",
+      "sha": "be75f0cd9568f901b3174ecfb43c0b9f4fa1f77d",
+      "mode": "100644",
+      "bytes": 595
+    },
+    {
+      "path": "score/utils/misc.py",
+      "sha": "1420c9d568b2475dfd0a4bef92010be4015845b5",
+      "mode": "100644",
+      "bytes": 4044
+    },
+    {
+      "path": "train_net.py",
+      "sha": "efd0c6becf897a46970176214905fb30bdca86e5",
+      "mode": "100644",
+      "bytes": 11351
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}

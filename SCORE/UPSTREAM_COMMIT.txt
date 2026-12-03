@@ -1,0 +1,6 @@
+Original source: https://github.com/HuangShiqi128/SCORE
+Resolved source: https://github.com/HuangShiqi128/SCORE
+Imported upstream SHA: 562cb5decbcd52a5e61fe990d4571c282dabc8b7
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
