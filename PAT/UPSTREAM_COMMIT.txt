@@ -1,0 +1,6 @@
+Original source: https://github.com/jimmylin0979/PAT
+Resolved source: https://github.com/jimmylin0979/PAT
+Imported upstream SHA: a7aff3f358a305fb3dab8dba75adc54e602fcac0
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03

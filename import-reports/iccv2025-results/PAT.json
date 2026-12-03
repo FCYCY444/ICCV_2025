@@ -1,0 +1,654 @@
+{
+  "folder": "PAT",
+  "repo": "jimmylin0979/PAT",
+  "resolved_repo": "jimmylin0979/PAT",
+  "status": "imported",
+  "upstream_commit": "a7aff3f358a305fb3dab8dba75adc54e602fcac0",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "97e28865dc490b0580918df0bd166f96ea49c7063808e3e42b7e58fa58f27f5e",
+  "scope_paths": [],
+  "license_label": "Apache-2.0",
+  "source_file_count": 105,
+  "code_file_count": 65,
+  "source_bytes": 801382,
+  "example_file": "train.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha": "3176a31eac9b1cae8a81ea94a2c9acb6a3c6c33f",
+      "mode": "100644",
+      "bytes": 4118
+    },
+    {
+      "path": ".pre-commit-config.yaml",
+      "sha": "28f796e4b286cb06159eae1c39405f531d08bd5c",
+      "mode": "100644",
+      "bytes": 473
+    },
+    {
+      "path": ".vscode/launch.json",
+      "sha": "8631caa6de7260a7d203357a84d4d02e7a637221",
+      "mode": "100644",
+      "bytes": 532
+    },
+    {
+      "path": ".vscode/settings.json",
+      "sha": "7d2c5adedd15319ffafffd56e78b1287d8390bbf",
+      "mode": "100644",
+      "bytes": 168
+    },
+    {
+      "path": "LICENSE",
+      "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "mode": "100644",
+      "bytes": 11357
+    },
+    {
+      "path": "README.md",
+      "sha": "f6ad5e2471ea11cc50cec3d001f47a7c3dde8075",
+      "mode": "100644",
+      "bytes": 3423
+    },
+    {
+      "path": "assets/ofa.png",
+      "sha": "76a4b8422ff7c8b3373d2b1ac42aba354f17acdc",
+      "mode": "100644",
+      "bytes": 225146
+    },
+    {
+      "path": "command_cifar.sh",
+      "sha": "cd080e5831f82b64a9de5192b9b3ed76b8f1b3a5",
+      "mode": "100644",
+      "bytes": 6608
+    },
+    {
+      "path": "command_imagenet.sh",
+      "sha": "658d3283d2afbf654f869f887899e3586f8573dc",
+      "mode": "100644",
+      "bytes": 7222
+    },
+    {
+      "path": "configs/cifar/cnn.yaml",
+      "sha": "9cb68b6dec7c06151e7d382e3722a0c94d418be6",
+      "mode": "100644",
+      "bytes": 157
+    },
+    {
+      "path": "configs/cifar/pretrain_cnn.yaml",
+      "sha": "0ebf3ba3f9900a56cdfc423bbdfe3d22ac00627e",
+      "mode": "100644",
+      "bytes": 268
+    },
+    {
+      "path": "configs/cifar/vit_mlp.yaml",
+      "sha": "1484f4dfc67e11533c54e9fff5ec7047bf66804a",
+      "mode": "100644",
+      "bytes": 254
+    },
+    {
+      "path": "configs/imagenet/cnn.yaml",
+      "sha": "78bcf642a377b4179c2159fabefc844676adb04d",
+      "mode": "100644",
+      "bytes": 152
+    },
+    {
+      "path": "configs/imagenet/stronger.yaml",
+      "sha": "8323ca58192bf8a81daa36f881451e69913ba85e",
+      "mode": "100644",
+      "bytes": 299
+    },
+    {
+      "path": "configs/imagenet/vit_mlp.yaml",
+      "sha": "f3c3b33bbd5fed66c0d139124cae63ee23e16de0",
+      "mode": "100644",
+      "bytes": 301
+    },
+    {
+      "path": "custom_forward/__init__.py",
+      "sha": "7b8df27374f9ab392054d5420eee95525e141a2a",
+      "mode": "100644",
+      "bytes": 324
+    },
+    {
+      "path": "custom_forward/beit.py",
+      "sha": "f932713c8a9e05161779d28b15598145722aa583",
+      "mode": "100644",
+      "bytes": 2112
+    },
+    {
+      "path": "custom_forward/convnext.py",
+      "sha": "19a6caf986ae48fbf07718caa6da243a9e08415e",
+      "mode": "100644",
+      "bytes": 2102
+    },
+    {
+      "path": "custom_forward/cycle_mlp.py",
+      "sha": "c1dcdada6295f0a2d818171086016b953c7fa66b",
+      "mode": "100644",
+      "bytes": 1288
+    },
+    {
+      "path": "custom_forward/efficientnet.py",
+      "sha": "9034899881824d0fdd73991c25480081d1c4a1ae",
+      "mode": "100644",
+      "bytes": 1718
+    },
+    {
+      "path": "custom_forward/hire_mlp.py",
+      "sha": "c94dcc6612ec686c1fe6380fa26f91b3e417cf64",
+      "mode": "100644",
+      "bytes": 1218
+    },
+    {
+      "path": "custom_forward/mlp_mixer.py",
+      "sha": "351a564d93bda8532671014521f9c205cfe7ae5e",
+      "mode": "100644",
+      "bytes": 1957
+    },
+    {
+      "path": "custom_forward/mobilenetv1.py",
+      "sha": "7e39f2e3801b23fcb94635a65ad3b30a8a511283",
+      "mode": "100644",
+      "bytes": 1396
+    },
+    {
+      "path": "custom_forward/registry.py",
+      "sha": "611454788a4b7364860bdc944d8f306dc9057904",
+      "mode": "100644",
+      "bytes": 634
+    },
+    {
+      "path": "custom_forward/resnet.py",
+      "sha": "468b477422e3fe9fc2d27800edfefe84c60dcc93",
+      "mode": "100644",
+      "bytes": 3207
+    },
+    {
+      "path": "custom_forward/swin_transformer.py",
+      "sha": "e6818b6c4cc1e9fb8afd6f40e9903d99291e6b47",
+      "mode": "100644",
+      "bytes": 3401
+    },
+    {
+      "path": "custom_forward/vip.py",
+      "sha": "007ce4ee822af6d4c5484241a69baee8412a54b5",
+      "mode": "100644",
+      "bytes": 1290
+    },
+    {
+      "path": "custom_model/__init__.py",
+      "sha": "5feca36d80335c77a8afdb8644a04603c0ad6f53",
+      "mode": "100644",
+      "bytes": 149
+    },
+    {
+      "path": "custom_model/beitv2.py",
+      "sha": "7ef962a2829e30ed753950100ae539ac59b4ca9c",
+      "mode": "100644",
+      "bytes": 991
+    },
+    {
+      "path": "custom_model/cycle_mlp.py",
+      "sha": "21dc699db4a05e72434ddef434034fa6faf1ad70",
+      "mode": "100644",
+      "bytes": 16495
+    },
+    {
+      "path": "custom_model/hire_mlp.py",
+      "sha": "cabf326756914d90c88f8ee76288e8af596344a1",
+      "mode": "100644",
+      "bytes": 14907
+    },
+    {
+      "path": "custom_model/mobilenetv1.py",
+      "sha": "75df74be02f0589164e473fe2205cf6ec02d2e73",
+      "mode": "100644",
+      "bytes": 1995
+    },
+    {
+      "path": "custom_model/swin_transformer.py",
+      "sha": "436afd270422f5150fc38c36ebaa896478baf8fe",
+      "mode": "100644",
+      "bytes": 1054
+    },
+    {
+      "path": "custom_model/vip.py",
+      "sha": "b5751f21af9845ef4a1a9d34fcd4f77d3585891b",
+      "mode": "100644",
+      "bytes": 11268
+    },
+    {
+      "path": "data/.gitignore",
+      "sha": "251150517ffaaa7ea74323d7bcaa01105ece17a3",
+      "mode": "100644",
+      "bytes": 17
+    },
+    {
+      "path": "detection/.gitignore",
+      "sha": "37dfe14b9b88d0621e966850564c64ce7fea86c7",
+      "mode": "100644",
+      "bytes": 103
+    },
+    {
+      "path": "detection/README.md",
+      "sha": "1b9b104dd77b90ca8d361684d8e94b2b189c0934",
+      "mode": "100644",
+      "bytes": 1799
+    },
+    {
+      "path": "detection/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "detection/configs/Base-Distillation.yaml",
+      "sha": "2589bdb0c7f5f7ca8cf01305df73bd69b34676d7",
+      "mode": "100644",
+      "bytes": 2484
+    },
+    {
+      "path": "detection/configs/Base-RCNN-FPN.yaml",
+      "sha": "3e020f2e7b2f26765be317f907126a1556621abf",
+      "mode": "100644",
+      "bytes": 1318
+    },
+    {
+      "path": "detection/configs/Base-RetinaNet.yaml",
+      "sha": "76d11015b19f1c84512c3241eca4da5426840e9f",
+      "mode": "100644",
+      "bytes": 697
+    },
+    {
+      "path": "detection/configs/DKD/DKD-MV2-R50.yaml",
+      "sha": "70ac970f129847597726ae98cd389702170d6733",
+      "mode": "100644",
+      "bytes": 529
+    },
+    {
+      "path": "detection/configs/DKD/DKD-MV2-SwinT.yaml",
+      "sha": "3f14bc9e88642e4bd80769a26517b95bb633953f",
+      "mode": "100644",
+      "bytes": 1150
+    },
+    {
+      "path": "detection/configs/DKD/DKD-R18-R101.yaml",
+      "sha": "7cb8d5fdfb4749d86f5424ef5fd1d8dc04814899",
+      "mode": "100644",
+      "bytes": 626
+    },
+    {
+      "path": "detection/configs/DKD/DKD-R18-SwinT.yaml",
+      "sha": "57b020eb1bb3ea79666693d9236f670ea62165ab",
+      "mode": "100644",
+      "bytes": 1220
+    },
+    {
+      "path": "detection/configs/DKD/DKD-R50-R101.yaml",
+      "sha": "7ee85d37c273dd8c1b1c2505f69a03c4b155bebc",
+      "mode": "100644",
+      "bytes": 539
+    },
+    {
+      "path": "detection/configs/DKD/ReviewDKD-MV2-R50.yaml",
+      "sha": "8299f2c123b108f571ce911a334dea6beb3e356b",
+      "mode": "100644",
+      "bytes": 575
+    },
+    {
+      "path": "detection/configs/DKD/ReviewDKD-R18-R101.yaml",
+      "sha": "e1fab9cc1f31ca65a72b742fa5209d0d29587378",
+      "mode": "100644",
+      "bytes": 671
+    },
+    {
+      "path": "detection/configs/DKD/ReviewDKD-R50-R101.yaml",
+      "sha": "684a28800c3cb2d6a4aa8a14d70ef44b5c034232",
+      "mode": "100644",
+      "bytes": 584
+    },
+    {
+      "path": "detection/configs/FOFA/FOFA-MV2-SwinT.yaml",
+      "sha": "d78a395adea3ca21d957f5b4383ab01e3a872a7e",
+      "mode": "100644",
+      "bytes": 1374
+    },
+    {
+      "path": "detection/configs/FOFA/FOFA-R18-SwinT.yaml",
+      "sha": "671fed1b694a93792c5e827d42199fa24510d166",
+      "mode": "100644",
+      "bytes": 1385
+    },
+    {
+      "path": "detection/configs/FitNet/FitNet-MV2-SwinT.yaml",
+      "sha": "7297c2be02af381ef42ced078210973abc957774",
+      "mode": "100644",
+      "bytes": 1237
+    },
+    {
+      "path": "detection/configs/FitNet/FitNet-R18-SwinT.yaml",
+      "sha": "eb319939aa9da714a288ae33ce936a1dd455204c",
+      "mode": "100644",
+      "bytes": 1248
+    },
+    {
+      "path": "detection/configs/KD/KD-R18-SwinT.yaml",
+      "sha": "eecbf51f2608e17dfe32f82bcfb986210769fbf1",
+      "mode": "100644",
+      "bytes": 1181
+    },
+    {
+      "path": "detection/configs/OFA/OFA-MV2-SwinT.yaml",
+      "sha": "3ddfa69bc7bbd6d0dbfa0d3980d9a0ea63be6f05",
+      "mode": "100644",
+      "bytes": 1220
+    },
+    {
+      "path": "detection/configs/OFA/OFA-R18-SwinT.yaml",
+      "sha": "dffbb71f22a31b093e698a6a2a1076c33af5d052",
+      "mode": "100644",
+      "bytes": 1232
+    },
+    {
+      "path": "detection/configs/SwinT/faster_rcnn_swint_T_FPN_3x.yaml",
+      "sha": "d9f3d74007460d7b6826c9e5bf6cd63941a5556d",
+      "mode": "100644",
+      "bytes": 690
+    },
+    {
+      "path": "detection/configs/SwinT/faster_rcnn_swint_T_FPN_3x_.yaml",
+      "sha": "ac03a22ceabceffa8ba92e7b10a4077e3b8bbd17",
+      "mode": "100644",
+      "bytes": 467
+    },
+    {
+      "path": "detection/configs/SwinT/mask_rcnn_swint_T_FPN_3x.yaml",
+      "sha": "c4f26278cd61972dd2c170bd6f51877cd337440d",
+      "mode": "100644",
+      "bytes": 627
+    },
+    {
+      "path": "detection/configs/SwinT/retinanet_swint_T_FPN_3x.yaml",
+      "sha": "6c2c48b268393743f1236f32be2b9b2725ec65e0",
+      "mode": "100644",
+      "bytes": 731
+    },
+    {
+      "path": "detection/configs/SwinT/retinanet_swint_T_FPN_3x_.yaml",
+      "sha": "cc17405f20ef5afa528d085e3aec6703712e5cc0",
+      "mode": "100644",
+      "bytes": 481
+    },
+    {
+      "path": "detection/convert_to_d2.py",
+      "sha": "e89e0118f621f6918dd27a9d60dc190065841424",
+      "mode": "100644",
+      "bytes": 906
+    },
+    {
+      "path": "detection/model/__init__.py",
+      "sha": "d81c1b3d52aa787a672f04439fcb21c5dee451a0",
+      "mode": "100644",
+      "bytes": 197
+    },
+    {
+      "path": "detection/model/backbone/__init__.py",
+      "sha": "d81a59e5afa1061372650fa9a0892f2323e233a3",
+      "mode": "100644",
+      "bytes": 282
+    },
+    {
+      "path": "detection/model/backbone/afp.py",
+      "sha": "0e8b3669b998fe6ca383525732883381b70061a5",
+      "mode": "100644",
+      "bytes": 13692
+    },
+    {
+      "path": "detection/model/backbone/fpn.py",
+      "sha": "8b32ce9470c1a3a2ef2b76bbf04efb212f696694",
+      "mode": "100644",
+      "bytes": 1629
+    },
+    {
+      "path": "detection/model/backbone/fpn_wAFP.py",
+      "sha": "0627c29ae3fd3c8a155e773179e7e50e9c6990bd",
+      "mode": "100644",
+      "bytes": 2286
+    },
+    {
+      "path": "detection/model/backbone/mobilenetv2.py",
+      "sha": "202c6b0ffe6b148b896902c1808e2a7873ea4c7e",
+      "mode": "100644",
+      "bytes": 6965
+    },
+    {
+      "path": "detection/model/backbone/registry.py",
+      "sha": "611454788a4b7364860bdc944d8f306dc9057904",
+      "mode": "100644",
+      "bytes": 634
+    },
+    {
+      "path": "detection/model/backbone/resnet.py",
+      "sha": "da6a6ac756150f50b1f5b8d61947ba38a00dea8a",
+      "mode": "100644",
+      "bytes": 17615
+    },
+    {
+      "path": "detection/model/backbone/swin_transformer.py",
+      "sha": "26c537bd65a76e53ec71850b64fda7dcb96bcb3d",
+      "mode": "100644",
+      "bytes": 29561
+    },
+    {
+      "path": "detection/model/config.py",
+      "sha": "8065cf4153ee2331cb32481530d4e5c69729929a",
+      "mode": "100644",
+      "bytes": 36236
+    },
+    {
+      "path": "detection/model/dkd.py",
+      "sha": "337b76ddf6f126dd5952e495a6c91ecccefc4a31",
+      "mode": "100644",
+      "bytes": 1845
+    },
+    {
+      "path": "detection/model/fitnet.py",
+      "sha": "2b39e31809f1bab22a400b4f0e61d107ef73f346",
+      "mode": "100644",
+      "bytes": 2756
+    },
+    {
+      "path": "detection/model/ofakd.py",
+      "sha": "18f70ddddc0f52fb3ba169d6402f92a6af7883c0",
+      "mode": "100644",
+      "bytes": 4440
+    },
+    {
+      "path": "detection/model/offkd.py",
+      "sha": "6d6bb98917936940cf240422423f7f48c96b77c3",
+      "mode": "100644",
+      "bytes": 26289
+    },
+    {
+      "path": "detection/model/pat.py",
+      "sha": "7fb07db109711e1c07680d53f14151fc5a1f15ea",
+      "mode": "100644",
+      "bytes": 38468
+    },
+    {
+      "path": "detection/model/rcnn.py",
+      "sha": "c57a382b115444d9f8e629e1ea3f275a8716d0f6",
+      "mode": "100644",
+      "bytes": 19560
+    },
+    {
+      "path": "detection/model/reviewkd.py",
+      "sha": "aec5a42d88bceb10fae9c80a1a0d9af897f04594",
+      "mode": "100644",
+      "bytes": 2990
+    },
+    {
+      "path": "detection/model/teacher/__init__.py",
+      "sha": "5530884b18e2c7aa80e548125d2bb758dfe2b8d7",
+      "mode": "100644",
+      "bytes": 35
+    },
+    {
+      "path": "detection/model/teacher/teacher.py",
+      "sha": "996aa37f1bd7506731fd44e913df4922f689346d",
+      "mode": "100644",
+      "bytes": 1060
+    },
+    {
+      "path": "detection/model/utils.py",
+      "sha": "751055bae29e684f7b7a01f502b4394263c702cd",
+      "mode": "100644",
+      "bytes": 11095
+    },
+    {
+      "path": "detection/train_net.py",
+      "sha": "158e07eef6bc3a9ce88478a80ecd025ff3381a81",
+      "mode": "100644",
+      "bytes": 13101
+    },
+    {
+      "path": "detection/train_net_swint.py",
+      "sha": "29ae8db631f0348225e0eb3e01c9a0db0713f70d",
+      "mode": "100644",
+      "bytes": 8701
+    },
+    {
+      "path": "detection/utils/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "detection/utils/ema.py",
+      "sha": "fca455e2ba5cbcba07c5655c63ab941b4e9bd3c6",
+      "mode": "100644",
+      "bytes": 6904
+    },
+    {
+      "path": "distillers/__init__.py",
+      "sha": "3261addaa643c6416c85ee04681def056d7476fb",
+      "mode": "100644",
+      "bytes": 301
+    },
+    {
+      "path": "distillers/_base.py",
+      "sha": "b47c1d2f799de5b872e1abf0471a202f0d4357b0",
+      "mode": "100644",
+      "bytes": 1338
+    },
+    {
+      "path": "distillers/afd.py",
+      "sha": "64aa73e8feb29ab2f999b7d51423e9af96e5dcc3",
+      "mode": "100644",
+      "bytes": 5032
+    },
+    {
+      "path": "distillers/correlation.py",
+      "sha": "70c8d14db733bc84f25b24a15c6d47345e7f8c93",
+      "mode": "100644",
+      "bytes": 1652
+    },
+    {
+      "path": "distillers/crd.py",
+      "sha": "813da8c1e657632b796d47768f326df6af1493b5",
+      "mode": "100644",
+      "bytes": 8363
+    },
+    {
+      "path": "distillers/dist.py",
+      "sha": "305cafd3f7d9a51582ca478b2d72ada40a6727c8",
+      "mode": "100644",
+      "bytes": 1751
+    },
+    {
+      "path": "distillers/dkd.py",
+      "sha": "ac0ea29f70644dcc53d9c5e365c6a3034cd4fa3b",
+      "mode": "100644",
+      "bytes": 2561
+    },
+    {
+      "path": "distillers/fitnet.py",
+      "sha": "0451e9724d7ac185357cedc7914b5fb0cabb76cd",
+      "mode": "100644",
+      "bytes": 7408
+    },
+    {
+      "path": "distillers/kd.py",
+      "sha": "c5edd461bdce93681ce9fb1702626be7bfebb1b8",
+      "mode": "100644",
+      "bytes": 1653
+    },
+    {
+      "path": "distillers/ofa.py",
+      "sha": "89fbc871a4b203e4c55a68999a9b8f4f46faa027",
+      "mode": "100644",
+      "bytes": 6311
+    },
+    {
+      "path": "distillers/off.py",
+      "sha": "15b7be390d09e4612f48dbe3586f84c5a9ca949a",
+      "mode": "100644",
+      "bytes": 31903
+    },
+    {
+      "path": "distillers/pat.py",
+      "sha": "68948d489bdd53103b714dbaf297d50118ca3251",
+      "mode": "100644",
+      "bytes": 40821
+    },
+    {
+      "path": "distillers/registry.py",
+      "sha": "7d1f2458787ffc122707dce70ae9cded3f51f978",
+      "mode": "100644",
+      "bytes": 258
+    },
+    {
+      "path": "distillers/rkd.py",
+      "sha": "32bb1b6704b160793a2dc639b697d363a04f1122",
+      "mode": "100644",
+      "bytes": 2188
+    },
+    {
+      "path": "distillers/utils.py",
+      "sha": "586ffa65cbff0c93020dd4b740a4783dfb451a9d",
+      "mode": "100644",
+      "bytes": 11167
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "2c9cf7a84f0e6ffc27feaf331f29e2c6823f3b6e",
+      "mode": "100644",
+      "bytes": 56
+    },
+    {
+      "path": "train.py",
+      "sha": "4ab5ed4ce9fff8bba4c5f0a7edd62e78db86921b",
+      "mode": "100644",
+      "bytes": 57832
+    },
+    {
+      "path": "utils.py",
+      "sha": "fd28e80cf25c90cf13b079e2bd95a4c160b63deb",
+      "mode": "100644",
+      "bytes": 4749
+    },
+    {
+      "path": "validate.py",
+      "sha": "dfb1411883d8efebe0f8809c3709abc83558b88f",
+      "mode": "100644",
+      "bytes": 16622
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}
