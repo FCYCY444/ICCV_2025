@@ -1,0 +1,6 @@
+Original source: https://github.com/MaticFuc/SALAD
+Resolved source: https://github.com/MaticFuc/SALAD
+Imported upstream SHA: 753ba942025d2644c494a18c1fb4b60ae15332d5
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03

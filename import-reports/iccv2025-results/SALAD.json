@@ -1,0 +1,205 @@
+{
+  "folder": "SALAD",
+  "repo": "MaticFuc/SALAD",
+  "resolved_repo": "MaticFuc/SALAD",
+  "status": "imported",
+  "upstream_commit": "753ba942025d2644c494a18c1fb4b60ae15332d5",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "7322d71721397d1482a41052131a503f76dea4358301e41f206b517ff10f334f",
+  "scope_paths": [],
+  "license_label": "MIT",
+  "source_file_count": 29,
+  "code_file_count": 23,
+  "source_bytes": 7543741,
+  "example_file": "ae.py",
+  "omitted": [
+    {
+      "path": "models/teacher_medium.pth",
+      "sha": "df9ebc449a96d93b3c735a17bd012fb30d5d879b",
+      "mode": "100644",
+      "reason": "file_exceeds_20_MiB"
+    }
+  ],
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha": "0fc5d254b18895322084d1daaa6267d981546ef3",
+      "mode": "100644",
+      "bytes": 4732
+    },
+    {
+      "path": "LICENSE",
+      "sha": "b4ea0bd73de99ace32614b60a3ea0bbfd144e676",
+      "mode": "100644",
+      "bytes": 1069
+    },
+    {
+      "path": "README.md",
+      "sha": "736ae1eb14dcec707741ccdc9dc61d784357a93e",
+      "mode": "100644",
+      "bytes": 4086
+    },
+    {
+      "path": "ae.py",
+      "sha": "adc42b8c8bb43c957cbdba2e34931d470f88bcf9",
+      "mode": "100644",
+      "bytes": 6932
+    },
+    {
+      "path": "argparser.py",
+      "sha": "05c11686d24426d4b169c336718062b71aa1740c",
+      "mode": "100644",
+      "bytes": 749
+    },
+    {
+      "path": "assets/arch.png",
+      "sha": "ef64a1bd614ef1a37a9961421c1fd37dd82e955e",
+      "mode": "100644",
+      "bytes": 155830
+    },
+    {
+      "path": "assets/composition_map_creation.png",
+      "sha": "6c46126c4844e1238ac049edf8358b13a22330d3",
+      "mode": "100644",
+      "bytes": 624138
+    },
+    {
+      "path": "assets/results.png",
+      "sha": "8db3a687db75998254473fb1183f8d165a7505e6",
+      "mode": "100644",
+      "bytes": 6604642
+    },
+    {
+      "path": "composition_map_creation/dataset.py",
+      "sha": "f133a475eda1330ec88e89f6823af08afe29c6af",
+      "mode": "100644",
+      "bytes": 10337
+    },
+    {
+      "path": "composition_map_creation/dino/utils.py",
+      "sha": "9931041953703743d79774cb65c4168434059222",
+      "mode": "100644",
+      "bytes": 22196
+    },
+    {
+      "path": "composition_map_creation/dino/vision_transformer.py",
+      "sha": "fee05802be531b4230e6fc6f3b15e161520cba7f",
+      "mode": "100644",
+      "bytes": 13061
+    },
+    {
+      "path": "composition_map_creation/modules.py",
+      "sha": "1f77146f7d8b71fc58d19f9742973189f276b45b",
+      "mode": "100644",
+      "bytes": 1552
+    },
+    {
+      "path": "composition_map_creation/pseudo_label_dataset.py",
+      "sha": "cb389a2908f7fb04f617dc7c11d5f970db4cab2c",
+      "mode": "100644",
+      "bytes": 1481
+    },
+    {
+      "path": "composition_map_creation/unet.py",
+      "sha": "139e089c8815d6ed85e3a07bbf8f5b818011ad65",
+      "mode": "100644",
+      "bytes": 8509
+    },
+    {
+      "path": "create_fg_masks.py",
+      "sha": "b590a7e6cc551f0df5cb79cb7df8b48ca15b966c",
+      "mode": "100644",
+      "bytes": 2807
+    },
+    {
+      "path": "create_pseudo_labels.py",
+      "sha": "6fd5f68b1f60410151ad74107676b55854209649",
+      "mode": "100644",
+      "bytes": 7270
+    },
+    {
+      "path": "dice_loss.py",
+      "sha": "05e427613173c42e8f37e3475e5dac365853c5a1",
+      "mode": "100644",
+      "bytes": 2226
+    },
+    {
+      "path": "download_composition_maps.sh",
+      "sha": "7ab481bdc97c4faee16638c99df0e11ef50a70af",
+      "mode": "100755",
+      "bytes": 205
+    },
+    {
+      "path": "download_loco.sh",
+      "sha": "22e23e6f0d249ae204d9d422f36bcf51b56f0ee1",
+      "mode": "100755",
+      "bytes": 305
+    },
+    {
+      "path": "download_pretrained_models.sh",
+      "sha": "3e4869ab965568535629d49a15be89560d7ee10d",
+      "mode": "100755",
+      "bytes": 177
+    },
+    {
+      "path": "download_sam.sh",
+      "sha": "4517eef8c634a743f4cd962f2cf3c94a0de66109",
+      "mode": "100755",
+      "bytes": 232
+    },
+    {
+      "path": "effad_networks.py",
+      "sha": "3f910eb1eeb5736545cdceedaf5b544ce59c0c59",
+      "mode": "100644",
+      "bytes": 4234
+    },
+    {
+      "path": "logger.py",
+      "sha": "159b98bec108802b69aa3b7b963cbe592cc270be",
+      "mode": "100644",
+      "bytes": 392
+    },
+    {
+      "path": "salad_dataset.py",
+      "sha": "8e6ef54f0cd728c9a039026846274d79122302ec",
+      "mode": "100644",
+      "bytes": 11273
+    },
+    {
+      "path": "test_salad.py",
+      "sha": "177a215e2cbbe4342967531552eb3554060fed09",
+      "mode": "100644",
+      "bytes": 5627
+    },
+    {
+      "path": "train_composition_segmentation_model.py",
+      "sha": "bb481c2b4d0e320477ded1911ca3addf20414916",
+      "mode": "100644",
+      "bytes": 5787
+    },
+    {
+      "path": "train_salad.py",
+      "sha": "8dc36f879aa66e4e6126d90cd86055699a3b779a",
+      "mode": "100644",
+      "bytes": 31729
+    },
+    {
+      "path": "unet.py",
+      "sha": "504b8ea2242170edd19455110ef014be4fd91d9d",
+      "mode": "100644",
+      "bytes": 10712
+    },
+    {
+      "path": "visualization_utils.py",
+      "sha": "950147213de049f684fc5f1284d2b22be63259f2",
+      "mode": "100644",
+      "bytes": 1451
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}
