@@ -1,0 +1,6 @@
+Original source: https://github.com/cvlab-kaist/S4M
+Resolved source: https://github.com/cvlab-kaist/S4M
+Imported upstream SHA: 47e2cf6ec0186b26910e1b4115e6ba5b0890ae09
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
