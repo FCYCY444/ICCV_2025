@@ -1,0 +1,1518 @@
+{
+  "folder": "VRM",
+  "repo": "VISION-SJTU/VRM",
+  "resolved_repo": "VISION-SJTU/VRM",
+  "status": "imported",
+  "upstream_commit": "56d02cec61603321ed279aac43c148ae84933402",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "76977a41d772ee00e3682dc2a945abe707188a0900a3cd6834d33646bf099afe",
+  "scope_paths": [],
+  "license_label": "MIT",
+  "source_file_count": 249,
+  "code_file_count": 66,
+  "source_bytes": 1245875,
+  "example_file": "setup.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha": "3cb0ec70adb4989fa0971211531daedd84afaf15",
+      "mode": "100644",
+      "bytes": 1701
+    },
+    {
+      "path": "README.md",
+      "sha": "c4031b73595b65606edf3c3a5a2fb2a5fbed39a7",
+      "mode": "100644",
+      "bytes": 2481
+    },
+    {
+      "path": "configs/cifar100/at.yaml",
+      "sha": "ce7fb2b196555f64e0cef929ca16c13a091967d8",
+      "mode": "100644",
+      "bytes": 313
+    },
+    {
+      "path": "configs/cifar100/crd.yaml",
+      "sha": "dce7b27d5aa5b2057a5500cb3f0cb4c5c02c9bf3",
+      "mode": "100644",
+      "bytes": 332
+    },
+    {
+      "path": "configs/cifar100/dkd.yaml",
+      "sha": "8c6f785657582846f3330a3865babac72611b220",
+      "mode": "100644",
+      "bytes": 313
+    },
+    {
+      "path": "configs/cifar100/fitnet.yaml",
+      "sha": "fa937fe4e1973e329c53408670cd9db3baf46236",
+      "mode": "100644",
+      "bytes": 320
+    },
+    {
+      "path": "configs/cifar100/kd.yaml",
+      "sha": "cdf71b4ae22bc7c4793ee3e5db3aa1ef60bd752e",
+      "mode": "100644",
+      "bytes": 312
+    },
+    {
+      "path": "configs/cifar100/kdsvd.yaml",
+      "sha": "43da109c3f26081af3e81ded3f894a2ba6644cbf",
+      "mode": "100644",
+      "bytes": 318
+    },
+    {
+      "path": "configs/cifar100/nst.yaml",
+      "sha": "a884861c4fc7746358c44aaea7417c5496b6782a",
+      "mode": "100644",
+      "bytes": 314
+    },
+    {
+      "path": "configs/cifar100/ofd.yaml",
+      "sha": "edfd0000323fd937398d3ecb8cbd2e7a29dc9eae",
+      "mode": "100644",
+      "bytes": 315
+    },
+    {
+      "path": "configs/cifar100/pkt.yaml",
+      "sha": "a639a990c08c30569556f973d581f2c494102279",
+      "mode": "100644",
+      "bytes": 314
+    },
+    {
+      "path": "configs/cifar100/reviewkd.yaml",
+      "sha": "b36ccd9426d028abe030d14df70cf686ad5f77d7",
+      "mode": "100644",
+      "bytes": 358
+    },
+    {
+      "path": "configs/cifar100/rkd.yaml",
+      "sha": "19afccf162fe8442189029bc5da7e2656c6f7a66",
+      "mode": "100644",
+      "bytes": 314
+    },
+    {
+      "path": "configs/cifar100/sp.yaml",
+      "sha": "480cffa7b0c3f5dc5fe6614d7c50d03a40b00192",
+      "mode": "100644",
+      "bytes": 312
+    },
+    {
+      "path": "configs/cifar100/vid.yaml",
+      "sha": "f57f152a0b24c57311e0712285c1881bd0adb338",
+      "mode": "100644",
+      "bytes": 314
+    },
+    {
+      "path": "configs/cifar100/vrm/res110_res32.yaml",
+      "sha": "776328d1b3a334d36fed4bbd0177fafb9eb27124",
+      "mode": "100644",
+      "bytes": 327
+    },
+    {
+      "path": "configs/cifar100/vrm/res32x4_res8x4.yaml",
+      "sha": "9c64e1bf3914684b79a7a91fe8a0ec74dfe125e6",
+      "mode": "100644",
+      "bytes": 330
+    },
+    {
+      "path": "configs/cifar100/vrm/res32x4_shuv1.yaml",
+      "sha": "93903493b9aff6e498bc36cbfb20e4820ae4778b",
+      "mode": "100644",
+      "bytes": 331
+    },
+    {
+      "path": "configs/cifar100/vrm/res32x4_shuv2.yaml",
+      "sha": "01cf3d77337ba1bc3cfae1a7549c66670846a68f",
+      "mode": "100644",
+      "bytes": 331
+    },
+    {
+      "path": "configs/cifar100/vrm/res50_mv2.yaml",
+      "sha": "47d99ab6962d36251a9d5cfa786fac859c8dcb9d",
+      "mode": "100644",
+      "bytes": 327
+    },
+    {
+      "path": "configs/cifar100/vrm/res50_vgg8.yaml",
+      "sha": "6f3d713bdc7b755e58aece962f24d006aba49478",
+      "mode": "100644",
+      "bytes": 320
+    },
+    {
+      "path": "configs/cifar100/vrm/res56_res20.yaml",
+      "sha": "db5870b5e7527fd3570b287214d16042a6e22ce4",
+      "mode": "100644",
+      "bytes": 325
+    },
+    {
+      "path": "configs/cifar100/vrm/vgg13_mv2.yaml",
+      "sha": "e22ae916dec4a17f0f7ec7d38c1eef31f1254f2f",
+      "mode": "100644",
+      "bytes": 324
+    },
+    {
+      "path": "configs/cifar100/vrm/vgg13_vgg8.yaml",
+      "sha": "ae733e183a2d1d9362ac966297190761d50bd035",
+      "mode": "100644",
+      "bytes": 317
+    },
+    {
+      "path": "configs/cifar100/vrm/wrn40_2_sv1.yaml",
+      "sha": "451b7c599cc9028ec1a7bfae9ce30e3bd71eca66",
+      "mode": "100644",
+      "bytes": 327
+    },
+    {
+      "path": "configs/cifar100/vrm/wrn40_2_wrn16_2.yaml",
+      "sha": "b5442016bb172b6cf4104e46e967b00003e957ec",
+      "mode": "100644",
+      "bytes": 331
+    },
+    {
+      "path": "configs/cifar100/vrm/wrn40_2_wrn40_1.yaml",
+      "sha": "c911a1e00496c663efba0dd2c9fcbde19ce3b349",
+      "mode": "100644",
+      "bytes": 331
+    },
+    {
+      "path": "configs/imagenet/r34_r18/at.yaml",
+      "sha": "febe8bb34e056c8b897b386a179c048c1f5f42c6",
+      "mode": "100644",
+      "bytes": 432
+    },
+    {
+      "path": "configs/imagenet/r34_r18/crd.yaml",
+      "sha": "efb50a49f8b9ce72a201f6dafcf7cd819d453e6e",
+      "mode": "100644",
+      "bytes": 507
+    },
+    {
+      "path": "configs/imagenet/r34_r18/dkd.yaml",
+      "sha": "4732104d65ae0533126e7528e7536fbb266f79f5",
+      "mode": "100644",
+      "bytes": 489
+    },
+    {
+      "path": "configs/imagenet/r34_r18/kd.yaml",
+      "sha": "09296b597e01a8695b448f7aa38d36b25668dd48",
+      "mode": "100644",
+      "bytes": 499
+    },
+    {
+      "path": "configs/imagenet/r34_r18/reviewkd.yaml",
+      "sha": "9180d3f6e6bf7a4040e238d2ac72b575829af7c5",
+      "mode": "100644",
+      "bytes": 659
+    },
+    {
+      "path": "configs/imagenet/r34_r18/vrm.yaml",
+      "sha": "3b0f6aca9a1a6c49b9d74b7494043b35d8c1f113",
+      "mode": "100644",
+      "bytes": 463
+    },
+    {
+      "path": "configs/imagenet/r50_mv1/at.yaml",
+      "sha": "8ee8b5ec201ad02bdf5ccd0b0b0195fb8fa5fe21",
+      "mode": "100644",
+      "bytes": 441
+    },
+    {
+      "path": "configs/imagenet/r50_mv1/crd.yaml",
+      "sha": "264051152953d7bb802ab8af19dac5e7580eb7a0",
+      "mode": "100644",
+      "bytes": 518
+    },
+    {
+      "path": "configs/imagenet/r50_mv1/dkd.yaml",
+      "sha": "d560a9aa40bf194262ac4ca56094cb58c554250e",
+      "mode": "100644",
+      "bytes": 498
+    },
+    {
+      "path": "configs/imagenet/r50_mv1/kd.yaml",
+      "sha": "217dfdcee45e00661a0173a53df615923841f3ff",
+      "mode": "100644",
+      "bytes": 508
+    },
+    {
+      "path": "configs/imagenet/r50_mv1/ofd.yaml",
+      "sha": "668699237aa731ce93d78895b8edec965ef0dbb5",
+      "mode": "100644",
+      "bytes": 481
+    },
+    {
+      "path": "configs/imagenet/r50_mv1/reviewkd.yaml",
+      "sha": "5ce7639750b7d956251d47cf95e90c762ef9b6d5",
+      "mode": "100644",
+      "bytes": 698
+    },
+    {
+      "path": "configs/imagenet/r50_mv1/vrm.yaml",
+      "sha": "33cb008164b4d3a225bcacb578a1156f374e7513",
+      "mode": "100644",
+      "bytes": 462
+    },
+    {
+      "path": "detection/README.md",
+      "sha": "3cb08207ecf8efbfc67bacce85b21ee503c58a74",
+      "mode": "100644",
+      "bytes": 1126
+    },
+    {
+      "path": "detection/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "detection/configs/Base-Distillation.yaml",
+      "sha": "2589bdb0c7f5f7ca8cf01305df73bd69b34676d7",
+      "mode": "100644",
+      "bytes": 2484
+    },
+    {
+      "path": "detection/configs/DKD/DKD-MV2-R50.yaml",
+      "sha": "2aa373cd9176b0e334e94fd05ce22fb43ca1a453",
+      "mode": "100644",
+      "bytes": 530
+    },
+    {
+      "path": "detection/configs/DKD/DKD-R18-R101.yaml",
+      "sha": "e24a76e432fd6fe172aa512d3971b1db9ff4b23b",
+      "mode": "100644",
+      "bytes": 627
+    },
+    {
+      "path": "detection/configs/DKD/DKD-R50-R101.yaml",
+      "sha": "efb382e7c82803ce392cdd2d65770eabfcf58be6",
+      "mode": "100644",
+      "bytes": 540
+    },
+    {
+      "path": "detection/configs/DKD/ReviewDKD-MV2-R50.yaml",
+      "sha": "bdde87a8be1334b4d3f17674caa3c07fa2afb7eb",
+      "mode": "100644",
+      "bytes": 576
+    },
+    {
+      "path": "detection/configs/DKD/ReviewDKD-R18-R101.yaml",
+      "sha": "898276a8b131a0942f32f3eb1c36c15c48e6b969",
+      "mode": "100644",
+      "bytes": 672
+    },
+    {
+      "path": "detection/configs/DKD/ReviewDKD-R50-R101.yaml",
+      "sha": "ac99b85e41cd8d75b7d6eaca35f1e2094a0fe360",
+      "mode": "100644",
+      "bytes": 585
+    },
+    {
+      "path": "detection/configs/ReviewKD/ReviewKD-MV2-R50-Mask.yaml",
+      "sha": "17dd1cf8b987f590e1d74f25c9875b48bb6a6096",
+      "mode": "100644",
+      "bytes": 598
+    },
+    {
+      "path": "detection/configs/ReviewKD/ReviewKD-MV2-R50.yaml",
+      "sha": "1daa0e851f49b8debe9f49b73ccabe90a57a0768",
+      "mode": "100644",
+      "bytes": 574
+    },
+    {
+      "path": "detection/configs/ReviewKD/ReviewKD-R18-R101-Mask.yaml",
+      "sha": "c1938fc69d967ee2b321e914c9776b23d5832e3f",
+      "mode": "100644",
+      "bytes": 695
+    },
+    {
+      "path": "detection/configs/ReviewKD/ReviewKD-R18-R101.yaml",
+      "sha": "83390f8a376906082fd78b579d31141129d25527",
+      "mode": "100644",
+      "bytes": 670
+    },
+    {
+      "path": "detection/configs/ReviewKD/ReviewKD-R50-R101-Mask.yaml",
+      "sha": "8e3627ec8c6bababd976114d2969999e64c16ae4",
+      "mode": "100644",
+      "bytes": 608
+    },
+    {
+      "path": "detection/configs/ReviewKD/ReviewKD-R50-R101.yaml",
+      "sha": "be8aca997a80cb385f95ddc331969da65130ece3",
+      "mode": "100644",
+      "bytes": 583
+    },
+    {
+      "path": "detection/model/__init__.py",
+      "sha": "8d53b693e6907bfdc0e4d1443f39441948a7465c",
+      "mode": "100644",
+      "bytes": 131
+    },
+    {
+      "path": "detection/model/backbone/__init__.py",
+      "sha": "1e3a8b6bffb6f88a5f737dcb283f6dfc0e2c7eda",
+      "mode": "100644",
+      "bytes": 123
+    },
+    {
+      "path": "detection/model/backbone/fpn.py",
+      "sha": "51935160f2ae8b687a566b12bf70793ec2f0aa69",
+      "mode": "100644",
+      "bytes": 1630
+    },
+    {
+      "path": "detection/model/backbone/mobilenetv2.py",
+      "sha": "b0b86d081cb7ed59e761b0e2c57bc45732aa7ce8",
+      "mode": "100644",
+      "bytes": 7054
+    },
+    {
+      "path": "detection/model/backbone/resnet.py",
+      "sha": "0bb77cae24caefd997eddf8f66ad82b3363c0d55",
+      "mode": "100644",
+      "bytes": 17670
+    },
+    {
+      "path": "detection/model/config.py",
+      "sha": "afbda2374808c584f0f420e42103434df8ca14d5",
+      "mode": "100644",
+      "bytes": 32549
+    },
+    {
+      "path": "detection/model/rcnn.py",
+      "sha": "26f9c7b2e1b12454677dea939dfa8ee2f81a86fc",
+      "mode": "100644",
+      "bytes": 14745
+    },
+    {
+      "path": "detection/model/reviewkd.py",
+      "sha": "8df43ebc82d949a11d8fb6eba81596536676606b",
+      "mode": "100644",
+      "bytes": 2982
+    },
+    {
+      "path": "detection/model/teacher/__init__.py",
+      "sha": "5530884b18e2c7aa80e548125d2bb758dfe2b8d7",
+      "mode": "100644",
+      "bytes": 35
+    },
+    {
+      "path": "detection/model/teacher/teacher.py",
+      "sha": "83187e2558bac2b11b4a28254b0dec746a9bba60",
+      "mode": "100644",
+      "bytes": 1060
+    },
+    {
+      "path": "detection/train_net.py",
+      "sha": "63d9d2242e24081db376fb4b9cd92bedff067865",
+      "mode": "100644",
+      "bytes": 6295
+    },
+    {
+      "path": "mdistiller/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "mdistiller/__pycache__/__init__.cpython-310.pyc",
+      "sha": "26289183a59295b051eac92e3023cdd468e2112e",
+      "mode": "100644",
+      "bytes": 144
+    },
+    {
+      "path": "mdistiller/__pycache__/__init__.cpython-37.pyc",
+      "sha": "5954c6ca981ff1acd47c8ffe2828bac23ffceb1c",
+      "mode": "100644",
+      "bytes": 175
+    },
+    {
+      "path": "mdistiller/__pycache__/__init__.cpython-38.pyc",
+      "sha": "f25dceda6519f48cfd3a55dede9cf83821ff7cf3",
+      "mode": "100644",
+      "bytes": 139
+    },
+    {
+      "path": "mdistiller/dataset/__init__.py",
+      "sha": "1d0a6be16a4172bf1c426500ebe139697b4fab33",
+      "mode": "100644",
+      "bytes": 4135
+    },
+    {
+      "path": "mdistiller/dataset/__pycache__/__init__.cpython-310.pyc",
+      "sha": "37e09bf6c2bed37be26509b2925a1f3e8e78e419",
+      "mode": "100644",
+      "bytes": 2306
+    },
+    {
+      "path": "mdistiller/dataset/__pycache__/__init__.cpython-37.pyc",
+      "sha": "9f3500c4db885bd8ab10334edd4749a5ca9ed765",
+      "mode": "100644",
+      "bytes": 2785
+    },
+    {
+      "path": "mdistiller/dataset/__pycache__/__init__.cpython-38.pyc",
+      "sha": "51bc3bca61b62651f5f733781e89f3a967d78c21",
+      "mode": "100644",
+      "bytes": 2891
+    },
+    {
+      "path": "mdistiller/dataset/__pycache__/cifar100.cpython-310.pyc",
+      "sha": "09d8b86ab73e412dd4587f65736d52c95a7f9882",
+      "mode": "100644",
+      "bytes": 11639
+    },
+    {
+      "path": "mdistiller/dataset/__pycache__/cifar100.cpython-37.pyc",
+      "sha": "64aacb9f98c27b4fdde83e2dd0f0cd0e00d81803",
+      "mode": "100644",
+      "bytes": 11753
+    },
+    {
+      "path": "mdistiller/dataset/__pycache__/cifar100.cpython-38.pyc",
+      "sha": "a0e820f7174cffdb5bc282a616ee7da30f5b6117",
+      "mode": "100644",
+      "bytes": 11402
+    },
+    {
+      "path": "mdistiller/dataset/__pycache__/imagenet.cpython-37.pyc",
+      "sha": "0c140a3f9795e9362e8fcace857a46c1dafdff43",
+      "mode": "100644",
+      "bytes": 11713
+    },
+    {
+      "path": "mdistiller/dataset/__pycache__/imagenet.cpython-38.pyc",
+      "sha": "04096d5d1711ec9ae8963e203100c09ea61c3f77",
+      "mode": "100644",
+      "bytes": 11395
+    },
+    {
+      "path": "mdistiller/dataset/cifar100.py",
+      "sha": "f379823b2e17530f521914856657c6c90c65568b",
+      "mode": "100644",
+      "bytes": 11854
+    },
+    {
+      "path": "mdistiller/dataset/imagenet.py",
+      "sha": "6bda2bb3b97e5827866ba02e47d91b9627b1aaa7",
+      "mode": "100644",
+      "bytes": 11130
+    },
+    {
+      "path": "mdistiller/distillers/AT.py",
+      "sha": "dde4b51ae741c1a96daa7b95e0f335cf475210cc",
+      "mode": "100644",
+      "bytes": 1601
+    },
+    {
+      "path": "mdistiller/distillers/CRD.py",
+      "sha": "8863b8c64b5bf65c9c43018779255c4ae8addff1",
+      "mode": "100644",
+      "bytes": 9153
+    },
+    {
+      "path": "mdistiller/distillers/DKD.py",
+      "sha": "1bdc1bddb4b95d45183f1ef77b365cd3c08d0911",
+      "mode": "100644",
+      "bytes": 2726
+    },
+    {
+      "path": "mdistiller/distillers/FitNet.py",
+      "sha": "ad772ab7cc3f567a25bd8f63f01b732448f20bb2",
+      "mode": "100644",
+      "bytes": 1619
+    },
+    {
+      "path": "mdistiller/distillers/KD.py",
+      "sha": "252049427dcbbfaa0a6524471f52bc14fd95188a",
+      "mode": "100644",
+      "bytes": 1281
+    },
+    {
+      "path": "mdistiller/distillers/KDSVD.py",
+      "sha": "bd6c340948c2096baa9bab846a08392f7a40cb58",
+      "mode": "100644",
+      "bytes": 2750
+    },
+    {
+      "path": "mdistiller/distillers/NST.py",
+      "sha": "55c5600795695d7f2be6acbc982dbb797a409d64",
+      "mode": "100644",
+      "bytes": 1744
+    },
+    {
+      "path": "mdistiller/distillers/OFD.py",
+      "sha": "5d089f1d289ce9737fb3c30d07a600f9da70856e",
+      "mode": "100644",
+      "bytes": 5891
+    },
+    {
+      "path": "mdistiller/distillers/PKT.py",
+      "sha": "06e75503633e906c59920f295ad635aedad7d358",
+      "mode": "100644",
+      "bytes": 2121
+    },
+    {
+      "path": "mdistiller/distillers/RKD.py",
+      "sha": "944bf86c6a40a9caa71b51994395f7d3f3581d30",
+      "mode": "100644",
+      "bytes": 2512
+    },
+    {
+      "path": "mdistiller/distillers/ReviewKD.py",
+      "sha": "bd6464702ef5d9bf84b00b334603e5149a97abe6",
+      "mode": "100644",
+      "bytes": 5041
+    },
+    {
+      "path": "mdistiller/distillers/SP.py",
+      "sha": "e1427634d566d216d3f875703250987f59450593",
+      "mode": "100644",
+      "bytes": 1428
+    },
+    {
+      "path": "mdistiller/distillers/VID.py",
+      "sha": "27afb4c8646ad1ecfd3015532c7336ecb85f5f65",
+      "mode": "100644",
+      "bytes": 3507
+    },
+    {
+      "path": "mdistiller/distillers/VRM.py",
+      "sha": "824ff53d5548cca0ca2b51ae66b7c8e5397a3c8a",
+      "mode": "100644",
+      "bytes": 5154
+    },
+    {
+      "path": "mdistiller/distillers/__init__.py",
+      "sha": "51da72c1e8abed129b3bbb3761fd2c3e768df51f",
+      "mode": "100644",
+      "bytes": 617
+    },
+    {
+      "path": "mdistiller/distillers/__pycache__/AT.cpython-310.pyc",
+      "sha": "3d6ca96e4fa7ede6bcaf27f2a42232b21d83d1ba",
+      "mode": "100644",
+      "bytes": 2307
+    },
+    {
+      "path": "mdistiller/distillers/__pycache__/AT.cpython-37.pyc",
+      "sha": "72e20177d924e51aed618af1920faaaf188a2255",
+      "mode": "100644",
+      "bytes": 2286
+    },
+    {
+      "path": "mdistiller/distillers/__pycache__/AT.cpython-38.pyc",
+      "sha": "74f4c1d84b83fd814c7e58875b2f87847e3fb796",
+      "mode": "100644",
+      "bytes": 2280
+    },
+    {
+      "path": "mdistiller/distillers/__pycache__/CRD.cpython-310.pyc",
+      "sha": "8cd093404fe8bf79831c3a7076e50f87bfeaee14",
+      "mode": "100644",
+      "bytes": 8123
+    },
+    {
+      "path": "mdistiller/distillers/__pycache__/CRD.cpython-37.pyc",
+      "sha": "9897f034f17a5f9a9b997bedc64ed805f8e7f9ab",
+      "mode": "100644",
+      "bytes": 8100
+    },
+    {
+      "path": "mdistiller/distillers/__pycache__/CRD.cpython-38.pyc",
+      "sha": "3900c0468aafd807e415ca7ee00d6c13e13a8bec",
+      "mode": "100644",
+      "bytes": 8016
+    },
+    {
+      "path": "mdistiller/distillers/__pycache__/DKD.cpython-310.pyc",
+      "sha": "55d213ebfa7f879894a9e7b3b5930a98f8dd75ac",
+      "mode": "100644",
+      "bytes": 3051
+    },
+    {
+      "path": "mdistiller/distillers/__pycache__/DKD.cpython-37.pyc",
+      "sha": "3cfc7ccd98284d65c91b17763fa532807b02e509",
+      "mode": "100644",
+      "bytes": 3046
+    },
+    {
+      "path": "mdistiller/distillers/__pycache__/DKD.cpython-38.pyc",
+      "sha": "89b2f67437ecd698dcef0364984f4752bb79f2ee",
+      "mode": "100644",
+      "bytes": 3028
+    },
+    {
+      "path": "mdistiller/distillers/__pycache__/FitNet.cpython-310.pyc",
+      "sha": "b720fb21172b32a8e1fecbdfa48fad605c8cedfd",
+      "mode": "100644",
+      "bytes": 2228
+    },
+    {
+      "path": "mdistiller/distillers/__pycache__/FitNet.cpython-37.pyc",
+      "sha": "15b4fdef8b975b7d662234e1f2d0798ddd9cf701",
+      "mode": "100644",
+      "bytes": 2245
+    },
+    {
+      "path": "mdistiller/distillers/__pycache__/FitNet.cpython-38.pyc",
+      "sha": "1e9b81712b573fdb3697442f3b9ecf5799cf56ce",
+      "mode": "100644",
+      "bytes": 2231
+    },
+    {
+      "path": "mdistiller/distillers/__pycache__/KD.cpython-310.pyc",
+      "sha": "cde1563e120f1ec72ad904e95d2a0c6cd5ea10fc",
+      "mode": "100644",
+      "bytes": 1617
+    },
+    {
+      "path": "mdistiller/distillers/__pycache__/KD.cpython-37.pyc",
+      "sha": "3f064700124f4cd7225b3983421e5be6b3c5a6a8",
+      "mode": "100644",
+      "bytes": 1594
+    },
+    {
+      "path": "mdistiller/distillers/__pycache__/KD.cpython-38.pyc",
+      "sha": "3a71c52d4e4cdacfb5cff5dcb98218e67166e63c",
+      "mode": "100644",
+      "bytes": 1588
+    },
+    {
+      "path": "mdistiller/distillers/__pycache__/KDSVD.cpython-310.pyc",
+      "sha": "947fd1806c8eb9d55d39d6cce0efbebbafdc2460",
+      "mode": "100644",
+      "bytes": 3190
+    },
+    {
+      "path": "mdistiller/distillers/__pycache__/KDSVD.cpython-37.pyc",
+      "sha": "04b938ed590d1f4351f03fcbf561021f82abc04f",
+      "mode": "100644",
+      "bytes": 3183
+    },
+    {
+      "path": "mdistiller/distillers/__pycache__/KDSVD.cpython-38.pyc",
+      "sha": "a032b9ff172a8eb1e2714e89af1dd02055bc6fa3",
+      "mode": "100644",
+      "bytes": 3189
+    },
+    {
+      "path": "mdistiller/distillers/__pycache__/NST.cpython-310.pyc",
+      "sha": "dbda011cf8d659cb6b0772482758ae94d5397312",
+      "mode": "100644",
+      "bytes": 2248
+    },
+    {
+      "path": "mdistiller/distillers/__pycache__/NST.cpython-37.pyc",
+      "sha": "ca5aaef09b57339dd0f29d1392ca4f93b2bfdedd",
+      "mode": "100644",
+      "bytes": 2215
+    },
+    {
+      "path": "mdistiller/distillers/__pycache__/NST.cpython-38.pyc",
+      "sha": "a1810df930869628f7de2a4d59d520483936243a",
+      "mode": "100644",
+      "bytes": 2223
+    },
+    {
+      "path": "mdistiller/distillers/__pycache__/OFD.cpython-310.pyc",
+      "sha": "552147feff9eba86aea3fb7023dea252a8f1eae5",
+      "mode": "100644",
+      "bytes": 5944
+    },
+    {
+      "path": "mdistiller/distillers/__pycache__/OFD.cpython-37.pyc",
+      "sha": "b370ee0943b77c06e266b63d4739deb4f26021f0",
+      "mode": "100644",
+      "bytes": 5800
+    },
+    {
+      "path": "mdistiller/distillers/__pycache__/OFD.cpython-38.pyc",
+      "sha": "66e3984b652c9c835c636e4b42cf0409148af191",
+      "mode": "100644",
+      "bytes": 5866
+    },
+    {
+      "path": "mdistiller/distillers/__pycache__/PKT.cpython-310.pyc",
+      "sha": "c29d4800d16d968c617e1a63a50d67dfdd4d91b5",
+      "mode": "100644",
+      "bytes": 1912
+    },
+    {
+      "path": "mdistiller/distillers/__pycache__/PKT.cpython-37.pyc",
+      "sha": "069069ff565444d4b2e9fb4b386b46e2c50492e7",
+      "mode": "100644",
+      "bytes": 1903
+    },
+    {
+      "path": "mdistiller/distillers/__pycache__/PKT.cpython-38.pyc",
+      "sha": "3d1c687e38b454e875b60f4c1b52c9e54f8a6a38",
+      "mode": "100644",
+      "bytes": 1883
+    },
+    {
+      "path": "mdistiller/distillers/__pycache__/RKD.cpython-310.pyc",
+      "sha": "23e293850fb0aa996614413fd4902c1b58a5e612",
+      "mode": "100644",
+      "bytes": 2633
+    },
+    {
+      "path": "mdistiller/distillers/__pycache__/RKD.cpython-37.pyc",
+      "sha": "3e6e4229460421ea4cedbfd6c894526fdd33d2ea",
+      "mode": "100644",
+      "bytes": 2596
+    },
+    {
+      "path": "mdistiller/distillers/__pycache__/RKD.cpython-38.pyc",
+      "sha": "9049b1167084398a355542ef69d6977c978d790a",
+      "mode": "100644",
+      "bytes": 2584
+    },
+    {
+      "path": "mdistiller/distillers/__pycache__/ReviewKD.cpython-310.pyc",
+      "sha": "e3652f5c1fd75be3a936f68341c6bc7a6d2a5a05",
+      "mode": "100644",
+      "bytes": 4430
+    },
+    {
+      "path": "mdistiller/distillers/__pycache__/ReviewKD.cpython-37.pyc",
+      "sha": "f29a750e1c925b59c877641978a25cafb0dc4266",
+      "mode": "100644",
+      "bytes": 4386
+    },
+    {
+      "path": "mdistiller/distillers/__pycache__/ReviewKD.cpython-38.pyc",
+      "sha": "a419bcef59303120c448aef9b7be885a91c9d91e",
+      "mode": "100644",
+      "bytes": 4406
+    },
+    {
+      "path": "mdistiller/distillers/__pycache__/SP.cpython-310.pyc",
+      "sha": "15e004ce66c33ef6e28bca005a8bf6edb295132b",
+      "mode": "100644",
+      "bytes": 1931
+    },
+    {
+      "path": "mdistiller/distillers/__pycache__/SP.cpython-37.pyc",
+      "sha": "f3d98a1b8fc09231c6738df3d255c1e168a29ab2",
+      "mode": "100644",
+      "bytes": 1912
+    },
+    {
+      "path": "mdistiller/distillers/__pycache__/SP.cpython-38.pyc",
+      "sha": "9dc500da8e6f80a6845f6b4d9e21e9426cfd680b",
+      "mode": "100644",
+      "bytes": 1906
+    },
+    {
+      "path": "mdistiller/distillers/__pycache__/VID.cpython-310.pyc",
+      "sha": "b17e00c2d6decafe7f6683092b1723a16157de4f",
+      "mode": "100644",
+      "bytes": 3690
+    },
+    {
+      "path": "mdistiller/distillers/__pycache__/VID.cpython-37.pyc",
+      "sha": "32c3469a70e3eaac7614c6b5c68d73a27376efe9",
+      "mode": "100644",
+      "bytes": 3698
+    },
+    {
+      "path": "mdistiller/distillers/__pycache__/VID.cpython-38.pyc",
+      "sha": "12dc9c9dc271ef5fc63263087899a73f3c126ce5",
+      "mode": "100644",
+      "bytes": 3703
+    },
+    {
+      "path": "mdistiller/distillers/__pycache__/VRM.cpython-38.pyc",
+      "sha": "6af9ccbb2089bb9fd3ac954794c3128ca9641f37",
+      "mode": "100644",
+      "bytes": 4172
+    },
+    {
+      "path": "mdistiller/distillers/__pycache__/__init__.cpython-310.pyc",
+      "sha": "f4d0ea503b6324bc455927de55626958aabde67a",
+      "mode": "100644",
+      "bytes": 1267
+    },
+    {
+      "path": "mdistiller/distillers/__pycache__/__init__.cpython-37.pyc",
+      "sha": "5edbe0c94f1477c8496e04778cbc2d5e3e7283ef",
+      "mode": "100644",
+      "bytes": 1372
+    },
+    {
+      "path": "mdistiller/distillers/__pycache__/__init__.cpython-38.pyc",
+      "sha": "227afb82ab1b16b9593afeb9343e6d199fa8fdf3",
+      "mode": "100644",
+      "bytes": 1337
+    },
+    {
+      "path": "mdistiller/distillers/__pycache__/_base.cpython-310.pyc",
+      "sha": "9d501099e292c71aac2a551c610cfd7a543e7ef5",
+      "mode": "100644",
+      "bytes": 2937
+    },
+    {
+      "path": "mdistiller/distillers/__pycache__/_base.cpython-37.pyc",
+      "sha": "c3a2162d2d31a87140dbea61a99c48fd5a9728ba",
+      "mode": "100644",
+      "bytes": 3064
+    },
+    {
+      "path": "mdistiller/distillers/__pycache__/_base.cpython-38.pyc",
+      "sha": "3cffc1042ac7555a72a15025f89287756ea73c70",
+      "mode": "100644",
+      "bytes": 3023
+    },
+    {
+      "path": "mdistiller/distillers/__pycache__/_common.cpython-310.pyc",
+      "sha": "5dae786a7ff9000d6b5a2f2091ace89f610928e6",
+      "mode": "100644",
+      "bytes": 2749
+    },
+    {
+      "path": "mdistiller/distillers/__pycache__/_common.cpython-37.pyc",
+      "sha": "6def80f685389b1c3bea0fa7937ffa65dec1dc0e",
+      "mode": "100644",
+      "bytes": 2821
+    },
+    {
+      "path": "mdistiller/distillers/__pycache__/_common.cpython-38.pyc",
+      "sha": "ec6e903ea14d6a026f7329b58a05c599cd445215",
+      "mode": "100644",
+      "bytes": 2789
+    },
+    {
+      "path": "mdistiller/distillers/_base.py",
+      "sha": "d94c6decfc44bdea722cfaa69d412dfef5633bb8",
+      "mode": "100644",
+      "bytes": 1926
+    },
+    {
+      "path": "mdistiller/distillers/_common.py",
+      "sha": "8a2a89c34e33bb1834a0e3f2313a6016ba7f84a0",
+      "mode": "100644",
+      "bytes": 1321
+    },
+    {
+      "path": "mdistiller/engine/__init__.py",
+      "sha": "eb882b62434469afcf042372dbe11aa6ac77e4b8",
+      "mode": "100644",
+      "bytes": 148
+    },
+    {
+      "path": "mdistiller/engine/__pycache__/__init__.cpython-37.pyc",
+      "sha": "be58d0e8c2a5c1cc6378e37dda5bb78466424f84",
+      "mode": "100644",
+      "bytes": 318
+    },
+    {
+      "path": "mdistiller/engine/__pycache__/__init__.cpython-38.pyc",
+      "sha": "be9b9a9df35d364e35d843a0ad351eb1a9bbedd8",
+      "mode": "100644",
+      "bytes": 324
+    },
+    {
+      "path": "mdistiller/engine/__pycache__/cfg.cpython-37.pyc",
+      "sha": "e9f10e76ac943993cd959a8723dfd11a3b981e8e",
+      "mode": "100644",
+      "bytes": 3174
+    },
+    {
+      "path": "mdistiller/engine/__pycache__/cfg.cpython-38.pyc",
+      "sha": "9dc00bd5b9b3751497c1dc891cb5a0be83f7027d",
+      "mode": "100644",
+      "bytes": 3182
+    },
+    {
+      "path": "mdistiller/engine/__pycache__/trainer.cpython-37.pyc",
+      "sha": "d9bbc7ba08c5dce501e60ff8b9cba078736f147c",
+      "mode": "100644",
+      "bytes": 7700
+    },
+    {
+      "path": "mdistiller/engine/__pycache__/trainer.cpython-38.pyc",
+      "sha": "0cb5bd99f66f9f96e0b23033f9fb294df8e686ab",
+      "mode": "100644",
+      "bytes": 7417
+    },
+    {
+      "path": "mdistiller/engine/__pycache__/utils.cpython-37.pyc",
+      "sha": "59627e075154dc2a85f042052d4b63f0d58617df",
+      "mode": "100644",
+      "bytes": 3499
+    },
+    {
+      "path": "mdistiller/engine/__pycache__/utils.cpython-38.pyc",
+      "sha": "d802e20ec49f175467ac4e1cebb3be9fe773181c",
+      "mode": "100644",
+      "bytes": 3567
+    },
+    {
+      "path": "mdistiller/engine/cfg.py",
+      "sha": "a1c6e9209257a8fdc18f0dae93488480ac6d6c5a",
+      "mode": "100644",
+      "bytes": 4205
+    },
+    {
+      "path": "mdistiller/engine/trainer.py",
+      "sha": "3e39d27cf08c1390fb5f7463dc178b1aaa53c773",
+      "mode": "100644",
+      "bytes": 10034
+    },
+    {
+      "path": "mdistiller/engine/utils.py",
+      "sha": "7d115ed41918ddbce9c966941ea32f22e0d2c9d9",
+      "mode": "100644",
+      "bytes": 2948
+    },
+    {
+      "path": "mdistiller/models/__init__.py",
+      "sha": "6039701d26bd4d12d20fcd217e6bccc79217117c",
+      "mode": "100644",
+      "bytes": 134
+    },
+    {
+      "path": "mdistiller/models/__pycache__/__init__.cpython-310.pyc",
+      "sha": "dfe7f3851cc439fee2cc8a9cf5fd7a8c3cce2801",
+      "mode": "100644",
+      "bytes": 315
+    },
+    {
+      "path": "mdistiller/models/__pycache__/__init__.cpython-37.pyc",
+      "sha": "c136fa86dfc83d21c7ac56081a66d4351710a941",
+      "mode": "100644",
+      "bytes": 346
+    },
+    {
+      "path": "mdistiller/models/__pycache__/__init__.cpython-38.pyc",
+      "sha": "926157696597a365cbd4624ab79a9dcace27ec60",
+      "mode": "100644",
+      "bytes": 310
+    },
+    {
+      "path": "mdistiller/models/cifar/ShuffleNetv1.py",
+      "sha": "20169a19e97197cbfeaaa9f98d3f8e77aafabbf1",
+      "mode": "100644",
+      "bytes": 4779
+    },
+    {
+      "path": "mdistiller/models/cifar/ShuffleNetv2.py",
+      "sha": "4a367ab8fc56fbd7b5d21a2678381c062583bc32",
+      "mode": "100644",
+      "bytes": 6998
+    },
+    {
+      "path": "mdistiller/models/cifar/__init__.py",
+      "sha": "12f540b67d3d1b1ea18acae25417652771657773",
+      "mode": "100644",
+      "bytes": 1862
+    },
+    {
+      "path": "mdistiller/models/cifar/__pycache__/ShuffleNetv1.cpython-310.pyc",
+      "sha": "5d613c42b976e9a2c0beb14eb68192259d1be99e",
+      "mode": "100644",
+      "bytes": 4638
+    },
+    {
+      "path": "mdistiller/models/cifar/__pycache__/ShuffleNetv1.cpython-37.pyc",
+      "sha": "e0d88bb3b45ee32cef33e6ac6139e4f9d5b0dab1",
+      "mode": "100644",
+      "bytes": 4629
+    },
+    {
+      "path": "mdistiller/models/cifar/__pycache__/ShuffleNetv1.cpython-38.pyc",
+      "sha": "0f70c1decee41353b1c0d7c1c3fef93863491f29",
+      "mode": "100644",
+      "bytes": 4670
+    },
+    {
+      "path": "mdistiller/models/cifar/__pycache__/ShuffleNetv2.cpython-310.pyc",
+      "sha": "e0c84b68ec59341a53411b809f50e3186a3dfeb9",
+      "mode": "100644",
+      "bytes": 6400
+    },
+    {
+      "path": "mdistiller/models/cifar/__pycache__/ShuffleNetv2.cpython-37.pyc",
+      "sha": "0b0835f71072ef83db9c4b3f72689ae62138d490",
+      "mode": "100644",
+      "bytes": 6545
+    },
+    {
+      "path": "mdistiller/models/cifar/__pycache__/ShuffleNetv2.cpython-38.pyc",
+      "sha": "7a94b8e5f6bae8a8c0489fc2f917b0ab150b8724",
+      "mode": "100644",
+      "bytes": 6490
+    },
+    {
+      "path": "mdistiller/models/cifar/__pycache__/__init__.cpython-310.pyc",
+      "sha": "a2a017d1fa0e811a23079740d4ce54bf9ef147cc",
+      "mode": "100644",
+      "bytes": 1643
+    },
+    {
+      "path": "mdistiller/models/cifar/__pycache__/__init__.cpython-37.pyc",
+      "sha": "a13f0cde82e489f9011e64b5d031a24187098a02",
+      "mode": "100644",
+      "bytes": 1542
+    },
+    {
+      "path": "mdistiller/models/cifar/__pycache__/__init__.cpython-38.pyc",
+      "sha": "f2d599169cbedf962cc85c678389102efcd17b59",
+      "mode": "100644",
+      "bytes": 1560
+    },
+    {
+      "path": "mdistiller/models/cifar/__pycache__/mobilenetv2.cpython-310.pyc",
+      "sha": "0129b765b53fcc8cd29643f68c148f94c5e4ab87",
+      "mode": "100644",
+      "bytes": 5235
+    },
+    {
+      "path": "mdistiller/models/cifar/__pycache__/mobilenetv2.cpython-37.pyc",
+      "sha": "f3455983df422d117836242485b7191c804ef867",
+      "mode": "100644",
+      "bytes": 5238
+    },
+    {
+      "path": "mdistiller/models/cifar/__pycache__/mobilenetv2.cpython-38.pyc",
+      "sha": "f04029f42ca65fbd149ad17e1bcad73d84e41c43",
+      "mode": "100644",
+      "bytes": 5264
+    },
+    {
+      "path": "mdistiller/models/cifar/__pycache__/resnet.cpython-310.pyc",
+      "sha": "a9a6309cbd2a652761d7bf8d34454e76cd996b33",
+      "mode": "100644",
+      "bytes": 6865
+    },
+    {
+      "path": "mdistiller/models/cifar/__pycache__/resnet.cpython-37.pyc",
+      "sha": "e5cc769cc6f1301673990e081d4d435813d2390a",
+      "mode": "100644",
+      "bytes": 7210
+    },
+    {
+      "path": "mdistiller/models/cifar/__pycache__/resnet.cpython-38.pyc",
+      "sha": "c28bc8631eaf8a2462099ca2d3c610fe315e7b9a",
+      "mode": "100644",
+      "bytes": 7206
+    },
+    {
+      "path": "mdistiller/models/cifar/__pycache__/resnetv2.cpython-310.pyc",
+      "sha": "83e1db73d8caaa373906183cc42d9e5d27538524",
+      "mode": "100644",
+      "bytes": 6141
+    },
+    {
+      "path": "mdistiller/models/cifar/__pycache__/resnetv2.cpython-37.pyc",
+      "sha": "48398edcbb03ce93fa1aceebf004090be83cb156",
+      "mode": "100644",
+      "bytes": 6294
+    },
+    {
+      "path": "mdistiller/models/cifar/__pycache__/resnetv2.cpython-38.pyc",
+      "sha": "b0e833c8955a7d092bd3dd01f0cd6b7c57ab9192",
+      "mode": "100644",
+      "bytes": 6247
+    },
+    {
+      "path": "mdistiller/models/cifar/__pycache__/vgg.cpython-310.pyc",
+      "sha": "145a9e5e8234ba90e07cd19428d02060f4941172",
+      "mode": "100644",
+      "bytes": 6534
+    },
+    {
+      "path": "mdistiller/models/cifar/__pycache__/vgg.cpython-37.pyc",
+      "sha": "539c00f312eb8701ead83bf96c89e53cf082e824",
+      "mode": "100644",
+      "bytes": 6882
+    },
+    {
+      "path": "mdistiller/models/cifar/__pycache__/vgg.cpython-38.pyc",
+      "sha": "cb3a9020225feeca2670b4b989058df748850ae3",
+      "mode": "100644",
+      "bytes": 6702
+    },
+    {
+      "path": "mdistiller/models/cifar/__pycache__/wrn.cpython-310.pyc",
+      "sha": "83bcac480f82e71540c6bcd07fadc7d5460fa5e5",
+      "mode": "100644",
+      "bytes": 5419
+    },
+    {
+      "path": "mdistiller/models/cifar/__pycache__/wrn.cpython-37.pyc",
+      "sha": "38a990f125d7dac10a9eb5598a6539ff60b3ae3f",
+      "mode": "100644",
+      "bytes": 5522
+    },
+    {
+      "path": "mdistiller/models/cifar/__pycache__/wrn.cpython-38.pyc",
+      "sha": "a824822da02455e84977ca395f112cc8ed49bf8d",
+      "mode": "100644",
+      "bytes": 5556
+    },
+    {
+      "path": "mdistiller/models/cifar/mobilenetv2.py",
+      "sha": "4d2891008a4bd4d5a807c6beddb4d622b4fd6cad",
+      "mode": "100644",
+      "bytes": 5693
+    },
+    {
+      "path": "mdistiller/models/cifar/resnet.py",
+      "sha": "977bf11b3a7e244cfa984c5628f7ddeeaa06219a",
+      "mode": "100644",
+      "bytes": 7731
+    },
+    {
+      "path": "mdistiller/models/cifar/resnetv2.py",
+      "sha": "1adf5f994357b663bb7e22d63288ab9645926c7b",
+      "mode": "100644",
+      "bytes": 7246
+    },
+    {
+      "path": "mdistiller/models/cifar/vgg.py",
+      "sha": "ff4455cfa018fc7d77a45dd80ece9d7b2bec7235",
+      "mode": "100644",
+      "bytes": 6890
+    },
+    {
+      "path": "mdistiller/models/cifar/wrn.py",
+      "sha": "5fd3e145fd02c03414398b83cda401cc25a17730",
+      "mode": "100644",
+      "bytes": 5705
+    },
+    {
+      "path": "mdistiller/models/imagenet/__init__.py",
+      "sha": "b8a86dbe4c598e4457129cb9131fa397767fc06f",
+      "mode": "100644",
+      "bytes": 274
+    },
+    {
+      "path": "mdistiller/models/imagenet/__pycache__/__init__.cpython-310.pyc",
+      "sha": "61d30ed2fe556d813c13f3a6b3787fa0a03150f1",
+      "mode": "100644",
+      "bytes": 421
+    },
+    {
+      "path": "mdistiller/models/imagenet/__pycache__/__init__.cpython-37.pyc",
+      "sha": "eb2c8a7327e3a90d20ee3a473e351939c6ad5c04",
+      "mode": "100644",
+      "bytes": 450
+    },
+    {
+      "path": "mdistiller/models/imagenet/__pycache__/__init__.cpython-38.pyc",
+      "sha": "32e2cd2455eab058bca80c300ae5107fcd6a3149",
+      "mode": "100644",
+      "bytes": 456
+    },
+    {
+      "path": "mdistiller/models/imagenet/__pycache__/mobilenetv1.cpython-310.pyc",
+      "sha": "c64960f03ece5bf830bbe8839078d0b7ed0089e1",
+      "mode": "100644",
+      "bytes": 2504
+    },
+    {
+      "path": "mdistiller/models/imagenet/__pycache__/mobilenetv1.cpython-37.pyc",
+      "sha": "1a433a9e9e1cda448dcd07c5813eaf9284807075",
+      "mode": "100644",
+      "bytes": 2541
+    },
+    {
+      "path": "mdistiller/models/imagenet/__pycache__/mobilenetv1.cpython-38.pyc",
+      "sha": "b1236d3a45ee1ff7e620d7472025707921ea54f1",
+      "mode": "100644",
+      "bytes": 2539
+    },
+    {
+      "path": "mdistiller/models/imagenet/__pycache__/resnet.cpython-310.pyc",
+      "sha": "f8c6b24dd8113fcf0ddbaf357910dce50ba6fc8e",
+      "mode": "100644",
+      "bytes": 6625
+    },
+    {
+      "path": "mdistiller/models/imagenet/__pycache__/resnet.cpython-37.pyc",
+      "sha": "900858b25196e33049c8fa11510668bfa17d6c99",
+      "mode": "100644",
+      "bytes": 7017
+    },
+    {
+      "path": "mdistiller/models/imagenet/__pycache__/resnet.cpython-38.pyc",
+      "sha": "9ef9298d49bb167bf120d8307608524eb1043909",
+      "mode": "100644",
+      "bytes": 6871
+    },
+    {
+      "path": "mdistiller/models/imagenet/mobilenetv1.py",
+      "sha": "b8f4ff103c4cf8ab3fbf0c946ca3783759c1e593",
+      "mode": "100644",
+      "bytes": 2281
+    },
+    {
+      "path": "mdistiller/models/imagenet/resnet.py",
+      "sha": "cb4116fdb15b849d8598d69fa106acca27ff9714",
+      "mode": "100644",
+      "bytes": 7702
+    },
+    {
+      "path": "mdistiller/models/tinyimagenet200/ShuffleNetv1.py",
+      "sha": "20169a19e97197cbfeaaa9f98d3f8e77aafabbf1",
+      "mode": "100755",
+      "bytes": 4779
+    },
+    {
+      "path": "mdistiller/models/tinyimagenet200/ShuffleNetv2.py",
+      "sha": "4a367ab8fc56fbd7b5d21a2678381c062583bc32",
+      "mode": "100755",
+      "bytes": 6998
+    },
+    {
+      "path": "mdistiller/models/tinyimagenet200/ViT.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "mdistiller/models/tinyimagenet200/__init__.py",
+      "sha": "06746168c575111335edc0ce8a0c27af4bdff02c",
+      "mode": "100755",
+      "bytes": 1987
+    },
+    {
+      "path": "mdistiller/models/tinyimagenet200/__pycache__/ShuffleNetv1.cpython-310.pyc",
+      "sha": "740ff6499818e492c751f280b798ff6226f90fd8",
+      "mode": "100644",
+      "bytes": 4648
+    },
+    {
+      "path": "mdistiller/models/tinyimagenet200/__pycache__/ShuffleNetv1.cpython-37.pyc",
+      "sha": "7bce5280c79c3840f117a39b6ed85a25eb719780",
+      "mode": "100644",
+      "bytes": 4639
+    },
+    {
+      "path": "mdistiller/models/tinyimagenet200/__pycache__/ShuffleNetv1.cpython-38.pyc",
+      "sha": "d73e75e69ce5991b7ae8b0cc3b1cefbef6695f43",
+      "mode": "100644",
+      "bytes": 4640
+    },
+    {
+      "path": "mdistiller/models/tinyimagenet200/__pycache__/ShuffleNetv2.cpython-310.pyc",
+      "sha": "da3e9b0a0dc2c67f5475979ac9311b3d2c2faf5f",
+      "mode": "100644",
+      "bytes": 6410
+    },
+    {
+      "path": "mdistiller/models/tinyimagenet200/__pycache__/ShuffleNetv2.cpython-37.pyc",
+      "sha": "b1d05570cf638bee0ad6cb163ddc349c1bb9d434",
+      "mode": "100644",
+      "bytes": 6555
+    },
+    {
+      "path": "mdistiller/models/tinyimagenet200/__pycache__/ShuffleNetv2.cpython-38.pyc",
+      "sha": "fb0339338c74234cb92c4bdccc45cee3147e942b",
+      "mode": "100644",
+      "bytes": 6460
+    },
+    {
+      "path": "mdistiller/models/tinyimagenet200/__pycache__/__init__.cpython-310.pyc",
+      "sha": "b16d32f71e92bc2d6ffe6d034a56060a4bb2349f",
+      "mode": "100644",
+      "bytes": 1677
+    },
+    {
+      "path": "mdistiller/models/tinyimagenet200/__pycache__/__init__.cpython-37.pyc",
+      "sha": "581b86e660ee673653b908280c610041d7633183",
+      "mode": "100644",
+      "bytes": 1576
+    },
+    {
+      "path": "mdistiller/models/tinyimagenet200/__pycache__/__init__.cpython-38.pyc",
+      "sha": "c2d3ab44b781aa96955991479512d63c8f49eb01",
+      "mode": "100644",
+      "bytes": 1554
+    },
+    {
+      "path": "mdistiller/models/tinyimagenet200/__pycache__/mobilenetv2.cpython-310.pyc",
+      "sha": "df80fd62399ca8eb5cc877cb48dbc7205471ef50",
+      "mode": "100644",
+      "bytes": 5245
+    },
+    {
+      "path": "mdistiller/models/tinyimagenet200/__pycache__/mobilenetv2.cpython-37.pyc",
+      "sha": "0ad306c68e21b8c7da147fb3bdf3de2e53eac33b",
+      "mode": "100644",
+      "bytes": 5248
+    },
+    {
+      "path": "mdistiller/models/tinyimagenet200/__pycache__/mobilenetv2.cpython-38.pyc",
+      "sha": "ce7f0a8ec012db3ba62faecd9f3cf7efa09cc50c",
+      "mode": "100644",
+      "bytes": 5234
+    },
+    {
+      "path": "mdistiller/models/tinyimagenet200/__pycache__/resnet.cpython-310.pyc",
+      "sha": "ec2d05a0f7b3a5a2f8838b3f66f96a8ab6a89517",
+      "mode": "100644",
+      "bytes": 6897
+    },
+    {
+      "path": "mdistiller/models/tinyimagenet200/__pycache__/resnet.cpython-37.pyc",
+      "sha": "41689d62bda84abbb9610c0e932f6af60c0f276e",
+      "mode": "100644",
+      "bytes": 7242
+    },
+    {
+      "path": "mdistiller/models/tinyimagenet200/__pycache__/resnet.cpython-38.pyc",
+      "sha": "d35e59be2bfccca0bc1a06d1db76077c21e8cd90",
+      "mode": "100644",
+      "bytes": 7198
+    },
+    {
+      "path": "mdistiller/models/tinyimagenet200/__pycache__/resnetv2.cpython-310.pyc",
+      "sha": "e35c48c1d7907dc66c0f898dbc8555bf8cc1b8cc",
+      "mode": "100644",
+      "bytes": 6151
+    },
+    {
+      "path": "mdistiller/models/tinyimagenet200/__pycache__/resnetv2.cpython-37.pyc",
+      "sha": "e5828aca5c8d3b25ecffa4fd93222e793a1e7632",
+      "mode": "100644",
+      "bytes": 6304
+    },
+    {
+      "path": "mdistiller/models/tinyimagenet200/__pycache__/resnetv2.cpython-38.pyc",
+      "sha": "a2ef8f7b2602b7a4b717337efe1c4c0451dfc9e6",
+      "mode": "100644",
+      "bytes": 6217
+    },
+    {
+      "path": "mdistiller/models/tinyimagenet200/__pycache__/vgg.cpython-310.pyc",
+      "sha": "cb2cfc098281a776c2d7c8f8c769b710fbe75df5",
+      "mode": "100644",
+      "bytes": 6544
+    },
+    {
+      "path": "mdistiller/models/tinyimagenet200/__pycache__/vgg.cpython-37.pyc",
+      "sha": "c8f6b09a13990a7760550de7256249dd52c2a41b",
+      "mode": "100644",
+      "bytes": 6892
+    },
+    {
+      "path": "mdistiller/models/tinyimagenet200/__pycache__/vgg.cpython-38.pyc",
+      "sha": "fdf6e4099965146ec8b1505a7abab25a4838d2e8",
+      "mode": "100644",
+      "bytes": 6672
+    },
+    {
+      "path": "mdistiller/models/tinyimagenet200/__pycache__/wrn.cpython-310.pyc",
+      "sha": "5adbe893c4b21a136369f1d2e064a690fc798e9a",
+      "mode": "100644",
+      "bytes": 5429
+    },
+    {
+      "path": "mdistiller/models/tinyimagenet200/__pycache__/wrn.cpython-37.pyc",
+      "sha": "048b03b471521dee38fa04a11a5184f8ed53b7ce",
+      "mode": "100644",
+      "bytes": 5532
+    },
+    {
+      "path": "mdistiller/models/tinyimagenet200/__pycache__/wrn.cpython-38.pyc",
+      "sha": "eae3c8847f07488877556fd5c364127ba18d9af8",
+      "mode": "100644",
+      "bytes": 5526
+    },
+    {
+      "path": "mdistiller/models/tinyimagenet200/mobilenetv2.py",
+      "sha": "4d2891008a4bd4d5a807c6beddb4d622b4fd6cad",
+      "mode": "100755",
+      "bytes": 5693
+    },
+    {
+      "path": "mdistiller/models/tinyimagenet200/resnet.py",
+      "sha": "0d67438523a6a21c06d8984622448fd08dba45c8",
+      "mode": "100755",
+      "bytes": 7611
+    },
+    {
+      "path": "mdistiller/models/tinyimagenet200/resnetv2.py",
+      "sha": "5dcff26a1474e4ee66db18d36b57d1c96fc04749",
+      "mode": "100755",
+      "bytes": 7247
+    },
+    {
+      "path": "mdistiller/models/tinyimagenet200/vgg.py",
+      "sha": "ff4455cfa018fc7d77a45dd80ece9d7b2bec7235",
+      "mode": "100755",
+      "bytes": 6890
+    },
+    {
+      "path": "mdistiller/models/tinyimagenet200/wrn.py",
+      "sha": "5fd3e145fd02c03414398b83cda401cc25a17730",
+      "mode": "100755",
+      "bytes": 5705
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "1b2c9dfb67a946189e3378cb34b9e8ad66407c2b",
+      "mode": "100644",
+      "bytes": 88
+    },
+    {
+      "path": "setup.py",
+      "sha": "1e561bdf37059d871a9664862ce6267c6f8983c8",
+      "mode": "100644",
+      "bytes": 637
+    },
+    {
+      "path": "tools/eval.py",
+      "sha": "9f95d4a6f2fc27e91d974b8555c4747db5c9c4cd",
+      "mode": "100644",
+      "bytes": 2268
+    },
+    {
+      "path": "tools/train.py",
+      "sha": "9e77cf9c1cb0f32c2fa5885e15fd741a01f1f444",
+      "mode": "100644",
+      "bytes": 7062
+    },
+    {
+      "path": "tools/train_dist.py",
+      "sha": "0a8ebb617712d3bbbae1f40e2d56e51814172f9b",
+      "mode": "100644",
+      "bytes": 6964
+    },
+    {
+      "path": "tools/train_vrm.py",
+      "sha": "9f727c8fce1f52e2f25a179a7fc54c22f3947705",
+      "mode": "100644",
+      "bytes": 4004
+    },
+    {
+      "path": "tools/train_vrm_dist.py",
+      "sha": "1984130e2d8cb8ac008b3eba6f51685a97982e62",
+      "mode": "100644",
+      "bytes": 8661
+    },
+    {
+      "path": "tools/visualizations/correlation.ipynb",
+      "sha": "4ab053008e19bd9be52fbfd157631e08f0bb8f6a",
+      "mode": "100644",
+      "bytes": 102365
+    },
+    {
+      "path": "tools/visualizations/tsne.ipynb",
+      "sha": "10b2c32bf777bb4adcf3ff62d0937b4fd1d110be",
+      "mode": "100644",
+      "bytes": 259184
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}

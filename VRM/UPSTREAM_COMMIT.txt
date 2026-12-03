@@ -1,0 +1,6 @@
+Original source: https://github.com/VISION-SJTU/VRM
+Resolved source: https://github.com/VISION-SJTU/VRM
+Imported upstream SHA: 56d02cec61603321ed279aac43c148ae84933402
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
