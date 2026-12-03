@@ -1,0 +1,1632 @@
+{
+  "folder": "PiDiViT",
+  "repo": "Seaz9/PiDiViT",
+  "resolved_repo": "Seaz9/PiDiViT",
+  "status": "imported",
+  "upstream_commit": "c59a130ed357cef0a2ef859a25455a597bd37294",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "ef81d6d3e28d611062707eb98c00260a1956036fcc2d540d48ac23b1c5e36764",
+  "scope_paths": [],
+  "license_label": "Apache-2.0",
+  "source_file_count": 268,
+  "code_file_count": 221,
+  "source_bytes": 5595679,
+  "example_file": "eval.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha": "f03894f09f6cf61add54c91aca2a2092f31a5f75",
+      "mode": "100644",
+      "bytes": 847
+    },
+    {
+      "path": "Downloads.md",
+      "sha": "ba8f27e46a0fbeb3734252d66c05f8e979aa2f13",
+      "mode": "100644",
+      "bytes": 8496
+    },
+    {
+      "path": "LICENSE",
+      "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "mode": "100644",
+      "bytes": 11357
+    },
+    {
+      "path": "README.md",
+      "sha": "be1c8f815afe2745befdebd3944581ee4b4007a6",
+      "mode": "100644",
+      "bytes": 3299
+    },
+    {
+      "path": "Tools.md",
+      "sha": "6ab65e18bbd9398651a26a8ed3945597ea8ab8e0",
+      "mode": "100644",
+      "bytes": 2355
+    },
+    {
+      "path": "configs/Base-RCNN-C4.yaml",
+      "sha": "fbf34a0ea57a587e09997edd94c4012d69d0b6ad",
+      "mode": "100644",
+      "bytes": 368
+    },
+    {
+      "path": "configs/Base-RCNN-FPN.yaml",
+      "sha": "3e020f2e7b2f26765be317f907126a1556621abf",
+      "mode": "100644",
+      "bytes": 1318
+    },
+    {
+      "path": "configs/RPN/mask_rcnn_R_50_C4_1x_fewshot_14.yaml",
+      "sha": "8f313a837dbb90b50cf8640e331b946498440d5b",
+      "mode": "100644",
+      "bytes": 247
+    },
+    {
+      "path": "configs/RPN/mask_rcnn_R_50_C4_1x_oneshot_s1.yaml",
+      "sha": "0d2284458e80eb341230c12fa24717e0d8c4e17c",
+      "mode": "100644",
+      "bytes": 286
+    },
+    {
+      "path": "configs/RPN/mask_rcnn_R_50_C4_1x_oneshot_s2.yaml",
+      "sha": "931f5e832784e230ab77e53752b426e382632cbc",
+      "mode": "100644",
+      "bytes": 286
+    },
+    {
+      "path": "configs/RPN/mask_rcnn_R_50_C4_1x_oneshot_s3.yaml",
+      "sha": "7c44706a0c80a7859f6c5949f967f8ac19647674",
+      "mode": "100644",
+      "bytes": 286
+    },
+    {
+      "path": "configs/RPN/mask_rcnn_R_50_C4_1x_oneshot_s4.yaml",
+      "sha": "adf6d1cf64c28849d7a8cc2a8d82d768fda68bfd",
+      "mode": "100644",
+      "bytes": 286
+    },
+    {
+      "path": "configs/RPN/mask_rcnn_R_50_C4_1x_ovd_FSD.yaml",
+      "sha": "5c623c28d45b8c04c1ca0740b104d2b6e2d0f1fb",
+      "mode": "100644",
+      "bytes": 277
+    },
+    {
+      "path": "configs/RPN/mask_rcnn_R_50_FPN_1x.yaml",
+      "sha": "8156a584f6d9fd5e53991556fead2c4becbcd8db",
+      "mode": "100644",
+      "bytes": 579
+    },
+    {
+      "path": "configs/RPN/rpn_R_50_C4_1x.yaml",
+      "sha": "e04821156b0376ba5215d5ce5b7010a36b43e6a1",
+      "mode": "100644",
+      "bytes": 243
+    },
+    {
+      "path": "configs/few-shot-voc/10shot/vitl_1s.yaml",
+      "sha": "52bcdeed99bace30723b9bac1931754824fb8e83",
+      "mode": "100644",
+      "bytes": 1315
+    },
+    {
+      "path": "configs/few-shot-voc/10shot/vitl_2s.yaml",
+      "sha": "c2a0c3c9530510dbb44695ca6b253e8c4c974e33",
+      "mode": "100644",
+      "bytes": 1315
+    },
+    {
+      "path": "configs/few-shot-voc/10shot/vitl_3s.yaml",
+      "sha": "ffbe663106263fbb34bc6c6949551c193bed4586",
+      "mode": "100644",
+      "bytes": 1315
+    },
+    {
+      "path": "configs/few-shot-voc/1shot/vitl_1s.yaml",
+      "sha": "a37aa3b7df5c1ed8621269f9b4a1ca92d5d779c0",
+      "mode": "100644",
+      "bytes": 1314
+    },
+    {
+      "path": "configs/few-shot-voc/1shot/vitl_2s.yaml",
+      "sha": "9bb4c99a1d18af075dcb36de9f0659735467636f",
+      "mode": "100644",
+      "bytes": 1314
+    },
+    {
+      "path": "configs/few-shot-voc/1shot/vitl_3s.yaml",
+      "sha": "941e48d55ddb34ee715d41a6a8ee8046f65768e0",
+      "mode": "100644",
+      "bytes": 1314
+    },
+    {
+      "path": "configs/few-shot-voc/2shot/vitl_1s.yaml",
+      "sha": "ea437b1158c0e67a60c4ac28ba8e1648d2487d8d",
+      "mode": "100644",
+      "bytes": 1314
+    },
+    {
+      "path": "configs/few-shot-voc/2shot/vitl_2s.yaml",
+      "sha": "c740edbf10baad3fe6b08dc9be07221b57799963",
+      "mode": "100644",
+      "bytes": 1314
+    },
+    {
+      "path": "configs/few-shot-voc/2shot/vitl_3s.yaml",
+      "sha": "536f8d6db642322d8868a3a507c142371d9050b8",
+      "mode": "100644",
+      "bytes": 1314
+    },
+    {
+      "path": "configs/few-shot-voc/3shot/vitl_1s.yaml",
+      "sha": "fcdbde746848ed19028cf315d70c8d8d0524d28e",
+      "mode": "100644",
+      "bytes": 1314
+    },
+    {
+      "path": "configs/few-shot-voc/3shot/vitl_2s.yaml",
+      "sha": "81585104f14d0896fd92292e6ec7f4c8d58fe3f4",
+      "mode": "100644",
+      "bytes": 1314
+    },
+    {
+      "path": "configs/few-shot-voc/3shot/vitl_3s.yaml",
+      "sha": "3195f16112c3ca0a183638abcb8bf4dd24b9cd14",
+      "mode": "100644",
+      "bytes": 1314
+    },
+    {
+      "path": "configs/few-shot-voc/5shot/vitl_1s.yaml",
+      "sha": "f142a369ecbe55d7963295fb5f52b7e6528dfa83",
+      "mode": "100644",
+      "bytes": 1314
+    },
+    {
+      "path": "configs/few-shot-voc/5shot/vitl_2s.yaml",
+      "sha": "eb6f5b1a256b7a6b167ed7dbd0909649c5de9991",
+      "mode": "100644",
+      "bytes": 1314
+    },
+    {
+      "path": "configs/few-shot-voc/5shot/vitl_3s.yaml",
+      "sha": "9286bd2307ce47839b68aa3e2097139924a111ab",
+      "mode": "100644",
+      "bytes": 1314
+    },
+    {
+      "path": "configs/few-shot/vitl_shot10.yaml",
+      "sha": "1ac1a941e04f783c154ec2725997e7b44fc6d93f",
+      "mode": "100644",
+      "bytes": 1264
+    },
+    {
+      "path": "configs/few-shot/vitl_shot30.yaml",
+      "sha": "342a0b6f83263329e0c36d31328a4a5fc95006b0",
+      "mode": "100644",
+      "bytes": 1264
+    },
+    {
+      "path": "configs/few-shot/vitl_shot5.yaml",
+      "sha": "3a3662e924d8c062a33adf093c4170e7fb7c214a",
+      "mode": "100644",
+      "bytes": 1263
+    },
+    {
+      "path": "configs/one-shot/split1_vitl.yaml",
+      "sha": "1506592a161537b11ec21fc43afc942c90901634",
+      "mode": "100644",
+      "bytes": 1478
+    },
+    {
+      "path": "configs/one-shot/split2_vitl.yaml",
+      "sha": "48bd6adf2805321060c76956688ccba244e4c6fd",
+      "mode": "100644",
+      "bytes": 1366
+    },
+    {
+      "path": "configs/one-shot/split3_vitl.yaml",
+      "sha": "6c3d3178136fe89c74bfe761cc3d3cf4f4788baf",
+      "mode": "100644",
+      "bytes": 1366
+    },
+    {
+      "path": "configs/one-shot/split4_vitl.yaml",
+      "sha": "37fa00818cc42723569b1d6d87e3be6191057ee5",
+      "mode": "100644",
+      "bytes": 1366
+    },
+    {
+      "path": "configs/open-vocabulary/coco/vitl.yaml",
+      "sha": "4b5259038622d01a8f4caae77d2657d37f4d4dfa",
+      "mode": "100644",
+      "bytes": 1361
+    },
+    {
+      "path": "detectron2/__init__.py",
+      "sha": "73506c6c5e90cfb13b783ab706280f4192a5dcb2",
+      "mode": "100644",
+      "bytes": 265
+    },
+    {
+      "path": "detectron2/checkpoint/__init__.py",
+      "sha": "99da0469ae7e169d8970e4b642fed3f870076860",
+      "mode": "100644",
+      "bytes": 347
+    },
+    {
+      "path": "detectron2/checkpoint/c2_model_loading.py",
+      "sha": "8c8d181bd7200bd3fd38446e743f8f16780d6e76",
+      "mode": "100644",
+      "bytes": 17770
+    },
+    {
+      "path": "detectron2/checkpoint/catalog.py",
+      "sha": "9a85736754a0de4550df96c22f38fc515bd02d71",
+      "mode": "100644",
+      "bytes": 5685
+    },
+    {
+      "path": "detectron2/checkpoint/clip_model_loading.py",
+      "sha": "12b0fe79aa3d59d72742c33a111fe5d22fb6c725",
+      "mode": "100644",
+      "bytes": 18567
+    },
+    {
+      "path": "detectron2/checkpoint/detection_checkpoint.py",
+      "sha": "a9f84b52fa0ededb07f4f8420cb6c5c8a2a669df",
+      "mode": "100644",
+      "bytes": 5962
+    },
+    {
+      "path": "detectron2/config/__init__.py",
+      "sha": "4e648e632d55c70f160d49630378d202fbde4e45",
+      "mode": "100644",
+      "bytes": 599
+    },
+    {
+      "path": "detectron2/config/compat.py",
+      "sha": "11a08c439bf14defd880e37a938fab8a08e68eeb",
+      "mode": "100644",
+      "bytes": 7890
+    },
+    {
+      "path": "detectron2/config/config.py",
+      "sha": "7f31a166db9b4a3e91bcddd5299daa0f0f33f16e",
+      "mode": "100644",
+      "bytes": 8851
+    },
+    {
+      "path": "detectron2/config/defaults.py",
+      "sha": "8b0df50d109df337f7f3f6566838d30e2026f6ff",
+      "mode": "100644",
+      "bytes": 36121
+    },
+    {
+      "path": "detectron2/config/instantiate.py",
+      "sha": "cbb32e19ea518eee84941b20f58d1054e84d1937",
+      "mode": "100644",
+      "bytes": 2719
+    },
+    {
+      "path": "detectron2/config/lazy.py",
+      "sha": "fc2156c4899ebdd4631489e663742a29ec481b4d",
+      "mode": "100644",
+      "bytes": 13791
+    },
+    {
+      "path": "detectron2/data/__init__.py",
+      "sha": "21c83f8cbd7a9388b452372f0444e78a54a33495",
+      "mode": "100644",
+      "bytes": 625
+    },
+    {
+      "path": "detectron2/data/build.py",
+      "sha": "3561aef915ff647446e458c6a68e951cfeb60f05",
+      "mode": "100644",
+      "bytes": 21586
+    },
+    {
+      "path": "detectron2/data/catalog.py",
+      "sha": "45c110c19508f23921b9033cdaf0aa8056f0c125",
+      "mode": "100644",
+      "bytes": 7224
+    },
+    {
+      "path": "detectron2/data/clip_build.py",
+      "sha": "bec75db871cd8d66118748aa90fe10d014bdaf89",
+      "mode": "100644",
+      "bytes": 7339
+    },
+    {
+      "path": "detectron2/data/clip_datasets/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "detectron2/data/clip_datasets/bpe_simple_vocab_16e6.txt.gz",
+      "sha": "7b5088a527f720063f044eb928eee315f63b2fc0",
+      "mode": "100644",
+      "bytes": 1356917
+    },
+    {
+      "path": "detectron2/data/clip_datasets/clip_img_txt_pair_tsv.py",
+      "sha": "4fd1ab2500080be883607e7caec756bf3b892ac4",
+      "mode": "100644",
+      "bytes": 25545
+    },
+    {
+      "path": "detectron2/data/clip_datasets/clip_prompt_engineering.py",
+      "sha": "bba36e22156ac19c1789d0c9132c03f4e5752555",
+      "mode": "100644",
+      "bytes": 12788
+    },
+    {
+      "path": "detectron2/data/clip_datasets/clip_tsv.py",
+      "sha": "c2dfce34f399ef2efc44e13d45f13dc9fba66970",
+      "mode": "100644",
+      "bytes": 8584
+    },
+    {
+      "path": "detectron2/data/common.py",
+      "sha": "ef7d97c2860b63d7ff4686f2e86f00fe6e181a35",
+      "mode": "100644",
+      "bytes": 6826
+    },
+    {
+      "path": "detectron2/data/dataset_mapper.py",
+      "sha": "ab6be991af1bd7773b0001974f7b300fc3108ad3",
+      "mode": "100644",
+      "bytes": 8932
+    },
+    {
+      "path": "detectron2/data/datasets/README.md",
+      "sha": "9fb3e4f7afec17137c95c78be6ef06d520ec8032",
+      "mode": "100644",
+      "bytes": 347
+    },
+    {
+      "path": "detectron2/data/datasets/__init__.py",
+      "sha": "dbd92e8e2e1295d73e28f1eb2ed2368f368849a3",
+      "mode": "100644",
+      "bytes": 501
+    },
+    {
+      "path": "detectron2/data/datasets/bpe_simple_vocab_16e6.txt.gz",
+      "sha": "7b5088a527f720063f044eb928eee315f63b2fc0",
+      "mode": "100644",
+      "bytes": 1356917
+    },
+    {
+      "path": "detectron2/data/datasets/builtin.py",
+      "sha": "6d8bb6e3034f45b0c7943db1e52ea3232345e8f5",
+      "mode": "100644",
+      "bytes": 14482
+    },
+    {
+      "path": "detectron2/data/datasets/builtin_meta.py",
+      "sha": "68b325f4c0326196736d39d6214898e38576e3c0",
+      "mode": "100644",
+      "bytes": 37706
+    },
+    {
+      "path": "detectron2/data/datasets/cityscapes.py",
+      "sha": "1e84a5bdb3d4e410d8eef4b80a5d4c099a180104",
+      "mode": "100644",
+      "bytes": 13167
+    },
+    {
+      "path": "detectron2/data/datasets/cityscapes_panoptic.py",
+      "sha": "48c136f1623261b079591065fec7c7fc38165076",
+      "mode": "100644",
+      "bytes": 7821
+    },
+    {
+      "path": "detectron2/data/datasets/clip_prompt_utils.py",
+      "sha": "665f4adaf7093bb50dfc90c686a20d7a646a53d2",
+      "mode": "100644",
+      "bytes": 15506
+    },
+    {
+      "path": "detectron2/data/datasets/coco.py",
+      "sha": "8af8d86544f891c8a911a63a58905c0e86389df6",
+      "mode": "100644",
+      "bytes": 23462
+    },
+    {
+      "path": "detectron2/data/datasets/coco_panoptic.py",
+      "sha": "b8dae44317b556610d7fed39017e082d7e855956",
+      "mode": "100644",
+      "bytes": 8977
+    },
+    {
+      "path": "detectron2/data/datasets/coco_zeroshot_categories.py",
+      "sha": "42564523416db936b7f1ecfa4cc0592e73f574de",
+      "mode": "100644",
+      "bytes": 7851
+    },
+    {
+      "path": "detectron2/data/datasets/lvis.py",
+      "sha": "8f58b4284a0087552022544587cf86caf51ca221",
+      "mode": "100644",
+      "bytes": 12583
+    },
+    {
+      "path": "detectron2/data/datasets/lvis_categories.py",
+      "sha": "6c3c2d4ab2b0caa5098ef1c59504e707141fd262",
+      "mode": "100644",
+      "bytes": 10705
+    },
+    {
+      "path": "detectron2/data/datasets/lvis_v0_5_categories.py",
+      "sha": "d3dab6198da614937b08682f4c9edf52bdf1d236",
+      "mode": "100644",
+      "bytes": 223757
+    },
+    {
+      "path": "detectron2/data/datasets/lvis_v1_categories.py",
+      "sha": "7374e6968bb006f5d8c49e75d9d3b31ea3d77d05",
+      "mode": "100644",
+      "bytes": 219177
+    },
+    {
+      "path": "detectron2/data/datasets/pascal_voc.py",
+      "sha": "dbbf82cb96442bfa0cf05ed0f4dddf3645434b7e",
+      "mode": "100644",
+      "bytes": 3128
+    },
+    {
+      "path": "detectron2/data/datasets/register_coco.py",
+      "sha": "e564438d5bf016bcdbb65b4bbdc215d79f579f8a",
+      "mode": "100644",
+      "bytes": 169
+    },
+    {
+      "path": "detectron2/data/detection_utils.py",
+      "sha": "cffcab4856aec210f54b994d05802f8aaf6040eb",
+      "mode": "100644",
+      "bytes": 21884
+    },
+    {
+      "path": "detectron2/data/samplers/__init__.py",
+      "sha": "4bacd895756cedbc9b37fe24af6dbcd8a054246b",
+      "mode": "100644",
+      "bytes": 326
+    },
+    {
+      "path": "detectron2/data/samplers/distributed_sampler.py",
+      "sha": "a43f1b115dbc30c87909e662e88fe0afbd8b9e45",
+      "mode": "100644",
+      "bytes": 8239
+    },
+    {
+      "path": "detectron2/data/samplers/grouped_batch_sampler.py",
+      "sha": "5b247730aacd04dd0c752664acde3257c4eddd71",
+      "mode": "100644",
+      "bytes": 1944
+    },
+    {
+      "path": "detectron2/data/transforms/__init__.py",
+      "sha": "ab3c63b5b456a7fb878757e25768a3634f76ae5b",
+      "mode": "100644",
+      "bytes": 466
+    },
+    {
+      "path": "detectron2/data/transforms/augmentation.py",
+      "sha": "917290bf634b4bbd21fd70fbc14dabd6705fea33",
+      "mode": "100644",
+      "bytes": 14116
+    },
+    {
+      "path": "detectron2/data/transforms/augmentation_impl.py",
+      "sha": "db727cd246d145128d7e06ca0cd8bd776e4084e3",
+      "mode": "100644",
+      "bytes": 21807
+    },
+    {
+      "path": "detectron2/data/transforms/build.py",
+      "sha": "68efc1c6ee5f72a77e587f0a3c68fe18363a857d",
+      "mode": "100644",
+      "bytes": 2052
+    },
+    {
+      "path": "detectron2/data/transforms/torchvision_transforms/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "detectron2/data/transforms/torchvision_transforms/functional.py",
+      "sha": "dc3a9f8f68b0ad75f36c26696be6a9903358c619",
+      "mode": "100644",
+      "bytes": 57697
+    },
+    {
+      "path": "detectron2/data/transforms/torchvision_transforms/functional_pil.py",
+      "sha": "3829637fdb723a9d75ac63e99f7d2a1be8b754c2",
+      "mode": "100644",
+      "bytes": 11347
+    },
+    {
+      "path": "detectron2/data/transforms/torchvision_transforms/functional_tensor.py",
+      "sha": "5a13bd5d3925c1e2206a69b0a3e7ab72e3e955f2",
+      "mode": "100644",
+      "bytes": 35019
+    },
+    {
+      "path": "detectron2/data/transforms/torchvision_transforms/transforms.py",
+      "sha": "954d5f5f06490309eeace247bc14ce101095ae9f",
+      "mode": "100644",
+      "bytes": 79543
+    },
+    {
+      "path": "detectron2/data/transforms/transform.py",
+      "sha": "de44b991d7ab0d920ffb769e1402f08e358d37f7",
+      "mode": "100644",
+      "bytes": 12629
+    },
+    {
+      "path": "detectron2/engine/__init__.py",
+      "sha": "08a61572b4c7d09c8d400e903a96cbf5b2cc4763",
+      "mode": "100644",
+      "bytes": 340
+    },
+    {
+      "path": "detectron2/engine/defaults.py",
+      "sha": "3c47129aa2f984ecf2d240db751a4c171b13fb18",
+      "mode": "100644",
+      "bytes": 27210
+    },
+    {
+      "path": "detectron2/engine/hooks.py",
+      "sha": "79e1b164a54ef14889c3c7082534b6c38d85413a",
+      "mode": "100644",
+      "bytes": 16853
+    },
+    {
+      "path": "detectron2/engine/launch.py",
+      "sha": "40dad262dd9929e6e4e9c60424b3fda1ab97318c",
+      "mode": "100644",
+      "bytes": 4088
+    },
+    {
+      "path": "detectron2/engine/train_loop.py",
+      "sha": "1a4f8bfd09d033ec64bc5dbc7c59391aa2346961",
+      "mode": "100644",
+      "bytes": 13815
+    },
+    {
+      "path": "detectron2/evaluation/__init__.py",
+      "sha": "d96609e8f2261a6800fe85fcf3e1eaeaa44455c6",
+      "mode": "100644",
+      "bytes": 671
+    },
+    {
+      "path": "detectron2/evaluation/cityscapes_evaluation.py",
+      "sha": "3fb6c4cd5f752d639570d022cb23ce18491c370a",
+      "mode": "100644",
+      "bytes": 8214
+    },
+    {
+      "path": "detectron2/evaluation/coco_evaluation.py",
+      "sha": "ef2f2ac8e881af15e637d7fcf7ac51af791ce45d",
+      "mode": "100644",
+      "bytes": 26271
+    },
+    {
+      "path": "detectron2/evaluation/evaluator.py",
+      "sha": "157db69d410021cce61f83f5bde0380290ebff82",
+      "mode": "100644",
+      "bytes": 8293
+    },
+    {
+      "path": "detectron2/evaluation/fast_eval_api.py",
+      "sha": "2eb202bd5efa3ec3d366027b1debffc269ae8b17",
+      "mode": "100644",
+      "bytes": 5078
+    },
+    {
+      "path": "detectron2/evaluation/lvis_evaluation.py",
+      "sha": "1129e19f4cc4966957141a06b243e41b320578e8",
+      "mode": "100644",
+      "bytes": 14323
+    },
+    {
+      "path": "detectron2/evaluation/panoptic_evaluation.py",
+      "sha": "9fb3462b7f9abf6feaa499976bfed526ebd17e31",
+      "mode": "100644",
+      "bytes": 7500
+    },
+    {
+      "path": "detectron2/evaluation/pascal_voc_evaluation.py",
+      "sha": "1d1abcde2f87bb5f103e73cb364aaabbecb6e619",
+      "mode": "100644",
+      "bytes": 10862
+    },
+    {
+      "path": "detectron2/evaluation/rotated_coco_evaluation.py",
+      "sha": "ea6d1b381dcf106339a03f08577df673ad439c46",
+      "mode": "100644",
+      "bytes": 7608
+    },
+    {
+      "path": "detectron2/evaluation/sem_seg_evaluation.py",
+      "sha": "7a19db71562ef47569dc7f77ec616af85447f0ec",
+      "mode": "100644",
+      "bytes": 7638
+    },
+    {
+      "path": "detectron2/evaluation/testing.py",
+      "sha": "9e5ae625bb0593fc20739dd3ea549157e4df4f3d",
+      "mode": "100644",
+      "bytes": 2614
+    },
+    {
+      "path": "detectron2/export/README.md",
+      "sha": "9fcd33513fb81ef3aeb4d3c8d9732324dffa2646",
+      "mode": "100644",
+      "bytes": 513
+    },
+    {
+      "path": "detectron2/export/__init__.py",
+      "sha": "78c27d64fa42760eeacd14d241cf28d58e3da490",
+      "mode": "100644",
+      "bytes": 217
+    },
+    {
+      "path": "detectron2/export/api.py",
+      "sha": "e80989231ea5233e40f48a76e375a5a3c39208b1",
+      "mode": "100644",
+      "bytes": 10497
+    },
+    {
+      "path": "detectron2/export/c10.py",
+      "sha": "ffb47c6cf19ae07f334b751ccadd071ebbd25e2e",
+      "mode": "100644",
+      "bytes": 20860
+    },
+    {
+      "path": "detectron2/export/caffe2_export.py",
+      "sha": "74ac123a7aed6cd77d6d833446a831d9048745b2",
+      "mode": "100644",
+      "bytes": 7803
+    },
+    {
+      "path": "detectron2/export/caffe2_inference.py",
+      "sha": "deb886c0417285ed1d5ad85eb941fa1ac757cdab",
+      "mode": "100644",
+      "bytes": 6674
+    },
+    {
+      "path": "detectron2/export/caffe2_modeling.py",
+      "sha": "7a9fc78164c32f6709245d3a456af19ffde7c497",
+      "mode": "100644",
+      "bytes": 20947
+    },
+    {
+      "path": "detectron2/export/caffe2_patch.py",
+      "sha": "c9eee594a27cdec29ce5f2b6f7730171eda3805e",
+      "mode": "100644",
+      "bytes": 5033
+    },
+    {
+      "path": "detectron2/export/flatten.py",
+      "sha": "5d229719b56bf3b57727f3751dbb9af1b6d173f1",
+      "mode": "100644",
+      "bytes": 11644
+    },
+    {
+      "path": "detectron2/export/shared.py",
+      "sha": "2d0f7bf3999064a68f28a1207d65a2de7ae98c0a",
+      "mode": "100644",
+      "bytes": 38071
+    },
+    {
+      "path": "detectron2/export/torchscript.py",
+      "sha": "480451a9df7ae42958b93150fd2156ee4029f2a7",
+      "mode": "100644",
+      "bytes": 5106
+    },
+    {
+      "path": "detectron2/export/torchscript_patch.py",
+      "sha": "618e7e0c4bd58e4fc1dc7c3d0e69c1b2ae73089e",
+      "mode": "100644",
+      "bytes": 10523
+    },
+    {
+      "path": "detectron2/layers/__init__.py",
+      "sha": "c8bd1fb024d1cb911dda3f8a77f7ec3ad2e63798",
+      "mode": "100644",
+      "bytes": 734
+    },
+    {
+      "path": "detectron2/layers/aspp.py",
+      "sha": "14861aa9ede4fea6a69a49f189bcab997b558148",
+      "mode": "100644",
+      "bytes": 5764
+    },
+    {
+      "path": "detectron2/layers/batch_norm.py",
+      "sha": "975346249b8e9be4b710308c5c11846c2afc6319",
+      "mode": "100644",
+      "bytes": 10223
+    },
+    {
+      "path": "detectron2/layers/blocks.py",
+      "sha": "1995a4bf7339e8deb7eaaffda4f819dda55e7ac7",
+      "mode": "100644",
+      "bytes": 3024
+    },
+    {
+      "path": "detectron2/layers/csrc/README.md",
+      "sha": "778ed3da0bae89820831bcd8a72ff7b9cad8d4dd",
+      "mode": "100644",
+      "bytes": 122
+    },
+    {
+      "path": "detectron2/layers/csrc/ROIAlignRotated/ROIAlignRotated.h",
+      "sha": "7ceb5185e0305de554644dc082866e41416520b8",
+      "mode": "100644",
+      "bytes": 2798
+    },
+    {
+      "path": "detectron2/layers/csrc/ROIAlignRotated/ROIAlignRotated_cpu.cpp",
+      "sha": "2a3d3056cc71a4acaafb570739a9dd247a7eb1ed",
+      "mode": "100644",
+      "bytes": 16031
+    },
+    {
+      "path": "detectron2/layers/csrc/ROIAlignRotated/ROIAlignRotated_cuda.cu",
+      "sha": "fca186519143b168a912c880a4cf495a0a5a9322",
+      "mode": "100644",
+      "bytes": 13876
+    },
+    {
+      "path": "detectron2/layers/csrc/box_iou_rotated/box_iou_rotated.h",
+      "sha": "b65888b1be11881a776827b5212f08b8f63138f9",
+      "mode": "100644",
+      "bytes": 973
+    },
+    {
+      "path": "detectron2/layers/csrc/box_iou_rotated/box_iou_rotated_cpu.cpp",
+      "sha": "c843487b5fa4e8077dd27402ec99009266ddda8d",
+      "mode": "100644",
+      "bytes": 1090
+    },
+    {
+      "path": "detectron2/layers/csrc/box_iou_rotated/box_iou_rotated_cuda.cu",
+      "sha": "952710e53041187907fbd113f8d0d0fa24134a86",
+      "mode": "100644",
+      "bytes": 4454
+    },
+    {
+      "path": "detectron2/layers/csrc/box_iou_rotated/box_iou_rotated_utils.h",
+      "sha": "b54a5dde2ca11a74d29c4d8adb7fe1634f5baf9c",
+      "mode": "100644",
+      "bytes": 10844
+    },
+    {
+      "path": "detectron2/layers/csrc/cocoeval/cocoeval.cpp",
+      "sha": "0a5b7b907c06720fefc77b0dfd921b8ec3ecf2be",
+      "mode": "100644",
+      "bytes": 20746
+    },
+    {
+      "path": "detectron2/layers/csrc/cocoeval/cocoeval.h",
+      "sha": "db246e49a026b7cd989b305f4d3d98100be3c912",
+      "mode": "100644",
+      "bytes": 3515
+    },
+    {
+      "path": "detectron2/layers/csrc/cuda_version.cu",
+      "sha": "6dfe1b90c1f65c443681813fd3e3386c9faa3360",
+      "mode": "100644",
+      "bytes": 622
+    },
+    {
+      "path": "detectron2/layers/csrc/deformable/deform_conv.h",
+      "sha": "ec8c6c2fdb0274aefb86523894174f9ca58bbb43",
+      "mode": "100644",
+      "bytes": 8244
+    },
+    {
+      "path": "detectron2/layers/csrc/deformable/deform_conv_cuda.cu",
+      "sha": "2072bb856ec40b61c3826cead2fb7bb7c971a089",
+      "mode": "100644",
+      "bytes": 31785
+    },
+    {
+      "path": "detectron2/layers/csrc/deformable/deform_conv_cuda_kernel.cu",
+      "sha": "f299c7add116685e9c87a187a85ea63f9f808867",
+      "mode": "100644",
+      "bytes": 44279
+    },
+    {
+      "path": "detectron2/layers/csrc/nms_rotated/nms_rotated.h",
+      "sha": "bd855e832afea4354885f5d8bfe94e204f51827e",
+      "mode": "100644",
+      "bytes": 1074
+    },
+    {
+      "path": "detectron2/layers/csrc/nms_rotated/nms_rotated_cpu.cpp",
+      "sha": "d7556e645b604aa83d86cc702b783fd8ecedffcc",
+      "mode": "100644",
+      "bytes": 2307
+    },
+    {
+      "path": "detectron2/layers/csrc/nms_rotated/nms_rotated_cuda.cu",
+      "sha": "2a3db5c62e7a2da52ccf5bac980653c943d630fd",
+      "mode": "100644",
+      "bytes": 4859
+    },
+    {
+      "path": "detectron2/layers/csrc/vision.cpp",
+      "sha": "f6c049f7b4970b5ab88bf4bea5c5cf95897da0f7",
+      "mode": "100644",
+      "bytes": 3419
+    },
+    {
+      "path": "detectron2/layers/deform_conv.py",
+      "sha": "eca070f59645af4c9ccd003d99678f19538f355d",
+      "mode": "100644",
+      "bytes": 16324
+    },
+    {
+      "path": "detectron2/layers/mask_ops.py",
+      "sha": "c698a03c4d3faf30c08da97169f010b64c0d1058",
+      "mode": "100644",
+      "bytes": 10307
+    },
+    {
+      "path": "detectron2/layers/nms.py",
+      "sha": "9cc5a4107cca03740eee65ee5131110570027bb7",
+      "mode": "100644",
+      "bytes": 7008
+    },
+    {
+      "path": "detectron2/layers/roi_align.py",
+      "sha": "fbf843279bf7c7f0740bc4e3d718a424e4e243de",
+      "mode": "100644",
+      "bytes": 3097
+    },
+    {
+      "path": "detectron2/layers/roi_align_rotated.py",
+      "sha": "e3775e08fc9b9172f73c8ec7025a51ef2edd0a1d",
+      "mode": "100644",
+      "bytes": 3293
+    },
+    {
+      "path": "detectron2/layers/rotated_boxes.py",
+      "sha": "0004f765ef355ad47d92d26d3012be382e1b3eca",
+      "mode": "100644",
+      "bytes": 648
+    },
+    {
+      "path": "detectron2/layers/shape_spec.py",
+      "sha": "fe7e8e261c1ab1bb1636bd7a245068d64e632306",
+      "mode": "100644",
+      "bytes": 661
+    },
+    {
+      "path": "detectron2/layers/soft_nms.py",
+      "sha": "cd993be16cc08c9c564aea198c820b961757ce00",
+      "mode": "100644",
+      "bytes": 10792
+    },
+    {
+      "path": "detectron2/layers/wrappers.py",
+      "sha": "5bb4e7c1a1334c5501a6c492ddfa836dadf0beab",
+      "mode": "100644",
+      "bytes": 3593
+    },
+    {
+      "path": "detectron2/model_zoo/__init__.py",
+      "sha": "fcae6e18502bab72d76e220b7144b8c262d80e1f",
+      "mode": "100644",
+      "bytes": 451
+    },
+    {
+      "path": "detectron2/model_zoo/model_zoo.py",
+      "sha": "1ca234e0ec1f97be3e6cf761409a876bf2f05caf",
+      "mode": "100644",
+      "bytes": 10000
+    },
+    {
+      "path": "detectron2/modeling/__init__.py",
+      "sha": "0655f96b4618d716f62290ce65e7ae82335ea61f",
+      "mode": "100644",
+      "bytes": 1465
+    },
+    {
+      "path": "detectron2/modeling/anchor_generator.py",
+      "sha": "b977a93c0eb2d616c186f4b7b233e1b8a1d0b673",
+      "mode": "100644",
+      "bytes": 15352
+    },
+    {
+      "path": "detectron2/modeling/backbone/__init__.py",
+      "sha": "4f1986a99f1a0c679f25af6aa7907f1896e9a612",
+      "mode": "100644",
+      "bytes": 618
+    },
+    {
+      "path": "detectron2/modeling/backbone/backbone.py",
+      "sha": "369fb884930c5dd82f94024c45303dafaab14d66",
+      "mode": "100644",
+      "bytes": 1543
+    },
+    {
+      "path": "detectron2/modeling/backbone/build.py",
+      "sha": "af02141172bebe9a2a27a88c81673c2710b4d73f",
+      "mode": "100644",
+      "bytes": 1015
+    },
+    {
+      "path": "detectron2/modeling/backbone/clip_backbone.py",
+      "sha": "b36830567345d6d0477711d3cc60566881f59cf0",
+      "mode": "100644",
+      "bytes": 35121
+    },
+    {
+      "path": "detectron2/modeling/backbone/fpn.py",
+      "sha": "761069f1e14f18abd5e72c5759f858b2c42e17b4",
+      "mode": "100644",
+      "bytes": 10806
+    },
+    {
+      "path": "detectron2/modeling/backbone/regnet.py",
+      "sha": "3533d63385d1324cfc1559eae9576b3fa52585af",
+      "mode": "100644",
+      "bytes": 16656
+    },
+    {
+      "path": "detectron2/modeling/backbone/resnet.py",
+      "sha": "7ed3c4ff6d9da402bed50c86c2fb5365667438c8",
+      "mode": "100644",
+      "bytes": 23688
+    },
+    {
+      "path": "detectron2/modeling/backbone/vit.py",
+      "sha": "c2619bcc57817c65467bf3c194e42374ce94f0a7",
+      "mode": "100644",
+      "bytes": 911
+    },
+    {
+      "path": "detectron2/modeling/box_regression.py",
+      "sha": "98b8691fe6aa60a230dd40a80ba8700bc21c291b",
+      "mode": "100644",
+      "bytes": 11172
+    },
+    {
+      "path": "detectron2/modeling/matcher.py",
+      "sha": "242e78b8c8f5dc49b2adc9c4971531f755d97260",
+      "mode": "100644",
+      "bytes": 6233
+    },
+    {
+      "path": "detectron2/modeling/meta_arch/__init__.py",
+      "sha": "cb9c3c82edd08471990402f8db25e1f4a60a35cb",
+      "mode": "100644",
+      "bytes": 609
+    },
+    {
+      "path": "detectron2/modeling/meta_arch/build.py",
+      "sha": "3427215746c9a146bd902f22ea9b26d121c36b27",
+      "mode": "100644",
+      "bytes": 814
+    },
+    {
+      "path": "detectron2/modeling/meta_arch/clip_rcnn.py",
+      "sha": "ad9443502d80b69d27b1183ddfdb446c99117232",
+      "mode": "100644",
+      "bytes": 49993
+    },
+    {
+      "path": "detectron2/modeling/meta_arch/devit loss.py",
+      "sha": "241a6a02a5326a7969701c8c14445693e67418b3",
+      "mode": "100644",
+      "bytes": 67184
+    },
+    {
+      "path": "detectron2/modeling/meta_arch/devit.py",
+      "sha": "4534e7d4fff2e5e48f05043727ece1e0aa21c40d",
+      "mode": "100644",
+      "bytes": 66013
+    },
+    {
+      "path": "detectron2/modeling/meta_arch/devit_update.py",
+      "sha": "7b5b6a7c9cb5d856845c3f3470963f3c95dc59d6",
+      "mode": "100644",
+      "bytes": 47195
+    },
+    {
+      "path": "detectron2/modeling/meta_arch/panoptic_fpn.py",
+      "sha": "13aeabce162f4114109efe2c7fb4770b89087ab0",
+      "mode": "100644",
+      "bytes": 10335
+    },
+    {
+      "path": "detectron2/modeling/meta_arch/rcnn.py",
+      "sha": "ce233997a4f2804d757928c997ceaef2419f8edd",
+      "mode": "100644",
+      "bytes": 18161
+    },
+    {
+      "path": "detectron2/modeling/meta_arch/retinanet.py",
+      "sha": "621cc5ffe5a0c839bc3b1f866dcaccbe5c1db871",
+      "mode": "100644",
+      "bytes": 26110
+    },
+    {
+      "path": "detectron2/modeling/meta_arch/semantic_seg.py",
+      "sha": "d0bdd6c4cf762eb28320a07f99d04f3ec548770d",
+      "mode": "100644",
+      "bytes": 9474
+    },
+    {
+      "path": "detectron2/modeling/mmdet_wrapper.py",
+      "sha": "5b69d2e247b8a857b16a33b64af06788ad76c8ab",
+      "mode": "100644",
+      "bytes": 11128
+    },
+    {
+      "path": "detectron2/modeling/poolers.py",
+      "sha": "045de027b030f6fd098a1c1a95aeb57d7890eb20",
+      "mode": "100644",
+      "bytes": 10986
+    },
+    {
+      "path": "detectron2/modeling/postprocessing.py",
+      "sha": "7bfebc754c6eb6989ea03b80df994bbba97e6d76",
+      "mode": "100644",
+      "bytes": 4016
+    },
+    {
+      "path": "detectron2/modeling/proposal_generator/__init__.py",
+      "sha": "3f4e4df7645c67b7a013295207b98fe70b2e574c",
+      "mode": "100644",
+      "bytes": 231
+    },
+    {
+      "path": "detectron2/modeling/proposal_generator/build.py",
+      "sha": "e0752b8af0344de08bbdd6742113e5986c3032b8",
+      "mode": "100644",
+      "bytes": 1906
+    },
+    {
+      "path": "detectron2/modeling/proposal_generator/fewshot_rpn.py",
+      "sha": "1d07feba7fd333b4adbbbea2903e0646be98e3ba",
+      "mode": "100644",
+      "bytes": 19075
+    },
+    {
+      "path": "detectron2/modeling/proposal_generator/proposal_utils.py",
+      "sha": "2f79a3cec41026fe4de3ce825d6b1cf8292b4aaa",
+      "mode": "100644",
+      "bytes": 10537
+    },
+    {
+      "path": "detectron2/modeling/proposal_generator/rpn.py",
+      "sha": "3199bdf4202d9d8138503458d4a8d243f6e230ef",
+      "mode": "100644",
+      "bytes": 24517
+    },
+    {
+      "path": "detectron2/modeling/proposal_generator/rrpn.py",
+      "sha": "850cfd1a64d49a239b3a0a9ce712eea08508ba3c",
+      "mode": "100644",
+      "bytes": 9488
+    },
+    {
+      "path": "detectron2/modeling/roi_heads/__init__.py",
+      "sha": "7bd1a8781dc3618a674551226393a37134c98c29",
+      "mode": "100644",
+      "bytes": 874
+    },
+    {
+      "path": "detectron2/modeling/roi_heads/box_head.py",
+      "sha": "5d0370b0400d9268f13c905e4096a84ce42e9bfd",
+      "mode": "100644",
+      "bytes": 4077
+    },
+    {
+      "path": "detectron2/modeling/roi_heads/cascade_rcnn.py",
+      "sha": "bc110653052522bfcf4a01a835d938a19e5a8b2d",
+      "mode": "100644",
+      "bytes": 12960
+    },
+    {
+      "path": "detectron2/modeling/roi_heads/clip_roi_heads.py",
+      "sha": "acc372f5cdf6a18e8212d9101df029c014e7eff3",
+      "mode": "100644",
+      "bytes": 29724
+    },
+    {
+      "path": "detectron2/modeling/roi_heads/fast_rcnn.py",
+      "sha": "e0182e6a382a58e74704e118f9feb65da244c1cf",
+      "mode": "100644",
+      "bytes": 36847
+    },
+    {
+      "path": "detectron2/modeling/roi_heads/keypoint_head.py",
+      "sha": "e0acc138e72fcb188e4ffb3d156358b8ca59babf",
+      "mode": "100644",
+      "bytes": 11156
+    },
+    {
+      "path": "detectron2/modeling/roi_heads/mask_head.py",
+      "sha": "be30cf9c431b1b084f25039cdcd842d551a52fa4",
+      "mode": "100644",
+      "bytes": 11960
+    },
+    {
+      "path": "detectron2/modeling/roi_heads/roi_heads.py",
+      "sha": "04a2cb9629a3853ddc5fef616ba222ccdd19d4ea",
+      "mode": "100644",
+      "bytes": 45372
+    },
+    {
+      "path": "detectron2/modeling/roi_heads/rotated_fast_rcnn.py",
+      "sha": "7d0a0a638e95f4b6cd83f9658efefc5fd50206d7",
+      "mode": "100644",
+      "bytes": 11148
+    },
+    {
+      "path": "detectron2/modeling/sampling.py",
+      "sha": "2d038cc546dcdc121d3c7b147ae5410924ab1573",
+      "mode": "100644",
+      "bytes": 2441
+    },
+    {
+      "path": "detectron2/modeling/test_time_augmentation.py",
+      "sha": "be32eeecd285cd81ccd4f99c4f60705883b0a463",
+      "mode": "100644",
+      "bytes": 12417
+    },
+    {
+      "path": "detectron2/projects/README.md",
+      "sha": "95afe7ff8c8a9bd2f56621fcc3c1bdac11c256a9",
+      "mode": "100644",
+      "bytes": 110
+    },
+    {
+      "path": "detectron2/projects/__init__.py",
+      "sha": "a68207db4ee3c2578e1042b00b3071a946b7adea",
+      "mode": "100644",
+      "bytes": 1137
+    },
+    {
+      "path": "detectron2/solver/__init__.py",
+      "sha": "9a2dbd35bb24f0d4a979bc8f304142376d87e7ec",
+      "mode": "100644",
+      "bytes": 298
+    },
+    {
+      "path": "detectron2/solver/build.py",
+      "sha": "c01c0e0c0f88089dbd45eb06b0bdbe4f37343fbe",
+      "mode": "100644",
+      "bytes": 9433
+    },
+    {
+      "path": "detectron2/solver/lr_scheduler.py",
+      "sha": "8803e87b9e60cffdbe048c97c282d353191ae4c8",
+      "mode": "100644",
+      "bytes": 8648
+    },
+    {
+      "path": "detectron2/structures/__init__.py",
+      "sha": "117e55bc05e6bb5cfb4d5f1178f3da4928d064af",
+      "mode": "100644",
+      "bytes": 616
+    },
+    {
+      "path": "detectron2/structures/boxes.py",
+      "sha": "6d8762d60a873c6b6daa42e9e7fcac41eda32fec",
+      "mode": "100644",
+      "bytes": 13880
+    },
+    {
+      "path": "detectron2/structures/image_list.py",
+      "sha": "26e6e49c55e27120ab26b6107cebb6c885f81c38",
+      "mode": "100644",
+      "bytes": 4853
+    },
+    {
+      "path": "detectron2/structures/instances.py",
+      "sha": "e6bc832796b1a71dfa3ce6c06735ad02acb7a482",
+      "mode": "100644",
+      "bytes": 6449
+    },
+    {
+      "path": "detectron2/structures/keypoints.py",
+      "sha": "3d956a2d57e30be18ccef1fd3cf201d5ba3d8ab4",
+      "mode": "100644",
+      "bytes": 8571
+    },
+    {
+      "path": "detectron2/structures/masks.py",
+      "sha": "3513a38dbdf55b10d5107209a81d16c36975423e",
+      "mode": "100644",
+      "bytes": 19325
+    },
+    {
+      "path": "detectron2/structures/rotated_boxes.py",
+      "sha": "8f48b40560f2f409b20d87bb1ff448bf44e090d2",
+      "mode": "100644",
+      "bytes": 18918
+    },
+    {
+      "path": "detectron2/structures/tsv_file.py",
+      "sha": "207affe2c42020954925db07a33f8fe6688ed498",
+      "mode": "100644",
+      "bytes": 12023
+    },
+    {
+      "path": "detectron2/utils/README.md",
+      "sha": "9765b24a730b77556104187ac3ef5439ab0859fd",
+      "mode": "100644",
+      "bytes": 175
+    },
+    {
+      "path": "detectron2/utils/__init__.py",
+      "sha": "9020c2df23e2af280b7bb168b996ae9eaf312eb8",
+      "mode": "100644",
+      "bytes": 51
+    },
+    {
+      "path": "detectron2/utils/analysis.py",
+      "sha": "51b453cabb2f369e470296d468955432446de1a5",
+      "mode": "100644",
+      "bytes": 5089
+    },
+    {
+      "path": "detectron2/utils/collect_env.py",
+      "sha": "a2359d332124b49024c5ae59fe3a4a51a92d181b",
+      "mode": "100644",
+      "bytes": 7340
+    },
+    {
+      "path": "detectron2/utils/colormap.py",
+      "sha": "150ccc372262ec4de0b36db66a303cae9495e67f",
+      "mode": "100644",
+      "bytes": 3616
+    },
+    {
+      "path": "detectron2/utils/comm.py",
+      "sha": "867788958f95bfa23a12fc1f144a422cd1c9e7c7",
+      "mode": "100644",
+      "bytes": 11352
+    },
+    {
+      "path": "detectron2/utils/env.py",
+      "sha": "40634c17c73273ac8927632be164f466cfe7d1fa",
+      "mode": "100644",
+      "bytes": 5644
+    },
+    {
+      "path": "detectron2/utils/events.py",
+      "sha": "e66fac9f08c3c6d38917165114b4fc35fea697b4",
+      "mode": "100644",
+      "bytes": 17076
+    },
+    {
+      "path": "detectron2/utils/file_io.py",
+      "sha": "46ee4ec31d04eee77976ff3edbbf84762a3409ed",
+      "mode": "100644",
+      "bytes": 1189
+    },
+    {
+      "path": "detectron2/utils/logger.py",
+      "sha": "7c7890f8bec5db44098fe1a38d26eb13231f7063",
+      "mode": "100644",
+      "bytes": 7807
+    },
+    {
+      "path": "detectron2/utils/memory.py",
+      "sha": "bd494780b9dbbd1571688cd270bb9b53d113c13e",
+      "mode": "100644",
+      "bytes": 2583
+    },
+    {
+      "path": "detectron2/utils/registry.py",
+      "sha": "4b01e9007c2578a7b5ae555c926cc06c8a3010f9",
+      "mode": "100644",
+      "bytes": 1874
+    },
+    {
+      "path": "detectron2/utils/serialize.py",
+      "sha": "96bb153ec82117d062ad4849237d41d9877e7f9c",
+      "mode": "100644",
+      "bytes": 940
+    },
+    {
+      "path": "detectron2/utils/testing.py",
+      "sha": "a2e94076e79625d4853f86164e690d1720455e0f",
+      "mode": "100644",
+      "bytes": 4522
+    },
+    {
+      "path": "detectron2/utils/video_visualizer.py",
+      "sha": "4287f7cf3152b40c30218c5dbdc41873388db591",
+      "mode": "100644",
+      "bytes": 8889
+    },
+    {
+      "path": "detectron2/utils/visualizer.py",
+      "sha": "2540102c48229ba9db2b667d94bc1f85d0131114",
+      "mode": "100644",
+      "bytes": 49336
+    },
+    {
+      "path": "eval.py",
+      "sha": "c6e90a5ba896b6c7524f21cc4a713e79af9e5a74",
+      "mode": "100644",
+      "bytes": 3750
+    },
+    {
+      "path": "lib/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "lib/categories.py",
+      "sha": "dd36beb51e7803c96abcc412412bea006241e803",
+      "mode": "100644",
+      "bytes": 17078
+    },
+    {
+      "path": "lib/config.py",
+      "sha": "f95f92ac162727fe72bf1f29ed490d9251552a46",
+      "mode": "100644",
+      "bytes": 6748
+    },
+    {
+      "path": "lib/convert_pidinet.py",
+      "sha": "8f6922731fdb717d2e783752c9cd27089eee9625",
+      "mode": "100644",
+      "bytes": 2935
+    },
+    {
+      "path": "lib/data/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "lib/data/fewshot.py",
+      "sha": "aee5de0c897374b604e62e9d2821261608e25446",
+      "mode": "100644",
+      "bytes": 22687
+    },
+    {
+      "path": "lib/data/fsdata_voc.py",
+      "sha": "eb0fc17d9d908524f8c70d5a364a7b23b7623a98",
+      "mode": "100644",
+      "bytes": 13527
+    },
+    {
+      "path": "lib/data/lvis.py",
+      "sha": "d0be2b8d73fb096305616f8128f6ea16c71ca6b5",
+      "mode": "100644",
+      "bytes": 16314
+    },
+    {
+      "path": "lib/data/ovdshot.py",
+      "sha": "0958bf7687a83c558cc3d5b47590a5d18d7fd4d6",
+      "mode": "100644",
+      "bytes": 21591
+    },
+    {
+      "path": "lib/detr_mapper.py",
+      "sha": "5bd1603b69e8ad7bf6115910b9478701bed96cf4",
+      "mode": "100644",
+      "bytes": 4264
+    },
+    {
+      "path": "lib/dinov2/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "lib/dinov2/layers/__init__.py",
+      "sha": "31f196aacac5be8a7c537a3dfa8f97084671b466",
+      "mode": "100644",
+      "bytes": 414
+    },
+    {
+      "path": "lib/dinov2/layers/attention.py",
+      "sha": "416e3921f70cc43dda9854e1be4a05e83dbbe7e2",
+      "mode": "100644",
+      "bytes": 2529
+    },
+    {
+      "path": "lib/dinov2/layers/block.py",
+      "sha": "8efcc09bbb04dbe8b79cdfd4757cc5bd7b13f84d",
+      "mode": "100644",
+      "bytes": 9447
+    },
+    {
+      "path": "lib/dinov2/layers/dino_head.py",
+      "sha": "7212db92a4fd8d4c7230e284e551a0234e9d8623",
+      "mode": "100644",
+      "bytes": 2010
+    },
+    {
+      "path": "lib/dinov2/layers/drop_path.py",
+      "sha": "7f3dda031ef527dbf33e864eedbe6c6b3ea847fc",
+      "mode": "100644",
+      "bytes": 1159
+    },
+    {
+      "path": "lib/dinov2/layers/layer_scale.py",
+      "sha": "da8a1d064a04d31546237039702a30ccfb6d731f",
+      "mode": "100644",
+      "bytes": 824
+    },
+    {
+      "path": "lib/dinov2/layers/mlp.py",
+      "sha": "84a2decf74567a5d89f185f29cd334057b66ac08",
+      "mode": "100644",
+      "bytes": 1271
+    },
+    {
+      "path": "lib/dinov2/layers/patch_embed.py",
+      "sha": "574abe41175568d700a389b8b96d1ba554914779",
+      "mode": "100644",
+      "bytes": 2832
+    },
+    {
+      "path": "lib/dinov2/layers/swiglu_ffn.py",
+      "sha": "9ae874f65443cbe94eca1c31801e50e8f689bca3",
+      "mode": "100644",
+      "bytes": 1897
+    },
+    {
+      "path": "lib/dinov2/pad.py",
+      "sha": "5bea5d373a180d4742f351fa656b13dd9319141c",
+      "mode": "100644",
+      "bytes": 990
+    },
+    {
+      "path": "lib/dinov2/vit.py",
+      "sha": "92775d12b4b1af7be277be09333f09da43d12a36",
+      "mode": "100644",
+      "bytes": 16285
+    },
+    {
+      "path": "lib/ops.py",
+      "sha": "7c03e88aaaf5d102264a1998330305f4cdea695b",
+      "mode": "100644",
+      "bytes": 4184
+    },
+    {
+      "path": "lib/ops_theta.py",
+      "sha": "a29c6911a195da765b87a8da6198b8ac1914da94",
+      "mode": "100644",
+      "bytes": 4500
+    },
+    {
+      "path": "lib/prototype_learner.py",
+      "sha": "ab88f2dec8ff777f3767b7b6bb68d32a80ac7cf9",
+      "mode": "100644",
+      "bytes": 15679
+    },
+    {
+      "path": "lib/regionprop.py",
+      "sha": "d8c424089be16806deebfae3467f383fa94dfbb5",
+      "mode": "100644",
+      "bytes": 6030
+    },
+    {
+      "path": "lib/regionprop_update.py",
+      "sha": "37bf65a8bdf3543ea8cf3c3eaae342c645355519",
+      "mode": "100644",
+      "bytes": 13540
+    },
+    {
+      "path": "lib/voc_eval.py",
+      "sha": "dfc02946dc6d5c2c812291d94811aaa52dc30c6f",
+      "mode": "100644",
+      "bytes": 12592
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "3dd356d4d5c414fbd5f0a205c3960ba77b19f7e0",
+      "mode": "100644",
+      "bytes": 357
+    },
+    {
+      "path": "scripts/eval.sh",
+      "sha": "98fff7ce389d6ebe003218a27e5c9139091b46c6",
+      "mode": "100644",
+      "bytes": 2562
+    },
+    {
+      "path": "scripts/eval_rpn.sh",
+      "sha": "5c7569594799c80ea90f584dade5ec3525a5ff48",
+      "mode": "100644",
+      "bytes": 5263
+    },
+    {
+      "path": "scripts/train.sh",
+      "sha": "31e98fe4ee42943eb7e1349cfe104006090b9261",
+      "mode": "100644",
+      "bytes": 2453
+    },
+    {
+      "path": "scripts/train_rpn.sh",
+      "sha": "032353ab1286bdc376fcc319789174b96f67850b",
+      "mode": "100644",
+      "bytes": 1458
+    },
+    {
+      "path": "scripts/train_rpn.voc.sh",
+      "sha": "a7a0f56657095237b0ffab3a1aeed1c08b67ddba",
+      "mode": "100644",
+      "bytes": 824
+    },
+    {
+      "path": "setup.cfg",
+      "sha": "2a1ccd4e54e57367b2c26325ec14fbc8d7b8b972",
+      "mode": "100644",
+      "bytes": 931
+    },
+    {
+      "path": "setup.py",
+      "sha": "ddf4467a06945bf7d9366641c9a1a41c1ae55f0f",
+      "mode": "100644",
+      "bytes": 8707
+    },
+    {
+      "path": "tools/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "tools/combine_vit_rpn_weights.py",
+      "sha": "ec91ded1c0e72cc41fb70b31011cfb9b84a370a2",
+      "mode": "100644",
+      "bytes": 2170
+    },
+    {
+      "path": "tools/extract_instance_prototypes.py",
+      "sha": "e17f64f993da7a9abbc96baa831d87568ce8c980",
+      "mode": "100644",
+      "bytes": 9437
+    },
+    {
+      "path": "tools/merge_splits.py",
+      "sha": "99c5f70eb348490bc3410379ec243c6ce5e5f247",
+      "mode": "100644",
+      "bytes": 736
+    },
+    {
+      "path": "tools/run_sinkhorn_cluster.py",
+      "sha": "f94affc766711c7d86c5c3af3801e061f2bab4ab",
+      "mode": "100644",
+      "bytes": 6316
+    },
+    {
+      "path": "tools/train_net.py",
+      "sha": "7c976af1c3ca2de4c4d9f4a0425fa3dc1b0fd6cc",
+      "mode": "100644",
+      "bytes": 7999
+    },
+    {
+      "path": "train.py",
+      "sha": "18a298874dd89c364d6a755d94c03dcdda8b4bb8",
+      "mode": "100644",
+      "bytes": 2865
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}

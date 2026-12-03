@@ -1,0 +1,6 @@
+Original source: https://github.com/Seaz9/PiDiViT
+Resolved source: https://github.com/Seaz9/PiDiViT
+Imported upstream SHA: c59a130ed357cef0a2ef859a25455a597bd37294
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
