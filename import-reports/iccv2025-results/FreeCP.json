@@ -1,0 +1,492 @@
+{
+  "folder": "FreeCP",
+  "repo": "chenqi1126/FreeCP",
+  "resolved_repo": "chenqi1126/FreeCP",
+  "status": "imported",
+  "upstream_commit": "6946aa7999ec5d57d1fe91968ba1ae35a1e53295",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "a03398ad178cc0fe22dc96dd9f9517972ad206b0f801d30825c0ddb654e86afa",
+  "scope_paths": [],
+  "license_label": "MIT",
+  "source_file_count": 78,
+  "code_file_count": 48,
+  "source_bytes": 6771421,
+  "example_file": "custom_datasets.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha": "53bd23a30e147511462108e00966d79ae40f2da0",
+      "mode": "100644",
+      "bytes": 1067
+    },
+    {
+      "path": "README.md",
+      "sha": "1bda3f700691f410b875b7805a217987249bc5f6",
+      "mode": "100644",
+      "bytes": 4162
+    },
+    {
+      "path": "assets/overview.svg",
+      "sha": "4b20ff93b6e24093216b6dda9cbd6453d5ff2b72",
+      "mode": "100644",
+      "bytes": 1540528
+    },
+    {
+      "path": "assets/purification.svg",
+      "sha": "f5f578b46a28751f4ae8eb0e14fd5e51f6fbb3dc",
+      "mode": "100644",
+      "bytes": 2665668
+    },
+    {
+      "path": "configs/base_config.py",
+      "sha": "8936399cb5170e1f3502376635fd28795437c436",
+      "mode": "100644",
+      "bytes": 1245
+    },
+    {
+      "path": "configs/cfg_ade20k.py",
+      "sha": "cecb54a3cca19c829744e16bd2f337f5fe1b196c",
+      "mode": "100644",
+      "bytes": 863
+    },
+    {
+      "path": "configs/cfg_city_scapes.py",
+      "sha": "a10465b6d965db43c89142786d25989e4ad692d4",
+      "mode": "100644",
+      "bytes": 925
+    },
+    {
+      "path": "configs/cfg_coco_object.py",
+      "sha": "fcb6973824665b4b78f6a2844b0197387faa7cf9",
+      "mode": "100644",
+      "bytes": 988
+    },
+    {
+      "path": "configs/cfg_coco_stuff164k.py",
+      "sha": "741b7d499b0fc1d7cb2e507182043e2b44411766",
+      "mode": "100644",
+      "bytes": 820
+    },
+    {
+      "path": "configs/cfg_context59.py",
+      "sha": "bb477f4914e70a5b7aa436457b3b0503a2ddc3ec",
+      "mode": "100644",
+      "bytes": 949
+    },
+    {
+      "path": "configs/cfg_context60.py",
+      "sha": "917292b518aff095939cfdbf656d503b5f4c159b",
+      "mode": "100644",
+      "bytes": 905
+    },
+    {
+      "path": "configs/cfg_voc20.py",
+      "sha": "254f5e03e7d52b5f8dda23d28d2d7fe50a52446c",
+      "mode": "100644",
+      "bytes": 905
+    },
+    {
+      "path": "configs/cfg_voc21.py",
+      "sha": "0aef9cbb0dd729e08de17dbaacdfff5caf9a46ec",
+      "mode": "100644",
+      "bytes": 883
+    },
+    {
+      "path": "configs/cls_ade20k.txt",
+      "sha": "dba5aa2ce0c703b9dbf07dea5ee5e5230c8b51d3",
+      "mode": "100644",
+      "bytes": 1103
+    },
+    {
+      "path": "configs/cls_city_scapes.txt",
+      "sha": "a1560efb268b4c8a52a68e41df402a4b33171d44",
+      "mode": "100644",
+      "bytes": 138
+    },
+    {
+      "path": "configs/cls_coco_object.txt",
+      "sha": "fb3486747269f745dac4024b1b896e6623aaf613",
+      "mode": "100644",
+      "bytes": 847
+    },
+    {
+      "path": "configs/cls_coco_object_ori.txt",
+      "sha": "e290149963116c873fe6c54d28337a78bc500d8a",
+      "mode": "100644",
+      "bytes": 631
+    },
+    {
+      "path": "configs/cls_coco_stuff.txt",
+      "sha": "b76c5a676308c9f328635938cf86f6fd27a985bb",
+      "mode": "100644",
+      "bytes": 1374
+    },
+    {
+      "path": "configs/cls_context59.txt",
+      "sha": "f9fb2a22f62cbd5a5a27cb2677636506fbbbc551",
+      "mode": "100644",
+      "bytes": 378
+    },
+    {
+      "path": "configs/cls_context60.txt",
+      "sha": "a10082e497be5fd6f1f04c71099ec3869155edec",
+      "mode": "100644",
+      "bytes": 389
+    },
+    {
+      "path": "configs/cls_voc20.txt",
+      "sha": "08d1d812c576273a41fa1f7d80e3d8c1054ff05c",
+      "mode": "100644",
+      "bytes": 186
+    },
+    {
+      "path": "configs/cls_voc21.txt",
+      "sha": "700e173e6754e4ef0a72a46f9e79145d0f6bdf1e",
+      "mode": "100644",
+      "bytes": 366
+    },
+    {
+      "path": "custom_datasets.py",
+      "sha": "39ebb00f38254f4564246571c9ee7982c45241ec",
+      "mode": "100644",
+      "bytes": 9238
+    },
+    {
+      "path": "dist_test.sh",
+      "sha": "421591f9247341a0ebb98d0ee938e9520ef75015",
+      "mode": "100644",
+      "bytes": 506
+    },
+    {
+      "path": "eval.py",
+      "sha": "4f768aaaf4efa2b702e0279485aa7502fa89e0fd",
+      "mode": "100644",
+      "bytes": 2635
+    },
+    {
+      "path": "freecp_segmentor.py",
+      "sha": "cca094e03227c0bb06be1978f96ebb1c9f7f32ec",
+      "mode": "100644",
+      "bytes": 24840
+    },
+    {
+      "path": "open_clip/__init__.py",
+      "sha": "0e8fe6c6c308b39d32a4ef6345e347567679a274",
+      "mode": "100644",
+      "bytes": 1263
+    },
+    {
+      "path": "open_clip/big_vision.py",
+      "sha": "0d7eaf3fa543dba7d7517ac566c6364a5a893796",
+      "mode": "100644",
+      "bytes": 7711
+    },
+    {
+      "path": "open_clip/coca_model.py",
+      "sha": "272b2cc065a774307802634333c166327af6cf90",
+      "mode": "100644",
+      "bytes": 18038
+    },
+    {
+      "path": "open_clip/constants.py",
+      "sha": "599c48c03f7a1ed97af20cbc482db27984514622",
+      "mode": "100644",
+      "bytes": 256
+    },
+    {
+      "path": "open_clip/factory.py",
+      "sha": "4aa04496e844fc78d0aa086959c0af697eed4eab",
+      "mode": "100644",
+      "bytes": 17921
+    },
+    {
+      "path": "open_clip/gem/__init__.py",
+      "sha": "a882353e945990023e54a75ed2eaafb13bfc8b0a",
+      "mode": "100644",
+      "bytes": 19
+    },
+    {
+      "path": "open_clip/gem/gem.py",
+      "sha": "33de83962728bb6c612b841b6e5522f787a17fdd",
+      "mode": "100644",
+      "bytes": 6587
+    },
+    {
+      "path": "open_clip/gem/gem_utils.py",
+      "sha": "9acabcee1c396f85d7374e4b7a2b5bf0550496a1",
+      "mode": "100644",
+      "bytes": 11591
+    },
+    {
+      "path": "open_clip/gem/gem_wrapper.py",
+      "sha": "821d855aa976ed4b530a6a0237bc2489b3299ec0",
+      "mode": "100644",
+      "bytes": 6306
+    },
+    {
+      "path": "open_clip/hf_configs.py",
+      "sha": "3d2067476500a7c16511af18696fc5e23b066aff",
+      "mode": "100644",
+      "bytes": 2422
+    },
+    {
+      "path": "open_clip/hf_model.py",
+      "sha": "281a06cc5f16f41e17ba0e6ea9b5b29fab5bc076",
+      "mode": "100644",
+      "bytes": 6960
+    },
+    {
+      "path": "open_clip/loss.py",
+      "sha": "5beaab1c32ae2a826261c337b47548adf77b53de",
+      "mode": "100644",
+      "bytes": 15383
+    },
+    {
+      "path": "open_clip/model.py",
+      "sha": "43690f979b98877b75405e3e745386f205c16b5f",
+      "mode": "100644",
+      "bytes": 26079
+    },
+    {
+      "path": "open_clip/model_configs/ViT-B-16-plus-240.json",
+      "sha": "5bbd12bcd01f64d6d0a0aa8316b129327a0d169a",
+      "mode": "100644",
+      "bytes": 295
+    },
+    {
+      "path": "open_clip/model_configs/ViT-B-16-plus.json",
+      "sha": "5dc1e09baccef2b15055c1bffeb9903e760101c6",
+      "mode": "100644",
+      "bytes": 295
+    },
+    {
+      "path": "open_clip/model_configs/ViT-B-16-quickgelu.json",
+      "sha": "ff5431ea3065d18094de94d3c87d8814d3f651fe",
+      "mode": "100644",
+      "bytes": 318
+    },
+    {
+      "path": "open_clip/model_configs/ViT-B-16.json",
+      "sha": "395eea77ec3907c0611531aba63459b193e67b9c",
+      "mode": "100644",
+      "bytes": 294
+    },
+    {
+      "path": "open_clip/model_configs/ViT-B-32-256.json",
+      "sha": "80a2597d8f7d5d500df2aacbded9507196dad6da",
+      "mode": "100644",
+      "bytes": 295
+    },
+    {
+      "path": "open_clip/model_configs/ViT-B-32-plus-256.json",
+      "sha": "2f09c857de9a4c01ae51297a7e2451984879f9de",
+      "mode": "100644",
+      "bytes": 295
+    },
+    {
+      "path": "open_clip/model_configs/ViT-B-32-quickgelu.json",
+      "sha": "ce6bd923593293ed50dfcfb28b73ca7403bcf3c5",
+      "mode": "100644",
+      "bytes": 318
+    },
+    {
+      "path": "open_clip/model_configs/ViT-B-32.json",
+      "sha": "07c8e28eb06fa1813ba932fe4eec668262d1c47f",
+      "mode": "100644",
+      "bytes": 294
+    },
+    {
+      "path": "open_clip/model_configs/ViT-L-14-280.json",
+      "sha": "2262deaefa82792d35d73c0d7c8e620525092581",
+      "mode": "100644",
+      "bytes": 296
+    },
+    {
+      "path": "open_clip/model_configs/ViT-L-14-336.json",
+      "sha": "8d1f74c2639c3a3705df9865b9c08215675ddc97",
+      "mode": "100644",
+      "bytes": 296
+    },
+    {
+      "path": "open_clip/model_configs/ViT-L-14-CLIPA-336.json",
+      "sha": "60a4df589b9e9ed269807204ec9788e613026382",
+      "mode": "100644",
+      "bytes": 576
+    },
+    {
+      "path": "open_clip/model_configs/ViT-L-14-CLIPA.json",
+      "sha": "b4dde7b546b6c53d5c55f2abe50b599ff2519964",
+      "mode": "100644",
+      "bytes": 576
+    },
+    {
+      "path": "open_clip/model_configs/ViT-L-14-quickgelu.json",
+      "sha": "d5a3fd36aa9cd9cc4a3dc29e362945cec13a02f3",
+      "mode": "100644",
+      "bytes": 320
+    },
+    {
+      "path": "open_clip/model_configs/ViT-L-14.json",
+      "sha": "d4a4bbb1dd4ed4edb317d3ace4f3ad13b211c241",
+      "mode": "100644",
+      "bytes": 296
+    },
+    {
+      "path": "open_clip/model_configs/ViT-L-16-320.json",
+      "sha": "fc2d13ca9ec7f0b56a886ddaf66c4a7ba7a442ba",
+      "mode": "100644",
+      "bytes": 296
+    },
+    {
+      "path": "open_clip/model_configs/ViT-L-16.json",
+      "sha": "82a1cedfa290adacbbdc02bc5d589734c22d41d3",
+      "mode": "100644",
+      "bytes": 296
+    },
+    {
+      "path": "open_clip/modified_resnet.py",
+      "sha": "f9559d5360fa3f94802dfee1c90a2017c4d34f06",
+      "mode": "100644",
+      "bytes": 7628
+    },
+    {
+      "path": "open_clip/openai.py",
+      "sha": "6c2c0235245c2e4f1217b3b2bfaf2acf78e74981",
+      "mode": "100644",
+      "bytes": 3302
+    },
+    {
+      "path": "open_clip/pos_embed.py",
+      "sha": "5c8082b34df2318dd25a4ec8346b3f9a888f38de",
+      "mode": "100644",
+      "bytes": 4044
+    },
+    {
+      "path": "open_clip/pretrained.py",
+      "sha": "e7cd74fe19f52c3c7a604d3ea48fd559e0c991ed",
+      "mode": "100644",
+      "bytes": 22417
+    },
+    {
+      "path": "open_clip/push_to_hf_hub.py",
+      "sha": "dcb8a78b587a585dcf3e3518d66cc00b371e4a82",
+      "mode": "100644",
+      "bytes": 10647
+    },
+    {
+      "path": "open_clip/timm_model.py",
+      "sha": "5ddb9a76bf085feeb8c20f3a39a6cfa4c2b643b4",
+      "mode": "100644",
+      "bytes": 5951
+    },
+    {
+      "path": "open_clip/tokenizer.py",
+      "sha": "19fbab06b066d7b9a4c39097a017c3da12ecd95a",
+      "mode": "100644",
+      "bytes": 18091
+    },
+    {
+      "path": "open_clip/transform.py",
+      "sha": "521a203e3136587f7601325e09c244fc69238cfd",
+      "mode": "100644",
+      "bytes": 14339
+    },
+    {
+      "path": "open_clip/transformer.py",
+      "sha": "a9c87a7e4e4e5402c44c92ba32e7b5130a0d321b",
+      "mode": "100644",
+      "bytes": 36766
+    },
+    {
+      "path": "open_clip/utils.py",
+      "sha": "bb0bb8868ae1f2d31493ca32b73accd6bf1d3cdb",
+      "mode": "100644",
+      "bytes": 3472
+    },
+    {
+      "path": "open_clip/version.py",
+      "sha": "78afda8502b16f06c6a1b8a9f97f48ee0db9f6ce",
+      "mode": "100644",
+      "bytes": 23
+    },
+    {
+      "path": "open_clip/zero_shot_classifier.py",
+      "sha": "535ec9696d27a1dcbe2c43da18f5fd20b599cb9b",
+      "mode": "100644",
+      "bytes": 4340
+    },
+    {
+      "path": "open_clip/zero_shot_metadata.py",
+      "sha": "ccb452bbb6e27b71cff1dd27e2bb263259b9363f",
+      "mode": "100644",
+      "bytes": 19245
+    },
+    {
+      "path": "prompts/base/imagenet_template.py",
+      "sha": "5284dcad751727b94ebbea6a47fdb463f5ec33ad",
+      "mode": "100644",
+      "bytes": 22705
+    },
+    {
+      "path": "prompts/vicuna13b/__init__.py",
+      "sha": "42a32f5b825b8023afefcd4030f085785f14bf5c",
+      "mode": "100644",
+      "bytes": 175
+    },
+    {
+      "path": "prompts/vicuna13b/ade20k.py",
+      "sha": "0289f06a50ff57367e9ea115fd6ad471d77660d3",
+      "mode": "100644",
+      "bytes": 1255216
+    },
+    {
+      "path": "prompts/vicuna13b/city_scapes.py",
+      "sha": "faf993128a4bec93be17c01b67e60ace320d3a53",
+      "mode": "100644",
+      "bytes": 46390
+    },
+    {
+      "path": "prompts/vicuna13b/coco_object.py",
+      "sha": "6db43ee81d26d9df069fdf624fdc306e1d5bdcbd",
+      "mode": "100644",
+      "bytes": 252351
+    },
+    {
+      "path": "prompts/vicuna13b/coco_stuff.py",
+      "sha": "6b37bdb9843efb9b0790b793bbfbac447909757c",
+      "mode": "100644",
+      "bytes": 410709
+    },
+    {
+      "path": "prompts/vicuna13b/context60.py",
+      "sha": "6da358b0dd031c4e6de2a093f6925224bf27ef51",
+      "mode": "100644",
+      "bytes": 134008
+    },
+    {
+      "path": "prompts/vicuna13b/voc21.py",
+      "sha": "59d905f24717184a0a8b74d4e55f11dc4d9be409",
+      "mode": "100644",
+      "bytes": 108855
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "b1a516f5b158ed9335f8e40a3e1e500d783a03df",
+      "mode": "100644",
+      "bytes": 510
+    },
+    {
+      "path": "utils.py",
+      "sha": "19a7f595d502857edd1c8ec35c3123249deb31f7",
+      "mode": "100644",
+      "bytes": 1806
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}

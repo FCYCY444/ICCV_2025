@@ -1,0 +1,6 @@
+Original source: https://github.com/chenqi1126/FreeCP
+Resolved source: https://github.com/chenqi1126/FreeCP
+Imported upstream SHA: 6946aa7999ec5d57d1fe91968ba1ae35a1e53295
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
