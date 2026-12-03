@@ -1,0 +1,6 @@
+Original source: https://github.com/pppppz22/CountSE
+Resolved source: https://github.com/pppppz22/CountSE
+Imported upstream SHA: 59c1e87601bfa6c8141408603fa2916060836c7b
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03

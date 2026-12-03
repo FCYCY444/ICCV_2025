@@ -1,0 +1,1615 @@
+{
+  "folder": "CountSE",
+  "repo": "pppppz22/CountSE",
+  "resolved_repo": "pppppz22/CountSE",
+  "status": "imported",
+  "upstream_commit": "59c1e87601bfa6c8141408603fa2916060836c7b",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "c8cf87dd6a465282ad3b2a64cef372f0f063011bc7cd64153bb1cc188e041bc5",
+  "scope_paths": [],
+  "license_label": "MIT",
+  "source_file_count": 256,
+  "code_file_count": 156,
+  "source_bytes": 92221767,
+  "example_file": "download_bert.py",
+  "omitted": [
+    {
+      "path": "data/fsc147_gdino/fsc147_coco/coco_test.json",
+      "sha": "3f013728bd55c76fcba5981ac2f0815d9158b8ea",
+      "mode": "100644",
+      "reason": "file_exceeds_20_MiB"
+    },
+    {
+      "path": "data/fsc147_gdino/fsc147_coco/coco_test_exemplars.json",
+      "sha": "82dd7f250cd300111587c32006583409a67a8f23",
+      "mode": "100644",
+      "reason": "file_exceeds_20_MiB"
+    },
+    {
+      "path": "data/fsc147_gdino/fsc147_coco/coco_train.json",
+      "sha": "88a94a57d6c9d3644145659dd65d8a1ca4728329",
+      "mode": "100644",
+      "reason": "file_exceeds_20_MiB"
+    },
+    {
+      "path": "data/fsc147_gdino/fsc147_coco/coco_train_exemplars.json",
+      "sha": "b52f6b63a6d9d3541f35245a1d242c129673d616",
+      "mode": "100644",
+      "reason": "file_exceeds_20_MiB"
+    },
+    {
+      "path": "data/fsc147_gdino/fsc147_coco/coco_val.json",
+      "sha": "8b077064d70a2c434ac24d45ab6119fab10ac026",
+      "mode": "100644",
+      "reason": "file_exceeds_20_MiB"
+    },
+    {
+      "path": "data/fsc147_gdino/fsc147_coco/coco_val_exemplars.json",
+      "sha": "b89f3ca2a01f7c3574a69a214dacf96a4529c318",
+      "mode": "100644",
+      "reason": "file_exceeds_20_MiB"
+    },
+    {
+      "path": "data/fsc147_gdino/fsc147_odvg/fsc147_train_odvg.jsonl",
+      "sha": "780784230f7ef29f78a1dc51cd37340dddb155f1",
+      "mode": "100644",
+      "reason": "file_exceeds_20_MiB"
+    },
+    {
+      "path": "data/fsc147_gdino/fsc147_odvg/fsc147_train_odvg_exemplars.jsonl",
+      "sha": "c31e37a9732353333e82d8095ef2951929b97385",
+      "mode": "100644",
+      "reason": "file_exceeds_20_MiB"
+    },
+    {
+      "path": "models/GroundingDINO/ops/build/temp.win-amd64-cpython-39/Release/opencounting/CountGD-main/models/GroundingDINO/ops/src/vision.obj",
+      "sha": "d2949efe9988a31ca25e65b6c27bc7613f4e4f54",
+      "mode": "100644",
+      "reason": "file_exceeds_20_MiB"
+    }
+  ],
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha": "fea6bec643365e1abbab9814e629671cdeb75001",
+      "mode": "100644",
+      "bytes": 1067
+    },
+    {
+      "path": "README.md",
+      "sha": "0a7cbbfe24ae582ab0f2c5c7be724685c153654d",
+      "mode": "100644",
+      "bytes": 4248
+    },
+    {
+      "path": "config/cfg_fsc147_test.py",
+      "sha": "7c0370e26bc65ae570babcf5b521b71725c5a73f",
+      "mode": "100644",
+      "bytes": 4661
+    },
+    {
+      "path": "config/cfg_fsc147_val.py",
+      "sha": "1607104ee83a52ddc4dcaf9a326abde5af8dc102",
+      "mode": "100644",
+      "bytes": 4622
+    },
+    {
+      "path": "config/datasets_fsc147_test.json",
+      "sha": "4c5d4f443c2216c254e259a64a9d33b663057b20",
+      "mode": "100644",
+      "bytes": 490
+    },
+    {
+      "path": "config/datasets_fsc147_val.json",
+      "sha": "558000e67b0e7f68fe672eec03322ac140228e6d",
+      "mode": "100644",
+      "bytes": 489
+    },
+    {
+      "path": "cross_dataset/README.md",
+      "sha": "2a1d9e0da775cfd3710e4a2f084acd72acedea12",
+      "mode": "100644",
+      "bytes": 4004
+    },
+    {
+      "path": "cross_dataset/cfg_carpk_test.py",
+      "sha": "71338716e2c433c7f4b6b6db7dde49ce02ba727e",
+      "mode": "100644",
+      "bytes": 4266
+    },
+    {
+      "path": "cross_dataset/cfg_sha_test.py",
+      "sha": "ba4edbd6d7bf8385e637dcad2319cb7c8d36c51d",
+      "mode": "100644",
+      "bytes": 4269
+    },
+    {
+      "path": "cross_dataset/prepare_cross_dataset.py",
+      "sha": "f61234a0b019b0d32e157de54807b7d8d0e88a4f",
+      "mode": "100644",
+      "bytes": 4767
+    },
+    {
+      "path": "data/fsc147_gdino/fsc147_odvg/fsc147_test_odvg.jsonl",
+      "sha": "9e5df2905de176b2f11eb025aac76b008b2ee6a2",
+      "mode": "100644",
+      "bytes": 9166677
+    },
+    {
+      "path": "data/fsc147_gdino/fsc147_odvg/fsc147_test_odvg_exemplars.jsonl",
+      "sha": "1b6b8fd49184fadafd50a5b92a7fd4541df61d2d",
+      "mode": "100644",
+      "bytes": 9262720
+    },
+    {
+      "path": "data/fsc147_gdino/fsc147_odvg/fsc147_val_odvg.jsonl",
+      "sha": "09fec15cf670b197af794ac434db9775adbb9907",
+      "mode": "100644",
+      "bytes": 9624651
+    },
+    {
+      "path": "data/fsc147_gdino/fsc147_odvg/fsc147_val_odvg_exemplars.jsonl",
+      "sha": "4e33ef968434848b8d3063743179f7f747c13604",
+      "mode": "100644",
+      "bytes": 9729003
+    },
+    {
+      "path": "data/fsc147_gdino/fsc147_odvg/test_label_map.json",
+      "sha": "d2d9a9bea6d3dbdf1b50b8b7052a033da654ea13",
+      "mode": "100644",
+      "bytes": 674
+    },
+    {
+      "path": "data/fsc147_gdino/fsc147_odvg/train_label_map.json",
+      "sha": "49dab694fca3ee2ea98bdb4ef11826babd342ca5",
+      "mode": "100644",
+      "bytes": 1928
+    },
+    {
+      "path": "data/fsc147_gdino/fsc147_odvg/val_label_map.json",
+      "sha": "9ce3e351c6e65a87319b80197e692c1856f6aa55",
+      "mode": "100644",
+      "bytes": 655
+    },
+    {
+      "path": "datasets/__init__.py",
+      "sha": "3fdf45ce9284c0156bc89df2f4a8464fe6c31bfe",
+      "mode": "100644",
+      "bytes": 855
+    },
+    {
+      "path": "datasets/__pycache__/__init__.cpython-310.pyc",
+      "sha": "19f32fd2ed5df3cfdf5f1ab5e354dc4c91328634",
+      "mode": "100644",
+      "bytes": 899
+    },
+    {
+      "path": "datasets/__pycache__/coco.cpython-310.pyc",
+      "sha": "738cc25dbc0a594adbd0e4da4ed340d39df9c0cf",
+      "mode": "100644",
+      "bytes": 20227
+    },
+    {
+      "path": "datasets/__pycache__/coco_eval.cpython-310.pyc",
+      "sha": "8855682daeff04aacb72a06e3dd591b1c1344cba",
+      "mode": "100644",
+      "bytes": 7416
+    },
+    {
+      "path": "datasets/__pycache__/cocogrounding_eval.cpython-310.pyc",
+      "sha": "de0d04dfe7a36a6b2c9640c8f6b3de5c50ace355",
+      "mode": "100644",
+      "bytes": 7441
+    },
+    {
+      "path": "datasets/__pycache__/data_util.cpython-310.pyc",
+      "sha": "ff99ed5d430c020582d21db849897f86a4a582b6",
+      "mode": "100644",
+      "bytes": 4548
+    },
+    {
+      "path": "datasets/__pycache__/odvg.cpython-310.pyc",
+      "sha": "958cb25ffeb47304f6cff97ee101107f77283147",
+      "mode": "100644",
+      "bytes": 8491
+    },
+    {
+      "path": "datasets/__pycache__/panoptic_eval.cpython-310.pyc",
+      "sha": "c44a90f8ade8bde390d7fcee4a9a4f4bc69cee6a",
+      "mode": "100644",
+      "bytes": 1866
+    },
+    {
+      "path": "datasets/__pycache__/transforms.cpython-310.pyc",
+      "sha": "047f9b73156df675c7b62d818e47200a799f67f8",
+      "mode": "100644",
+      "bytes": 9953
+    },
+    {
+      "path": "datasets/coco.py",
+      "sha": "f8a3f685daf5c0116c8f2c97365ee7fb54b8b674",
+      "mode": "100644",
+      "bytes": 24818
+    },
+    {
+      "path": "datasets/coco_eval.py",
+      "sha": "74bbc0b32b5e4dbe40cddae7ff9add26e3f910f9",
+      "mode": "100644",
+      "bytes": 9070
+    },
+    {
+      "path": "datasets/coco_panoptic.py",
+      "sha": "b24f615c2faa14b422829e2edad996e2b5b84248",
+      "mode": "100644",
+      "bytes": 3723
+    },
+    {
+      "path": "datasets/cocogrounding_eval.py",
+      "sha": "32f86a50a8f1daf36135edefd20574e022fe5ff6",
+      "mode": "100644",
+      "bytes": 9468
+    },
+    {
+      "path": "datasets/data_util.py",
+      "sha": "8019ccd7348f87640620c52b7a3f8a1c266859a7",
+      "mode": "100644",
+      "bytes": 6251
+    },
+    {
+      "path": "datasets/dataset.py",
+      "sha": "5655c00ccdbf0b09d51da8dfa3593a2bf9aee527",
+      "mode": "100644",
+      "bytes": 1208
+    },
+    {
+      "path": "datasets/odvg.py",
+      "sha": "00b0f5c1cd510ec2ce39344be4855ca2d035b838",
+      "mode": "100644",
+      "bytes": 9927
+    },
+    {
+      "path": "datasets/panoptic_eval.py",
+      "sha": "9cb4f83409046a5c2a87643ee005e52a440aae74",
+      "mode": "100644",
+      "bytes": 1493
+    },
+    {
+      "path": "datasets/random_crop.py",
+      "sha": "a23d936048e073423dd176f76607e9fc2b35bb48",
+      "mode": "100644",
+      "bytes": 5246
+    },
+    {
+      "path": "datasets/sltransform.py",
+      "sha": "7d9d10bc20e159f59e46912057714c527a08d6cd",
+      "mode": "100644",
+      "bytes": 7779
+    },
+    {
+      "path": "datasets/transforms.py",
+      "sha": "42256862608332ad3caa288f5f7475090b166c11",
+      "mode": "100644",
+      "bytes": 10216
+    },
+    {
+      "path": "datasets_inference/__init__.py",
+      "sha": "82f83c3ace22e636f7da26d8f8f9da612badabc4",
+      "mode": "100644",
+      "bytes": 892
+    },
+    {
+      "path": "datasets_inference/__pycache__/__init__.cpython-310.pyc",
+      "sha": "ec715119b40eaddb90e6fdb4eac5212e9d99c1cf",
+      "mode": "100644",
+      "bytes": 956
+    },
+    {
+      "path": "datasets_inference/__pycache__/coco.cpython-310.pyc",
+      "sha": "0a093be4a09763f103846e2ce87d127e64836f97",
+      "mode": "100644",
+      "bytes": 21113
+    },
+    {
+      "path": "datasets_inference/__pycache__/cocogrounding_eval.cpython-310.pyc",
+      "sha": "501448aea4ecb511b3f56050c79f2683196560aa",
+      "mode": "100644",
+      "bytes": 7451
+    },
+    {
+      "path": "datasets_inference/__pycache__/data_util.cpython-310.pyc",
+      "sha": "eb34aafa1dae1c61ec874b6e4da796be35078399",
+      "mode": "100644",
+      "bytes": 4558
+    },
+    {
+      "path": "datasets_inference/__pycache__/panoptic_eval.cpython-310.pyc",
+      "sha": "ce034fef790e0528c3fb437b67e193ce5b0a6e49",
+      "mode": "100644",
+      "bytes": 1876
+    },
+    {
+      "path": "datasets_inference/__pycache__/transforms.cpython-310.pyc",
+      "sha": "9d70d703765326ba99d08334b6ecce095907518b",
+      "mode": "100644",
+      "bytes": 10075
+    },
+    {
+      "path": "datasets_inference/coco.py",
+      "sha": "baa35cd203edb7ad8a957cfc118ba53b8e3836d6",
+      "mode": "100644",
+      "bytes": 28064
+    },
+    {
+      "path": "datasets_inference/coco_eval.py",
+      "sha": "74bbc0b32b5e4dbe40cddae7ff9add26e3f910f9",
+      "mode": "100644",
+      "bytes": 9070
+    },
+    {
+      "path": "datasets_inference/coco_panoptic.py",
+      "sha": "b24f615c2faa14b422829e2edad996e2b5b84248",
+      "mode": "100644",
+      "bytes": 3723
+    },
+    {
+      "path": "datasets_inference/cocogrounding_eval.py",
+      "sha": "32f86a50a8f1daf36135edefd20574e022fe5ff6",
+      "mode": "100644",
+      "bytes": 9468
+    },
+    {
+      "path": "datasets_inference/data_util.py",
+      "sha": "8019ccd7348f87640620c52b7a3f8a1c266859a7",
+      "mode": "100644",
+      "bytes": 6251
+    },
+    {
+      "path": "datasets_inference/dataset.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "datasets_inference/odvg.py",
+      "sha": "3bd5908602f842bc5f0087ea60be940d648417a4",
+      "mode": "100644",
+      "bytes": 10312
+    },
+    {
+      "path": "datasets_inference/panoptic_eval.py",
+      "sha": "9cb4f83409046a5c2a87643ee005e52a440aae74",
+      "mode": "100644",
+      "bytes": 1493
+    },
+    {
+      "path": "datasets_inference/random_crop.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "datasets_inference/sltransform.py",
+      "sha": "7d9d10bc20e159f59e46912057714c527a08d6cd",
+      "mode": "100644",
+      "bytes": 7779
+    },
+    {
+      "path": "datasets_inference/transforms.py",
+      "sha": "e4ac7ac8afde6e7a3d3d9746dbd87d2bde2e6879",
+      "mode": "100644",
+      "bytes": 10547
+    },
+    {
+      "path": "download_bert.py",
+      "sha": "373da31adf3d0421bb38733e151bf3ef8f41f3ba",
+      "mode": "100644",
+      "bytes": 479
+    },
+    {
+      "path": "engine.py",
+      "sha": "38c1fe52aeb76552fac790c652a3d2db1fa5717c",
+      "mode": "100644",
+      "bytes": 13516
+    },
+    {
+      "path": "engine_inference.py",
+      "sha": "b800283d141f2e09b1f8e754aa213af827dc1a02",
+      "mode": "100644",
+      "bytes": 46716
+    },
+    {
+      "path": "groundingdino/util/__init__.py",
+      "sha": "168f9979a4623806934b0ff1102ac166704e7dec",
+      "mode": "100644",
+      "bytes": 71
+    },
+    {
+      "path": "groundingdino/util/__pycache__/__init__.cpython-310.pyc",
+      "sha": "b842b458cca6028fdb0610f574b3a4a9cc02e6ad",
+      "mode": "100644",
+      "bytes": 184
+    },
+    {
+      "path": "groundingdino/util/__pycache__/box_ops.cpython-310.pyc",
+      "sha": "5b715e1745963f007e7b42f39708a53015e9a622",
+      "mode": "100644",
+      "bytes": 3846
+    },
+    {
+      "path": "groundingdino/util/__pycache__/get_tokenlizer.cpython-310.pyc",
+      "sha": "e59525620ff7728284a4bc61203019f2090d7193",
+      "mode": "100644",
+      "bytes": 1161
+    },
+    {
+      "path": "groundingdino/util/__pycache__/misc.cpython-310.pyc",
+      "sha": "4662e7b633c8934ff9134c31c5197016be4c9a80",
+      "mode": "100644",
+      "bytes": 20297
+    },
+    {
+      "path": "groundingdino/util/__pycache__/slconfig.cpython-310.pyc",
+      "sha": "a9b524607c4464a8976e5372f6315fd751380575",
+      "mode": "100644",
+      "bytes": 13175
+    },
+    {
+      "path": "groundingdino/util/__pycache__/utils.cpython-310.pyc",
+      "sha": "b57214c436a0bf51ec62a379a4d6d28c3086add6",
+      "mode": "100644",
+      "bytes": 19938
+    },
+    {
+      "path": "groundingdino/util/__pycache__/visualizer.cpython-310.pyc",
+      "sha": "f3699dfa47fd92dd4735fab9db941e1544e64f92",
+      "mode": "100644",
+      "bytes": 7835
+    },
+    {
+      "path": "groundingdino/util/__pycache__/vl_utils.cpython-310.pyc",
+      "sha": "047ce5c74625249fa1013b0e9360382ccf54df8b",
+      "mode": "100644",
+      "bytes": 3113
+    },
+    {
+      "path": "groundingdino/util/box_ops.py",
+      "sha": "781068d294e576954edb4bd07b6e0f30e4e1bcd9",
+      "mode": "100644",
+      "bytes": 3905
+    },
+    {
+      "path": "groundingdino/util/get_tokenlizer.py",
+      "sha": "77873bcf4e098c194ef6182b8cbfdc2aa4e3d0ed",
+      "mode": "100644",
+      "bytes": 1378
+    },
+    {
+      "path": "groundingdino/util/inference.py",
+      "sha": "d6e81d89db1c422bbf27e3c160ef0957dfa57223",
+      "mode": "100644",
+      "bytes": 8745
+    },
+    {
+      "path": "groundingdino/util/logger.py",
+      "sha": "18145f54c927abd59b95f3fa6e6da8002bc2ce97",
+      "mode": "100644",
+      "bytes": 3303
+    },
+    {
+      "path": "groundingdino/util/misc.py",
+      "sha": "d64b84ef24bea0c98e76824feb1903f6bfebe7a5",
+      "mode": "100644",
+      "bytes": 23348
+    },
+    {
+      "path": "groundingdino/util/slconfig.py",
+      "sha": "672e72ed0b68a54c13ade66c9f146d2d542e97c6",
+      "mode": "100644",
+      "bytes": 14380
+    },
+    {
+      "path": "groundingdino/util/slio.py",
+      "sha": "72c1f0f7b82cdc931d381feef64fe15815ba657e",
+      "mode": "100644",
+      "bytes": 5377
+    },
+    {
+      "path": "groundingdino/util/time_counter.py",
+      "sha": "0aedb2e4d61bfbe7571dca9d50053f0fedaa1359",
+      "mode": "100644",
+      "bytes": 1567
+    },
+    {
+      "path": "groundingdino/util/utils.py",
+      "sha": "8cf83ae03a7865bc48493be16e8b1b2d53a1b09f",
+      "mode": "100644",
+      "bytes": 17828
+    },
+    {
+      "path": "groundingdino/util/visualizer.py",
+      "sha": "7a1b7b101e9b73f75f9136bc67f2063c7c1cf1c1",
+      "mode": "100644",
+      "bytes": 12047
+    },
+    {
+      "path": "groundingdino/util/vl_utils.py",
+      "sha": "c91bb02f584398f08a28e6b7719e2b99f6e28616",
+      "mode": "100644",
+      "bytes": 3489
+    },
+    {
+      "path": "img/architecture.jpg",
+      "sha": "34e4864425b50d4dd7d0da1e94d49b427e8de22e",
+      "mode": "100644",
+      "bytes": 281104
+    },
+    {
+      "path": "main.py",
+      "sha": "cea19d5aaa70d5da46fd2a02ca550b276a8b74c1",
+      "mode": "100644",
+      "bytes": 16248
+    },
+    {
+      "path": "main_inference.py",
+      "sha": "e061b848f7033cddf0f43b37a999d161f7cd6f55",
+      "mode": "100644",
+      "bytes": 19771
+    },
+    {
+      "path": "models/GroundingDINO/__init__.py",
+      "sha": "2af819d61d589cfec2e0ca46612a7456f42b831a",
+      "mode": "100644",
+      "bytes": 823
+    },
+    {
+      "path": "models/GroundingDINO/__pycache__/__init__.cpython-310.pyc",
+      "sha": "2e6c300d6e20fc0b2141a3963a5efccd354ebd25",
+      "mode": "100644",
+      "bytes": 243
+    },
+    {
+      "path": "models/GroundingDINO/__pycache__/bertwarper.cpython-310.pyc",
+      "sha": "8364105a1dee36aa1396e33cb9af7b8fae71c26c",
+      "mode": "100644",
+      "bytes": 7211
+    },
+    {
+      "path": "models/GroundingDINO/__pycache__/fuse_modules.cpython-310.pyc",
+      "sha": "d563e9d1ca78f1d2e12d4c4968262f9977f255d9",
+      "mode": "100644",
+      "bytes": 7769
+    },
+    {
+      "path": "models/GroundingDINO/__pycache__/groundingdino.cpython-310.pyc",
+      "sha": "8194a9b65518c1cc8b2240cd6a6e3ad3bda104f0",
+      "mode": "100644",
+      "bytes": 33315
+    },
+    {
+      "path": "models/GroundingDINO/__pycache__/matcher.cpython-310.pyc",
+      "sha": "10de9e1dda7086e0f1a571f3f8c8486c9d2338d5",
+      "mode": "100644",
+      "bytes": 6728
+    },
+    {
+      "path": "models/GroundingDINO/__pycache__/mlp_loca.cpython-310.pyc",
+      "sha": "e76677b53231421c7f3444aca27bd9bc6c48e57f",
+      "mode": "100644",
+      "bytes": 941
+    },
+    {
+      "path": "models/GroundingDINO/__pycache__/ms_deform_attn.cpython-310.pyc",
+      "sha": "01333cef1c10d37749a3438dab0c5fdd12ccecbc",
+      "mode": "100644",
+      "bytes": 11710
+    },
+    {
+      "path": "models/GroundingDINO/__pycache__/positional_encoding_loca.cpython-310.pyc",
+      "sha": "ce14703bef908cf9ebf4609bced6ad23abda699d",
+      "mode": "100644",
+      "bytes": 1488
+    },
+    {
+      "path": "models/GroundingDINO/__pycache__/transformer.cpython-310.pyc",
+      "sha": "7c33c4ec208a97866681bab0508dbfe64f447df8",
+      "mode": "100644",
+      "bytes": 19372
+    },
+    {
+      "path": "models/GroundingDINO/__pycache__/transformer_loca.cpython-310.pyc",
+      "sha": "b0222534afb471e4c10ae028f69f1683c3c7771e",
+      "mode": "100644",
+      "bytes": 2796
+    },
+    {
+      "path": "models/GroundingDINO/__pycache__/transformer_vanilla.cpython-310.pyc",
+      "sha": "bc3286ced66e66b828d1cd2504940af7ccb8791c",
+      "mode": "100644",
+      "bytes": 3439
+    },
+    {
+      "path": "models/GroundingDINO/__pycache__/utils.cpython-310.pyc",
+      "sha": "f9babb3258d8e0ddec972e8f467c8f6009cba3a2",
+      "mode": "100644",
+      "bytes": 9561
+    },
+    {
+      "path": "models/GroundingDINO/backbone/__init__.py",
+      "sha": "76e4b272b479a26c63d120c818c140870cd8c287",
+      "mode": "100644",
+      "bytes": 37
+    },
+    {
+      "path": "models/GroundingDINO/backbone/__pycache__/__init__.cpython-310.pyc",
+      "sha": "96dc9b4e310eb9a694d1e17fc8d89f29adfd6232",
+      "mode": "100644",
+      "bytes": 242
+    },
+    {
+      "path": "models/GroundingDINO/backbone/__pycache__/backbone.cpython-310.pyc",
+      "sha": "8bdf298175480b22642eb7e7bc182c4b7ac32d2a",
+      "mode": "100644",
+      "bytes": 6238
+    },
+    {
+      "path": "models/GroundingDINO/backbone/__pycache__/position_encoding.cpython-310.pyc",
+      "sha": "6e3bfa911a57e598555fe2ce32c072f0b8bbb71a",
+      "mode": "100644",
+      "bytes": 5141
+    },
+    {
+      "path": "models/GroundingDINO/backbone/__pycache__/swin_transformer.cpython-310.pyc",
+      "sha": "6c018350cf479deb250b760bd1b7c41a211bfab4",
+      "mode": "100644",
+      "bytes": 20583
+    },
+    {
+      "path": "models/GroundingDINO/backbone/backbone.py",
+      "sha": "c8340c723fad8e07e2fc62daaa3912487498814b",
+      "mode": "100644",
+      "bytes": 7972
+    },
+    {
+      "path": "models/GroundingDINO/backbone/position_encoding.py",
+      "sha": "eac7e896bbe85a670824bfe8ef487d0535d5bd99",
+      "mode": "100644",
+      "bytes": 6866
+    },
+    {
+      "path": "models/GroundingDINO/backbone/swin_transformer.py",
+      "sha": "1244309cf36a6c2a4161f3ec69851c51fe2659ab",
+      "mode": "100644",
+      "bytes": 29375
+    },
+    {
+      "path": "models/GroundingDINO/bertwarper.py",
+      "sha": "f0cf9779b270e1aead32845006f8b881fcba37ad",
+      "mode": "100644",
+      "bytes": 12242
+    },
+    {
+      "path": "models/GroundingDINO/csrc/MsDeformAttn/ms_deform_attn.h",
+      "sha": "c7408eba007b424194618baa63726657e36875e3",
+      "mode": "100644",
+      "bytes": 1883
+    },
+    {
+      "path": "models/GroundingDINO/csrc/MsDeformAttn/ms_deform_attn_cpu.cpp",
+      "sha": "551243fdadfd1682b5dc6628623b67a79b3f6c74",
+      "mode": "100644",
+      "bytes": 1311
+    },
+    {
+      "path": "models/GroundingDINO/csrc/MsDeformAttn/ms_deform_attn_cpu.h",
+      "sha": "b2b88e8c46f19b6db0933163e57ccdb51180f517",
+      "mode": "100644",
+      "bytes": 1194
+    },
+    {
+      "path": "models/GroundingDINO/csrc/MsDeformAttn/ms_deform_attn_cuda.cu",
+      "sha": "d04fae8a9a45c11e4e74f3035e94762796da4096",
+      "mode": "100644",
+      "bytes": 7367
+    },
+    {
+      "path": "models/GroundingDINO/csrc/MsDeformAttn/ms_deform_attn_cuda.h",
+      "sha": "ad1311a78f61303616504eb991aaa9c4a93d9948",
+      "mode": "100644",
+      "bytes": 1195
+    },
+    {
+      "path": "models/GroundingDINO/csrc/MsDeformAttn/ms_deform_im2col_cuda.cuh",
+      "sha": "6bc2acb7aea0eab2e9e91e769a16861e1652c284",
+      "mode": "100644",
+      "bytes": 54694
+    },
+    {
+      "path": "models/GroundingDINO/csrc/cuda_version.cu",
+      "sha": "64569e34ffb250964de27e33e7a53f3822270b9e",
+      "mode": "100644",
+      "bytes": 140
+    },
+    {
+      "path": "models/GroundingDINO/csrc/vision.cpp",
+      "sha": "c1f2c50c82909bbd5492c163d634af77a3ba1781",
+      "mode": "100644",
+      "bytes": 1419
+    },
+    {
+      "path": "models/GroundingDINO/fuse_modules.py",
+      "sha": "2753b3ddee43c7a9fe28d1824db5d786e7e1ad59",
+      "mode": "100644",
+      "bytes": 11825
+    },
+    {
+      "path": "models/GroundingDINO/groundingdino.py",
+      "sha": "95cd173a1cc5b99f84012c22c8201e7070f5dd81",
+      "mode": "100644",
+      "bytes": 49856
+    },
+    {
+      "path": "models/GroundingDINO/matcher.py",
+      "sha": "daf43d8f1b92b2821773013dd0a36b8a969833f1",
+      "mode": "100644",
+      "bytes": 10987
+    },
+    {
+      "path": "models/GroundingDINO/mlp_loca.py",
+      "sha": "7d39aedb5072ed9ca7d55774304e7f40aea9a60d",
+      "mode": "100644",
+      "bytes": 546
+    },
+    {
+      "path": "models/GroundingDINO/ms_deform_attn.py",
+      "sha": "9d0877d45e94656d3745bd82c40b9110e42dfc85",
+      "mode": "100644",
+      "bytes": 15531
+    },
+    {
+      "path": "models/GroundingDINO/ops/MultiScaleDeformableAttention.cpython-310-x86_64-linux-gnu.so",
+      "sha": "9c2214caaa50112e7b047483dc6135186d4d3351",
+      "mode": "100755",
+      "bytes": 1103976
+    },
+    {
+      "path": "models/GroundingDINO/ops/MultiScaleDeformableAttention.egg-info/PKG-INFO",
+      "sha": "e7bb5e15ad8d36dc59d76c29ec06c187c20e36ed",
+      "mode": "100644",
+      "bytes": 239
+    },
+    {
+      "path": "models/GroundingDINO/ops/MultiScaleDeformableAttention.egg-info/SOURCES.txt",
+      "sha": "c8a56ef06d9d1e7fcb7519c71237737c56e6bee1",
+      "mode": "100644",
+      "bytes": 561
+    },
+    {
+      "path": "models/GroundingDINO/ops/MultiScaleDeformableAttention.egg-info/dependency_links.txt",
+      "sha": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "mode": "100644",
+      "bytes": 1
+    },
+    {
+      "path": "models/GroundingDINO/ops/MultiScaleDeformableAttention.egg-info/top_level.txt",
+      "sha": "25d8f7790d14d04a74c6acec779aedb3688ef630",
+      "mode": "100644",
+      "bytes": 48
+    },
+    {
+      "path": "models/GroundingDINO/ops/build/lib.linux-x86_64-cpython-310/MultiScaleDeformableAttention.cpython-310-x86_64-linux-gnu.so",
+      "sha": "9c2214caaa50112e7b047483dc6135186d4d3351",
+      "mode": "100755",
+      "bytes": 1103976
+    },
+    {
+      "path": "models/GroundingDINO/ops/build/lib.linux-x86_64-cpython-310/functions/__init__.py",
+      "sha": "8a2197bda3199aa32cafc5b9d396479609853dd2",
+      "mode": "100644",
+      "bytes": 598
+    },
+    {
+      "path": "models/GroundingDINO/ops/build/lib.linux-x86_64-cpython-310/functions/ms_deform_attn_func.py",
+      "sha": "8c5df8cf5d23aca963eec6c1133c180b37289607",
+      "mode": "100644",
+      "bytes": 3298
+    },
+    {
+      "path": "models/GroundingDINO/ops/build/lib.linux-x86_64-cpython-310/modules/__init__.py",
+      "sha": "f82cb1ad9d634a87b54ba6a71b58a230bcade5fe",
+      "mode": "100644",
+      "bytes": 584
+    },
+    {
+      "path": "models/GroundingDINO/ops/build/lib.linux-x86_64-cpython-310/modules/ms_deform_attn.py",
+      "sha": "0c22ac8b7611a7920115ce253bc9ef5510744dfd",
+      "mode": "100644",
+      "bytes": 6692
+    },
+    {
+      "path": "models/GroundingDINO/ops/build/lib.linux-x86_64-cpython-38/MultiScaleDeformableAttention.cpython-38-x86_64-linux-gnu.so",
+      "sha": "b1a03a003ca4bda2aef8a10c5af5dcfd0602e4ff",
+      "mode": "100755",
+      "bytes": 10781528
+    },
+    {
+      "path": "models/GroundingDINO/ops/build/lib.linux-x86_64-cpython-38/functions/__init__.py",
+      "sha": "8a2197bda3199aa32cafc5b9d396479609853dd2",
+      "mode": "100644",
+      "bytes": 598
+    },
+    {
+      "path": "models/GroundingDINO/ops/build/lib.linux-x86_64-cpython-38/functions/ms_deform_attn_func.py",
+      "sha": "8c5df8cf5d23aca963eec6c1133c180b37289607",
+      "mode": "100644",
+      "bytes": 3298
+    },
+    {
+      "path": "models/GroundingDINO/ops/build/lib.linux-x86_64-cpython-38/modules/__init__.py",
+      "sha": "f82cb1ad9d634a87b54ba6a71b58a230bcade5fe",
+      "mode": "100644",
+      "bytes": 584
+    },
+    {
+      "path": "models/GroundingDINO/ops/build/lib.linux-x86_64-cpython-38/modules/ms_deform_attn.py",
+      "sha": "0c22ac8b7611a7920115ce253bc9ef5510744dfd",
+      "mode": "100644",
+      "bytes": 6692
+    },
+    {
+      "path": "models/GroundingDINO/ops/build/lib.win-amd64-cpython-39/MultiScaleDeformableAttention.cp39-win_amd64.pyd",
+      "sha": "6a49b4f62dee6ba23ec6fb2f22d94741bd8a43ac",
+      "mode": "100644",
+      "bytes": 640000
+    },
+    {
+      "path": "models/GroundingDINO/ops/build/lib.win-amd64-cpython-39/functions/__init__.py",
+      "sha": "8a2197bda3199aa32cafc5b9d396479609853dd2",
+      "mode": "100644",
+      "bytes": 598
+    },
+    {
+      "path": "models/GroundingDINO/ops/build/lib.win-amd64-cpython-39/functions/ms_deform_attn_func.py",
+      "sha": "8c5df8cf5d23aca963eec6c1133c180b37289607",
+      "mode": "100644",
+      "bytes": 3298
+    },
+    {
+      "path": "models/GroundingDINO/ops/build/lib.win-amd64-cpython-39/modules/__init__.py",
+      "sha": "f82cb1ad9d634a87b54ba6a71b58a230bcade5fe",
+      "mode": "100644",
+      "bytes": 584
+    },
+    {
+      "path": "models/GroundingDINO/ops/build/lib.win-amd64-cpython-39/modules/ms_deform_attn.py",
+      "sha": "0c22ac8b7611a7920115ce253bc9ef5510744dfd",
+      "mode": "100644",
+      "bytes": 6692
+    },
+    {
+      "path": "models/GroundingDINO/ops/build/temp.linux-x86_64-cpython-310/home/pzhang/countingcode/CountGD-main-fusion/models/GroundingDINO/ops/src/cpu/ms_deform_attn_cpu.o",
+      "sha": "b763b19f67d5d287f50728a6fade45deea5aa2f2",
+      "mode": "100644",
+      "bytes": 2272
+    },
+    {
+      "path": "models/GroundingDINO/ops/build/temp.linux-x86_64-cpython-310/home/pzhang/countingcode/CountGD-main-fusion/models/GroundingDINO/ops/src/cuda/ms_deform_attn_cuda.o",
+      "sha": "a18e7e34a8cbf2128c4cf94cad3ea846cfe8f06d",
+      "mode": "100644",
+      "bytes": 1149624
+    },
+    {
+      "path": "models/GroundingDINO/ops/build/temp.linux-x86_64-cpython-310/home/pzhang/countingcode/CountGD-main-fusion/models/GroundingDINO/ops/src/vision.o",
+      "sha": "544f5b54581b2ef30953cfd4416d96b3a1601940",
+      "mode": "100644",
+      "bytes": 243672
+    },
+    {
+      "path": "models/GroundingDINO/ops/build/temp.linux-x86_64-cpython-38/home/pzhang/countingcode/CountGD-main-fusion/models/GroundingDINO/ops/src/cpu/ms_deform_attn_cpu.o",
+      "sha": "a81640407aff5ddd708a7bedaf4a0a86e24298d4",
+      "mode": "100644",
+      "bytes": 1693208
+    },
+    {
+      "path": "models/GroundingDINO/ops/build/temp.linux-x86_64-cpython-38/home/pzhang/countingcode/CountGD-main-fusion/models/GroundingDINO/ops/src/cuda/ms_deform_attn_cuda.o",
+      "sha": "6ddf770ec450d659474a1e467834b4771a1f9821",
+      "mode": "100644",
+      "bytes": 1149592
+    },
+    {
+      "path": "models/GroundingDINO/ops/build/temp.linux-x86_64-cpython-38/home/pzhang/countingcode/CountGD-main-fusion/models/GroundingDINO/ops/src/vision.o",
+      "sha": "ff62e76920b7c4c253d6c7acc223fd0c9d02913a",
+      "mode": "100644",
+      "bytes": 14382504
+    },
+    {
+      "path": "models/GroundingDINO/ops/build/temp.win-amd64-cpython-39/Release/opencounting/CountGD-main/models/GroundingDINO/ops/src/cpu/MultiScaleDeformableAttention.cp39-win_amd64.exp",
+      "sha": "186e5920d53fee48c72709e4d9630ccf791df6e7",
+      "mode": "100644",
+      "bytes": 25297
+    },
+    {
+      "path": "models/GroundingDINO/ops/build/temp.win-amd64-cpython-39/Release/opencounting/CountGD-main/models/GroundingDINO/ops/src/cpu/MultiScaleDeformableAttention.cp39-win_amd64.lib",
+      "sha": "73eaa80f94b37a1ef83b6255e709d8c58c9cf122",
+      "mode": "100644",
+      "bytes": 45356
+    },
+    {
+      "path": "models/GroundingDINO/ops/build/temp.win-amd64-cpython-39/Release/opencounting/CountGD-main/models/GroundingDINO/ops/src/cpu/ms_deform_attn_cpu.obj",
+      "sha": "7c6ddc37b24eed6ff8c0732000f2cba22813838d",
+      "mode": "100644",
+      "bytes": 15207576
+    },
+    {
+      "path": "models/GroundingDINO/ops/build/temp.win-amd64-cpython-39/Release/opencounting/CountGD-main/models/GroundingDINO/ops/src/cuda/ms_deform_attn_cuda.obj",
+      "sha": "139ce8bcb8615ee0b2968c3a4e2836c64b61f45c",
+      "mode": "100644",
+      "bytes": 1750307
+    },
+    {
+      "path": "models/GroundingDINO/ops/dist/MultiScaleDeformableAttention-1.0-py3.8-linux-x86_64.egg",
+      "sha": "736fd6192cff83742ad53d30332ff82bd53ef79d",
+      "mode": "100644",
+      "bytes": 3025039
+    },
+    {
+      "path": "models/GroundingDINO/ops/dist/MultiScaleDeformableAttention-1.0-py3.9-win-amd64.egg",
+      "sha": "0f2ccf6f56562aacd4825b07ab8d75a829690142",
+      "mode": "100644",
+      "bytes": 193643
+    },
+    {
+      "path": "models/GroundingDINO/ops/functions/__init__.py",
+      "sha": "8a2197bda3199aa32cafc5b9d396479609853dd2",
+      "mode": "100644",
+      "bytes": 598
+    },
+    {
+      "path": "models/GroundingDINO/ops/functions/__pycache__/__init__.cpython-310.pyc",
+      "sha": "28ef5211850ae0c09f775d26a49a1a7079167218",
+      "mode": "100644",
+      "bytes": 254
+    },
+    {
+      "path": "models/GroundingDINO/ops/functions/__pycache__/ms_deform_attn_func.cpython-310.pyc",
+      "sha": "aba5eae5760a033a1900f4930096e0aafd829605",
+      "mode": "100644",
+      "bytes": 2421
+    },
+    {
+      "path": "models/GroundingDINO/ops/functions/ms_deform_attn_func.py",
+      "sha": "8c5df8cf5d23aca963eec6c1133c180b37289607",
+      "mode": "100644",
+      "bytes": 3298
+    },
+    {
+      "path": "models/GroundingDINO/ops/modules/__init__.py",
+      "sha": "f82cb1ad9d634a87b54ba6a71b58a230bcade5fe",
+      "mode": "100644",
+      "bytes": 584
+    },
+    {
+      "path": "models/GroundingDINO/ops/modules/ms_deform_attn.py",
+      "sha": "0c22ac8b7611a7920115ce253bc9ef5510744dfd",
+      "mode": "100644",
+      "bytes": 6692
+    },
+    {
+      "path": "models/GroundingDINO/ops/setup.py",
+      "sha": "c76d823200c0a3bbad37444958e8af8889fe653e",
+      "mode": "100644",
+      "bytes": 2561
+    },
+    {
+      "path": "models/GroundingDINO/ops/src/cpu/ms_deform_attn_cpu.cpp",
+      "sha": "e1bf854de1f3860d20b6fef5c1a17817c268e70a",
+      "mode": "100644",
+      "bytes": 1256
+    },
+    {
+      "path": "models/GroundingDINO/ops/src/cpu/ms_deform_attn_cpu.h",
+      "sha": "81b7b58a3d9502bbb684dc84687a526dedf94cae",
+      "mode": "100644",
+      "bytes": 1139
+    },
+    {
+      "path": "models/GroundingDINO/ops/src/cuda/ms_deform_attn_cuda.cu",
+      "sha": "d6d583647cce987196d5ad1968a8a365a379e774",
+      "mode": "100644",
+      "bytes": 7316
+    },
+    {
+      "path": "models/GroundingDINO/ops/src/cuda/ms_deform_attn_cuda.h",
+      "sha": "c7ae53f99c820ce6193b608ad344550348a0b42c",
+      "mode": "100644",
+      "bytes": 1140
+    },
+    {
+      "path": "models/GroundingDINO/ops/src/cuda/ms_deform_im2col_cuda.cuh",
+      "sha": "6bc2acb7aea0eab2e9e91e769a16861e1652c284",
+      "mode": "100644",
+      "bytes": 54694
+    },
+    {
+      "path": "models/GroundingDINO/ops/src/ms_deform_attn.h",
+      "sha": "ac0ef2ec25f7d0ee51ca2d807b159ddf85652017",
+      "mode": "100644",
+      "bytes": 1838
+    },
+    {
+      "path": "models/GroundingDINO/ops/src/vision.cpp",
+      "sha": "2201f63a51dca16d0b31148ed2c9e8e47ec15bdc",
+      "mode": "100644",
+      "bytes": 799
+    },
+    {
+      "path": "models/GroundingDINO/ops/test.py",
+      "sha": "c3a1b918492835d45d19741b49754119047e5c5c",
+      "mode": "100644",
+      "bytes": 4066
+    },
+    {
+      "path": "models/GroundingDINO/positional_encoding_loca.py",
+      "sha": "9ca20f8e000c1f134b6d5108fe5ab626292a5519",
+      "mode": "100644",
+      "bytes": 940
+    },
+    {
+      "path": "models/GroundingDINO/transformer.py",
+      "sha": "51fb519b32c9edc4670f927729150705412fa7e8",
+      "mode": "100644",
+      "bytes": 37098
+    },
+    {
+      "path": "models/GroundingDINO/transformer_loca.py",
+      "sha": "f4096b3665779238b661e8067ccd5342691d0077",
+      "mode": "100644",
+      "bytes": 2686
+    },
+    {
+      "path": "models/GroundingDINO/transformer_vanilla.py",
+      "sha": "10c0920c1a217af5bb3e1b13077568035ab3b7b5",
+      "mode": "100644",
+      "bytes": 4020
+    },
+    {
+      "path": "models/GroundingDINO/utils.py",
+      "sha": "2164745c83e20555c9d08ae8936a57d6536330eb",
+      "mode": "100644",
+      "bytes": 10468
+    },
+    {
+      "path": "models/__init__.py",
+      "sha": "8b123bbf7ac35014e68a70c2056f1325389f0ecc",
+      "mode": "100644",
+      "bytes": 445
+    },
+    {
+      "path": "models/__pycache__/__init__.cpython-310.pyc",
+      "sha": "f676e27c14d0ad3e23674da8ab2280c680e5252b",
+      "mode": "100644",
+      "bytes": 346
+    },
+    {
+      "path": "models/__pycache__/registry.cpython-310.pyc",
+      "sha": "19f7ee1ad32f5ac975a60acefbe6f661188d2362",
+      "mode": "100644",
+      "bytes": 2095
+    },
+    {
+      "path": "models/registry.py",
+      "sha": "f438c6e3918a84cc2004b5da9c1d79d18cfb3118",
+      "mode": "100644",
+      "bytes": 1757
+    },
+    {
+      "path": "models_inference/GroundingDINO/__init__.py",
+      "sha": "2af819d61d589cfec2e0ca46612a7456f42b831a",
+      "mode": "100644",
+      "bytes": 823
+    },
+    {
+      "path": "models_inference/GroundingDINO/__pycache__/__init__.cpython-310.pyc",
+      "sha": "2dba04f37a13f78175de87f2ec6b5f1765fa9559",
+      "mode": "100644",
+      "bytes": 253
+    },
+    {
+      "path": "models_inference/GroundingDINO/__pycache__/bertwarper.cpython-310.pyc",
+      "sha": "9fc8084e9dde148d658abe9578b09dafdb4b8b6b",
+      "mode": "100644",
+      "bytes": 7221
+    },
+    {
+      "path": "models_inference/GroundingDINO/__pycache__/fuse_modules.cpython-310.pyc",
+      "sha": "74989ffcc5c41255484027036a734bdf42610f01",
+      "mode": "100644",
+      "bytes": 7779
+    },
+    {
+      "path": "models_inference/GroundingDINO/__pycache__/groundingdino.cpython-310.pyc",
+      "sha": "7964b5725e39ac3dd45ef8741410c14f3f6d12e2",
+      "mode": "100644",
+      "bytes": 34127
+    },
+    {
+      "path": "models_inference/GroundingDINO/__pycache__/matcher.cpython-310.pyc",
+      "sha": "e52d3403a12058d13c7d5af9ebb962b116bd97dd",
+      "mode": "100644",
+      "bytes": 6738
+    },
+    {
+      "path": "models_inference/GroundingDINO/__pycache__/ms_deform_attn.cpython-310.pyc",
+      "sha": "b9346e5a9bf715af86b7e5a4f9829f4ff6a06a37",
+      "mode": "100644",
+      "bytes": 11720
+    },
+    {
+      "path": "models_inference/GroundingDINO/__pycache__/transformer.cpython-310.pyc",
+      "sha": "439fc1d808d4fa0d354d8ba234093254b63a594f",
+      "mode": "100644",
+      "bytes": 19989
+    },
+    {
+      "path": "models_inference/GroundingDINO/__pycache__/transformer_vanilla.cpython-310.pyc",
+      "sha": "e7eff2a6ed245fa25a51cf1d539c16ac28a70625",
+      "mode": "100644",
+      "bytes": 3449
+    },
+    {
+      "path": "models_inference/GroundingDINO/__pycache__/utils.cpython-310.pyc",
+      "sha": "4e86b31db37f49c8e5b93ec99dd7465b5cf76c42",
+      "mode": "100644",
+      "bytes": 9571
+    },
+    {
+      "path": "models_inference/GroundingDINO/backbone/__init__.py",
+      "sha": "76e4b272b479a26c63d120c818c140870cd8c287",
+      "mode": "100644",
+      "bytes": 37
+    },
+    {
+      "path": "models_inference/GroundingDINO/backbone/__pycache__/__init__.cpython-310.pyc",
+      "sha": "e932a646be46fdf45344e2e85d147d278afea2db",
+      "mode": "100644",
+      "bytes": 252
+    },
+    {
+      "path": "models_inference/GroundingDINO/backbone/__pycache__/backbone.cpython-310.pyc",
+      "sha": "01d077d30ff23b527e7c2a04c01d181c41267c23",
+      "mode": "100644",
+      "bytes": 6248
+    },
+    {
+      "path": "models_inference/GroundingDINO/backbone/__pycache__/position_encoding.cpython-310.pyc",
+      "sha": "7cea04b360d9f40bcc9cd576e749881e78dfcb87",
+      "mode": "100644",
+      "bytes": 5151
+    },
+    {
+      "path": "models_inference/GroundingDINO/backbone/__pycache__/swin_transformer.cpython-310.pyc",
+      "sha": "7e0df4787af0b89d73771e1b0ec3867b12837bd0",
+      "mode": "100644",
+      "bytes": 20593
+    },
+    {
+      "path": "models_inference/GroundingDINO/backbone/backbone.py",
+      "sha": "c8340c723fad8e07e2fc62daaa3912487498814b",
+      "mode": "100644",
+      "bytes": 7972
+    },
+    {
+      "path": "models_inference/GroundingDINO/backbone/position_encoding.py",
+      "sha": "eac7e896bbe85a670824bfe8ef487d0535d5bd99",
+      "mode": "100644",
+      "bytes": 6866
+    },
+    {
+      "path": "models_inference/GroundingDINO/backbone/swin_transformer.py",
+      "sha": "affebbb7356ae2c01e23fa852d7105aab5b3a8f4",
+      "mode": "100644",
+      "bytes": 29341
+    },
+    {
+      "path": "models_inference/GroundingDINO/bertwarper.py",
+      "sha": "f0cf9779b270e1aead32845006f8b881fcba37ad",
+      "mode": "100644",
+      "bytes": 12242
+    },
+    {
+      "path": "models_inference/GroundingDINO/csrc/MsDeformAttn/ms_deform_attn.h",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "models_inference/GroundingDINO/csrc/MsDeformAttn/ms_deform_attn_cpu.cpp",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "models_inference/GroundingDINO/csrc/MsDeformAttn/ms_deform_attn_cpu.h",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "models_inference/GroundingDINO/csrc/MsDeformAttn/ms_deform_attn_cuda.cu",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "models_inference/GroundingDINO/csrc/MsDeformAttn/ms_deform_attn_cuda.h",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "models_inference/GroundingDINO/csrc/MsDeformAttn/ms_deform_im2col_cuda.cuh",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "models_inference/GroundingDINO/csrc/cuda_version.cu",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "models_inference/GroundingDINO/csrc/vision.cpp",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "models_inference/GroundingDINO/fuse_modules.py",
+      "sha": "2753b3ddee43c7a9fe28d1824db5d786e7e1ad59",
+      "mode": "100644",
+      "bytes": 11825
+    },
+    {
+      "path": "models_inference/GroundingDINO/groundingdino.py",
+      "sha": "686daaee1b75800ae245eb758ebac0bbfa51147e",
+      "mode": "100644",
+      "bytes": 53216
+    },
+    {
+      "path": "models_inference/GroundingDINO/matcher.py",
+      "sha": "daf43d8f1b92b2821773013dd0a36b8a969833f1",
+      "mode": "100644",
+      "bytes": 10987
+    },
+    {
+      "path": "models_inference/GroundingDINO/ms_deform_attn.py",
+      "sha": "9d0877d45e94656d3745bd82c40b9110e42dfc85",
+      "mode": "100644",
+      "bytes": 15531
+    },
+    {
+      "path": "models_inference/GroundingDINO/ops/functions/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "models_inference/GroundingDINO/ops/functions/ms_deform_attn_func.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "models_inference/GroundingDINO/ops/modules/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "models_inference/GroundingDINO/ops/modules/ms_deform_attn.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "models_inference/GroundingDINO/ops/setup.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "models_inference/GroundingDINO/ops/src/cpu/ms_deform_attn_cpu.cpp",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "models_inference/GroundingDINO/ops/src/cpu/ms_deform_attn_cpu.h",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "models_inference/GroundingDINO/ops/src/cuda/ms_deform_attn_cuda.cu",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "models_inference/GroundingDINO/ops/src/cuda/ms_deform_attn_cuda.h",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "models_inference/GroundingDINO/ops/src/cuda/ms_deform_im2col_cuda.cuh",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "models_inference/GroundingDINO/ops/src/ms_deform_attn.h",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "models_inference/GroundingDINO/ops/src/vision.cpp",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "models_inference/GroundingDINO/ops/test.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "models_inference/GroundingDINO/transformer.py",
+      "sha": "c881b704a43c7b50a01cb1ad4ad6915ab4fe3878",
+      "mode": "100644",
+      "bytes": 38122
+    },
+    {
+      "path": "models_inference/GroundingDINO/transformer_vanilla.py",
+      "sha": "10c0920c1a217af5bb3e1b13077568035ab3b7b5",
+      "mode": "100644",
+      "bytes": 4020
+    },
+    {
+      "path": "models_inference/GroundingDINO/utils.py",
+      "sha": "3c8e4b194290f178b45c68183c4113ebc768df39",
+      "mode": "100644",
+      "bytes": 10469
+    },
+    {
+      "path": "models_inference/__init__.py",
+      "sha": "8b123bbf7ac35014e68a70c2056f1325389f0ecc",
+      "mode": "100644",
+      "bytes": 445
+    },
+    {
+      "path": "models_inference/__pycache__/__init__.cpython-310.pyc",
+      "sha": "db1ffc4bb0a5dd2de7c6563a92f34d0cbb4cd7d5",
+      "mode": "100644",
+      "bytes": 356
+    },
+    {
+      "path": "models_inference/__pycache__/registry.cpython-310.pyc",
+      "sha": "c5ff9fcf7ac2db09797e879783a6f538660cd03b",
+      "mode": "100644",
+      "bytes": 2105
+    },
+    {
+      "path": "models_inference/registry.py",
+      "sha": "f438c6e3918a84cc2004b5da9c1d79d18cfb3118",
+      "mode": "100644",
+      "bytes": 1757
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "9fc4d13b15cf8313bdf96958be2b86642b7a5c4d",
+      "mode": "100644",
+      "bytes": 552
+    },
+    {
+      "path": "tools/GroundingDINO_SwinB_cfg.py",
+      "sha": "f490c4bbd598a35de43d36ceafcbd769e7ff21bf",
+      "mode": "100644",
+      "bytes": 1007
+    },
+    {
+      "path": "tools/GroundingDINO_SwinT_OGC.py",
+      "sha": "9158d5f6260ec74bded95377d382387430d7cd70",
+      "mode": "100644",
+      "bytes": 1006
+    },
+    {
+      "path": "tools/benchmark.py",
+      "sha": "1f3dd570e2c4f24eba0255587f9ed03eb8ba83dc",
+      "mode": "100644",
+      "bytes": 22673
+    },
+    {
+      "path": "tools/coco2odvg.py",
+      "sha": "f2384001b7407866de2c93c85acc88587237dcda",
+      "mode": "100644",
+      "bytes": 5635
+    },
+    {
+      "path": "tools/flickr30ke2odvg.py",
+      "sha": "b8ea91c77907b734280e751bd4f7bcddea9d7339",
+      "mode": "100644",
+      "bytes": 6546
+    },
+    {
+      "path": "tools/grit2odvg.py",
+      "sha": "761f26fdf4715848dd382a71f7ef029915edbee1",
+      "mode": "100644",
+      "bytes": 3861
+    },
+    {
+      "path": "tools/inference_on_a_image.py",
+      "sha": "ca64bb714bb2d7844f02ccd777b8625bde7fa37d",
+      "mode": "100644",
+      "bytes": 8401
+    },
+    {
+      "path": "tools/v3det2odvg.py",
+      "sha": "93dd95a9579f8cc73c62e7ec7b587afa5c1d172f",
+      "mode": "100644",
+      "bytes": 2170
+    },
+    {
+      "path": "util/__init__.py",
+      "sha": "168f9979a4623806934b0ff1102ac166704e7dec",
+      "mode": "100644",
+      "bytes": 71
+    },
+    {
+      "path": "util/__pycache__/__init__.cpython-310.pyc",
+      "sha": "c2386b3406cc4e73892df7e47bb2917f0d103747",
+      "mode": "100644",
+      "bytes": 170
+    },
+    {
+      "path": "util/__pycache__/box_ops.cpython-310.pyc",
+      "sha": "b8f7b2254dd475f7ddc8c7d9d37f2e8bc4707243",
+      "mode": "100644",
+      "bytes": 3862
+    },
+    {
+      "path": "util/__pycache__/get_param_dicts.cpython-310.pyc",
+      "sha": "df1c12b59d17b218a8f55901eb0d7b61eb210105",
+      "mode": "100644",
+      "bytes": 2432
+    },
+    {
+      "path": "util/__pycache__/logger.cpython-310.pyc",
+      "sha": "a8371e3bc3db46686034af6ced43d99614fb79ed",
+      "mode": "100644",
+      "bytes": 1854
+    },
+    {
+      "path": "util/__pycache__/misc.cpython-310.pyc",
+      "sha": "2aaf2af517d427e521e0fa1016bfdfa0747d3ac0",
+      "mode": "100644",
+      "bytes": 19312
+    },
+    {
+      "path": "util/__pycache__/slconfig.cpython-310.pyc",
+      "sha": "5a33147e3c0371a6fb58de3921222aeec91c67d9",
+      "mode": "100644",
+      "bytes": 13422
+    },
+    {
+      "path": "util/__pycache__/utils.cpython-310.pyc",
+      "sha": "73f11d1ab333cc0843ff3a8883087663dd9e47f1",
+      "mode": "100644",
+      "bytes": 18067
+    },
+    {
+      "path": "util/__pycache__/visualizer.cpython-310.pyc",
+      "sha": "fd7c3eddc166d4aae40f45705572ffd92f942300",
+      "mode": "100644",
+      "bytes": 4569
+    },
+    {
+      "path": "util/box_loss.py",
+      "sha": "c0f94a5b5804a5e6a613785249d92f71594f4ab7",
+      "mode": "100644",
+      "bytes": 3851
+    },
+    {
+      "path": "util/box_ops.py",
+      "sha": "99ba6d0f67d536aa77bbf787c5ef19aeb56a50df",
+      "mode": "100644",
+      "bytes": 3862
+    },
+    {
+      "path": "util/coco_id2name.json",
+      "sha": "52ad2e96e7974593e13ee56cd3eff0d22c59f96d",
+      "mode": "100644",
+      "bytes": 1332
+    },
+    {
+      "path": "util/get_param_dicts.py",
+      "sha": "5f96351e74f98557932393904f019df03b2cec9f",
+      "mode": "100644",
+      "bytes": 3338
+    },
+    {
+      "path": "util/get_tokenlizer.py",
+      "sha": "77873bcf4e098c194ef6182b8cbfdc2aa4e3d0ed",
+      "mode": "100644",
+      "bytes": 1378
+    },
+    {
+      "path": "util/logger.py",
+      "sha": "99d2fd8ef20b2d1354b3b5d3e6d8b4987e5c8ce2",
+      "mode": "100644",
+      "bytes": 2344
+    },
+    {
+      "path": "util/misc.py",
+      "sha": "4a3d759dea39fe8ad01f04d2bb19842b995f53e3",
+      "mode": "100644",
+      "bytes": 21792
+    },
+    {
+      "path": "util/plot_utils.py",
+      "sha": "af67acd9f7a3ad7ec61908adfa2c67acb734ca08",
+      "mode": "100644",
+      "bytes": 4658
+    },
+    {
+      "path": "util/slconfig.py",
+      "sha": "8064727596d57ccbe8e9f94dbb0bba9be732812a",
+      "mode": "100644",
+      "bytes": 14629
+    },
+    {
+      "path": "util/slio.py",
+      "sha": "8b8f4dad2441b8352ab7311dbf16019515441331",
+      "mode": "100644",
+      "bytes": 5402
+    },
+    {
+      "path": "util/static_data_path.py",
+      "sha": "88a075a848cb634113563b1bcaff6d7c5f6982e2",
+      "mode": "100644",
+      "bytes": 393
+    },
+    {
+      "path": "util/time_counter.py",
+      "sha": "19dc2e640bb0f19e686a5078d8e4d7db7ddaad96",
+      "mode": "100644",
+      "bytes": 1572
+    },
+    {
+      "path": "util/utils.py",
+      "sha": "8852c785f85969fd635e64854499ff731e82da1e",
+      "mode": "100644",
+      "bytes": 15621
+    },
+    {
+      "path": "util/vis_utils.py",
+      "sha": "7fca5785e7bd6b54909edca083e9fa13e6be18a5",
+      "mode": "100644",
+      "bytes": 2965
+    },
+    {
+      "path": "util/visualizer.py",
+      "sha": "5eb2a28d6593a5767ec6b78ce4cb482af344879b",
+      "mode": "100644",
+      "bytes": 4794
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}
