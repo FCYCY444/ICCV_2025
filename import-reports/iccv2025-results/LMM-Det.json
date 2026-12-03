@@ -1,0 +1,252 @@
+{
+  "folder": "LMM-Det",
+  "repo": "360CVGroup/LMM-Det",
+  "resolved_repo": "360CVGroup/LMM-Det",
+  "status": "imported",
+  "upstream_commit": "5c55e33f2b39413845529a4e8c2ed7cb6a62c4c4",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "9be40b2e01791f1c02a0a5458c07ba71391fb800b14e82f6fda52c8e49eb30e1",
+  "scope_paths": [],
+  "license_label": "Apache-2.0",
+  "source_file_count": 38,
+  "code_file_count": 24,
+  "source_bytes": 35690570,
+  "example_file": "llava/__init__.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha": "b7faf403d915ca307532bb0eb9cceaf0214e8e5b",
+      "mode": "100644",
+      "bytes": 4688
+    },
+    {
+      "path": "LICENSE",
+      "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "mode": "100644",
+      "bytes": 11357
+    },
+    {
+      "path": "README.md",
+      "sha": "bff12f6880e99944b3bf3628bf01eb80a464d863",
+      "mode": "100644",
+      "bytes": 3135
+    },
+    {
+      "path": "custom_data/custom_data.md",
+      "sha": "adc51d640a3cd9d587c8004464a9872fef64583e",
+      "mode": "100644",
+      "bytes": 728
+    },
+    {
+      "path": "deploy.sh",
+      "sha": "09d329b7aa31b31e337011545d57021223f73daf",
+      "mode": "100644",
+      "bytes": 515
+    },
+    {
+      "path": "evaluate.sh",
+      "sha": "0af0bda84d83efb5851d3cb8c7b3d44f37c28641",
+      "mode": "100644",
+      "bytes": 84
+    },
+    {
+      "path": "llava/__init__.py",
+      "sha": "b8b611a70dd01f0d74d5b01b391607f1513e535e",
+      "mode": "100644",
+      "bytes": 40
+    },
+    {
+      "path": "llava/constants.py",
+      "sha": "f66f3fbbb0f40101c6cbed344e5e0bf711248d96",
+      "mode": "100644",
+      "bytes": 7166
+    },
+    {
+      "path": "llava/conversation.py",
+      "sha": "4b377df9080e2e709177a150016bfab8494beff5",
+      "mode": "100644",
+      "bytes": 13262
+    },
+    {
+      "path": "llava/eval/cocoeval.py",
+      "sha": "25ced5989e4bdb04272df1c9325d8ceca6e27436",
+      "mode": "100644",
+      "bytes": 25912
+    },
+    {
+      "path": "llava/eval/eval_coco_result.py",
+      "sha": "5b9f8dbca2903c1b1d67b4675a3b36efe5fcfe34",
+      "mode": "100644",
+      "bytes": 1629
+    },
+    {
+      "path": "llava/eval/model_coco_owlv2.py",
+      "sha": "528c187d32eb4380e3874ec82c99d47ef7216485",
+      "mode": "100644",
+      "bytes": 10159
+    },
+    {
+      "path": "llava/mm_utils.py",
+      "sha": "2358e3a7c1e1e48007ec108c9128e6405b5792fb",
+      "mode": "100644",
+      "bytes": 5583
+    },
+    {
+      "path": "llava/model/__init__.py",
+      "sha": "d34af65467ce99c3bb0a4b2e0cc57f0ccf04788c",
+      "mode": "100644",
+      "bytes": 74
+    },
+    {
+      "path": "llava/model/apply_delta.py",
+      "sha": "666dd9691bde7d54ddf2871e311d6f621e29f099",
+      "mode": "100644",
+      "bytes": 1956
+    },
+    {
+      "path": "llava/model/builder.py",
+      "sha": "42e0a0a7a87f63051be952f3d8c8c2cb88987c18",
+      "mode": "100644",
+      "bytes": 7868
+    },
+    {
+      "path": "llava/model/consolidate.py",
+      "sha": "1e324210e229eeba23b75791bba82df7c6e639eb",
+      "mode": "100644",
+      "bytes": 914
+    },
+    {
+      "path": "llava/model/language_model/llava_llama.py",
+      "sha": "f3911472489e79a3bc98f8f682a630bdbc2f963a",
+      "mode": "100644",
+      "bytes": 5891
+    },
+    {
+      "path": "llava/model/language_model/llava_mpt.py",
+      "sha": "b6663fb076534c0cbf9ef92887bcdb2d77b41df9",
+      "mode": "100644",
+      "bytes": 3486
+    },
+    {
+      "path": "llava/model/llava_arch.py",
+      "sha": "68f2d930cbc4e03fe2e09cb9b767a4623ca4848e",
+      "mode": "100644",
+      "bytes": 14158
+    },
+    {
+      "path": "llava/model/make_delta.py",
+      "sha": "4ae55d59c2c8bab80299272314a41bbeb959d8ed",
+      "mode": "100644",
+      "bytes": 2257
+    },
+    {
+      "path": "llava/model/multimodal_encoder/builder.py",
+      "sha": "250c137e6138b773c291fdd3f0c0c6d6f04d54eb",
+      "mode": "100644",
+      "bytes": 702
+    },
+    {
+      "path": "llava/model/multimodal_encoder/clip_encoder.py",
+      "sha": "26fa764259cfd4999a94ca9039fef0685b6dc0a4",
+      "mode": "100644",
+      "bytes": 2702
+    },
+    {
+      "path": "llava/model/multimodal_encoder/owlv2_encoder.py",
+      "sha": "83e8c596b6902627ab82e09ccb6e390fd80454d5",
+      "mode": "100644",
+      "bytes": 3689
+    },
+    {
+      "path": "llava/model/multimodal_projector/builder.py",
+      "sha": "31cd4f48e6055cd6d00a162af30b1c8139e26b57",
+      "mode": "100644",
+      "bytes": 1437
+    },
+    {
+      "path": "llava/model/utils.py",
+      "sha": "2563f89c6cedf5e73508afec8f9979105df9b745",
+      "mode": "100644",
+      "bytes": 927
+    },
+    {
+      "path": "llava/utils.py",
+      "sha": "8f7163c0ba1d9a81d81a950bce61e0f0db06066e",
+      "mode": "100644",
+      "bytes": 3985
+    },
+    {
+      "path": "playground/data/eval/coco/answers/LMM-Det-stage4/8_0.jsonl",
+      "sha": "9cb30148d27cc03e1fbe44f79508bb4ac5e2dc06",
+      "mode": "100644",
+      "bytes": 2141636
+    },
+    {
+      "path": "playground/data/eval/coco/answers/LMM-Det-stage4/8_1.jsonl",
+      "sha": "3d2ebc1babb4d49c8a0f463f9d5fe92907cd80f3",
+      "mode": "100644",
+      "bytes": 2264435
+    },
+    {
+      "path": "playground/data/eval/coco/answers/LMM-Det-stage4/8_2.jsonl",
+      "sha": "c5b44ef4a9dd18116643ada2ce8fdf851c5cb179",
+      "mode": "100644",
+      "bytes": 2219535
+    },
+    {
+      "path": "playground/data/eval/coco/answers/LMM-Det-stage4/8_3.jsonl",
+      "sha": "85371b8083e2db022f2ae7c3429c1240a8b2dde8",
+      "mode": "100644",
+      "bytes": 2140597
+    },
+    {
+      "path": "playground/data/eval/coco/answers/LMM-Det-stage4/8_4.jsonl",
+      "sha": "9c950299e39970bb276ea0239bb26c79af5378c0",
+      "mode": "100644",
+      "bytes": 2174561
+    },
+    {
+      "path": "playground/data/eval/coco/answers/LMM-Det-stage4/8_5.jsonl",
+      "sha": "4dca20485452cb9ec3d55d173ca6fb92f3967d43",
+      "mode": "100644",
+      "bytes": 2360420
+    },
+    {
+      "path": "playground/data/eval/coco/answers/LMM-Det-stage4/8_6.jsonl",
+      "sha": "16d685ad31dd9e3caae278dc99093c6b742386a1",
+      "mode": "100644",
+      "bytes": 2267744
+    },
+    {
+      "path": "playground/data/eval/coco/answers/LMM-Det-stage4/8_7.jsonl",
+      "sha": "aaa2bee28f123d8970debac89e62b42f1e38f90c",
+      "mode": "100644",
+      "bytes": 2207893
+    },
+    {
+      "path": "playground/data/eval/coco/answers/LMM-Det-stage4/merge.jsonl",
+      "sha": "2ce493c3da2691717486755bcaa8ca8e04b257c6",
+      "mode": "100644",
+      "bytes": 17776821
+    },
+    {
+      "path": "pyproject.toml",
+      "sha": "f3f3ff49a6bf03df16a60d427ab8d6490220ecf3",
+      "mode": "100644",
+      "bytes": 1184
+    },
+    {
+      "path": "scripts/eval/eval_coco_model_w_sft_data.sh",
+      "sha": "0ae1a09c2d79e79a5b5a67d397577c1bcf88572b",
+      "mode": "100644",
+      "bytes": 1440
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}

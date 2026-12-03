@@ -1,0 +1,6 @@
+Original source: https://github.com/360CVGroup/LMM-Det
+Resolved source: https://github.com/360CVGroup/LMM-Det
+Imported upstream SHA: 5c55e33f2b39413845529a4e8c2ed7cb6a62c4c4
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
