@@ -1,0 +1,6 @@
+Original source: https://github.com/cshcma/ReMP-AD
+Resolved source: https://github.com/cshcma/ReMP-AD
+Imported upstream SHA: d3fbc46adfd91406859b90dece65c221343096c7
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03

@@ -1,0 +1,594 @@
+{
+  "folder": "ReMP-AD",
+  "repo": "cshcma/ReMP-AD",
+  "resolved_repo": "cshcma/ReMP-AD",
+  "status": "imported",
+  "upstream_commit": "d3fbc46adfd91406859b90dece65c221343096c7",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "b5f5d4deb750f732961c88112ba82a7247208881650782d6f622f24e4906eef4",
+  "scope_paths": [],
+  "license_label": "MIT",
+  "source_file_count": 95,
+  "code_file_count": 34,
+  "source_bytes": 2953927,
+  "example_file": "dataset.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha": "02d5a522c8f8b67b49ddc298b3c136aeea730a58",
+      "mode": "100644",
+      "bytes": 1067
+    },
+    {
+      "path": "README.md",
+      "sha": "dd59ffafd7c4a2b3eb0c09f657d53cfa063a0ff7",
+      "mode": "100644",
+      "bytes": 1956
+    },
+    {
+      "path": "bpe_simple_vocab_16e6.txt.gz",
+      "sha": "7b5088a527f720063f044eb928eee315f63b2fc0",
+      "mode": "100644",
+      "bytes": 1356917
+    },
+    {
+      "path": "config/mvtec.yaml",
+      "sha": "4f4225987bdbbe368d299ed1a39a3016c66f9e94",
+      "mode": "100644",
+      "bytes": 539
+    },
+    {
+      "path": "config/visa.yaml",
+      "sha": "6f2cc5a8f21117a071254543dd2e61ae16880bf6",
+      "mode": "100644",
+      "bytes": 519
+    },
+    {
+      "path": "data/mvtec.py",
+      "sha": "803dcfc471c8b796be71ff378c3b9a452a2e520b",
+      "mode": "100644",
+      "bytes": 1865
+    },
+    {
+      "path": "data/pcbbank.py",
+      "sha": "17b3e755bc65e7f79b236d09ba2fb544aa4d1369",
+      "mode": "100644",
+      "bytes": 1701
+    },
+    {
+      "path": "data/visa.py",
+      "sha": "6bc2318fa5798e8ab112e12e894a225ed6d10837",
+      "mode": "100644",
+      "bytes": 1772
+    },
+    {
+      "path": "dataset.py",
+      "sha": "c588361cf549de0f1cd215ea3b122bf392c4b20e",
+      "mode": "100644",
+      "bytes": 10687
+    },
+    {
+      "path": "few_shot.py",
+      "sha": "aebb0d8deff00a0e80de5e0e4078841f0a2eb232",
+      "mode": "100644",
+      "bytes": 2667
+    },
+    {
+      "path": "loss.py",
+      "sha": "f00e22710154766319f2cf015b33b38a42ceffff",
+      "mode": "100644",
+      "bytes": 3947
+    },
+    {
+      "path": "model.py",
+      "sha": "47e7f64b20eb6008b777edaf588c57f9930c7ca9",
+      "mode": "100644",
+      "bytes": 767
+    },
+    {
+      "path": "modules/ICTR.py",
+      "sha": "0a2ebd442c17717df01f446356e93288bad380e7",
+      "mode": "100644",
+      "bytes": 2628
+    },
+    {
+      "path": "modules/scoring.py",
+      "sha": "c7b0bb8956224699d5490d9c29499609932fba1c",
+      "mode": "100644",
+      "bytes": 6246
+    },
+    {
+      "path": "open_clip/__init__.py",
+      "sha": "088c86441ec71a241320de79b7b66a6afeb3a049",
+      "mode": "100644",
+      "bytes": 963
+    },
+    {
+      "path": "open_clip/bpe_simple_vocab_16e6.txt.gz",
+      "sha": "7b5088a527f720063f044eb928eee315f63b2fc0",
+      "mode": "100644",
+      "bytes": 1356917
+    },
+    {
+      "path": "open_clip/coca_model.py",
+      "sha": "72ae681a059f7e777562e5e7e774f75659ec767a",
+      "mode": "100644",
+      "bytes": 17824
+    },
+    {
+      "path": "open_clip/constants.py",
+      "sha": "a670bb3fab442baeb9af53b91c312e6982af57ee",
+      "mode": "100644",
+      "bytes": 116
+    },
+    {
+      "path": "open_clip/factory.py",
+      "sha": "b94aa5329c60c617c0913a80777e30e1b959831f",
+      "mode": "100644",
+      "bytes": 15355
+    },
+    {
+      "path": "open_clip/generation_utils.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "open_clip/hf_configs.py",
+      "sha": "e236222bafce0358445ea16953ca0b2d5a84758a",
+      "mode": "100644",
+      "bytes": 1675
+    },
+    {
+      "path": "open_clip/hf_model.py",
+      "sha": "fbccc812757bf10b122ff14096980e0e38d1d221",
+      "mode": "100644",
+      "bytes": 6298
+    },
+    {
+      "path": "open_clip/loss.py",
+      "sha": "4fbf61dacf8d16c22f9978459257d527408196b8",
+      "mode": "100644",
+      "bytes": 7943
+    },
+    {
+      "path": "open_clip/model.py",
+      "sha": "8516338b3e6a8b73416c4175cc4bb977595e3b69",
+      "mode": "100644",
+      "bytes": 17945
+    },
+    {
+      "path": "open_clip/model_configs/RN101-quickgelu.json",
+      "sha": "d0db2c161d13138788c4609d373b023b8454d624",
+      "mode": "100644",
+      "bytes": 388
+    },
+    {
+      "path": "open_clip/model_configs/RN101.json",
+      "sha": "b88b4d3acbaa701c614ab0ea65fc88fcfe289c32",
+      "mode": "100644",
+      "bytes": 364
+    },
+    {
+      "path": "open_clip/model_configs/RN50-quickgelu.json",
+      "sha": "8c2f91260cdeb043434dc1e893cce81d4ce7f0d1",
+      "mode": "100644",
+      "bytes": 389
+    },
+    {
+      "path": "open_clip/model_configs/RN50.json",
+      "sha": "33aa884d54fee0076c33676831e49d5e1ffcb8f2",
+      "mode": "100644",
+      "bytes": 364
+    },
+    {
+      "path": "open_clip/model_configs/RN50x16.json",
+      "sha": "3161e1a2c9a839161e652a4d729c2cdc971161db",
+      "mode": "100644",
+      "bytes": 365
+    },
+    {
+      "path": "open_clip/model_configs/RN50x4.json",
+      "sha": "e155237f8ce1026aaaeecc80751eabe6f329f0bb",
+      "mode": "100644",
+      "bytes": 365
+    },
+    {
+      "path": "open_clip/model_configs/RN50x64.json",
+      "sha": "f5aaa2ee3de21ddb03cbd12766a3419bf34898c7",
+      "mode": "100644",
+      "bytes": 370
+    },
+    {
+      "path": "open_clip/model_configs/ViT-B-16-plus-240.json",
+      "sha": "5bbd12bcd01f64d6d0a0aa8316b129327a0d169a",
+      "mode": "100644",
+      "bytes": 295
+    },
+    {
+      "path": "open_clip/model_configs/ViT-B-16-plus.json",
+      "sha": "5dc1e09baccef2b15055c1bffeb9903e760101c6",
+      "mode": "100644",
+      "bytes": 295
+    },
+    {
+      "path": "open_clip/model_configs/ViT-B-16.json",
+      "sha": "395eea77ec3907c0611531aba63459b193e67b9c",
+      "mode": "100644",
+      "bytes": 294
+    },
+    {
+      "path": "open_clip/model_configs/ViT-B-32-plus-256.json",
+      "sha": "2f09c857de9a4c01ae51297a7e2451984879f9de",
+      "mode": "100644",
+      "bytes": 295
+    },
+    {
+      "path": "open_clip/model_configs/ViT-B-32-quickgelu.json",
+      "sha": "ce6bd923593293ed50dfcfb28b73ca7403bcf3c5",
+      "mode": "100644",
+      "bytes": 318
+    },
+    {
+      "path": "open_clip/model_configs/ViT-B-32.json",
+      "sha": "07c8e28eb06fa1813ba932fe4eec668262d1c47f",
+      "mode": "100644",
+      "bytes": 294
+    },
+    {
+      "path": "open_clip/model_configs/ViT-H-14.json",
+      "sha": "3e3a7e934e7f02e41f4829996c4950e05f015a74",
+      "mode": "100644",
+      "bytes": 324
+    },
+    {
+      "path": "open_clip/model_configs/ViT-H-16.json",
+      "sha": "588485455fdf8193ec16474450b94e31c91ea93c",
+      "mode": "100644",
+      "bytes": 324
+    },
+    {
+      "path": "open_clip/model_configs/ViT-L-14-280.json",
+      "sha": "2262deaefa82792d35d73c0d7c8e620525092581",
+      "mode": "100644",
+      "bytes": 296
+    },
+    {
+      "path": "open_clip/model_configs/ViT-L-14-336.json",
+      "sha": "8d1f74c2639c3a3705df9865b9c08215675ddc97",
+      "mode": "100644",
+      "bytes": 296
+    },
+    {
+      "path": "open_clip/model_configs/ViT-L-14.json",
+      "sha": "d4a4bbb1dd4ed4edb317d3ace4f3ad13b211c241",
+      "mode": "100644",
+      "bytes": 296
+    },
+    {
+      "path": "open_clip/model_configs/ViT-L-16-320.json",
+      "sha": "fc2d13ca9ec7f0b56a886ddaf66c4a7ba7a442ba",
+      "mode": "100644",
+      "bytes": 296
+    },
+    {
+      "path": "open_clip/model_configs/ViT-L-16.json",
+      "sha": "82a1cedfa290adacbbdc02bc5d589734c22d41d3",
+      "mode": "100644",
+      "bytes": 296
+    },
+    {
+      "path": "open_clip/model_configs/ViT-M-16-alt.json",
+      "sha": "1a317aad8e02d9c26d2decc7cc49a18dfdf9e0d8",
+      "mode": "100644",
+      "bytes": 325
+    },
+    {
+      "path": "open_clip/model_configs/ViT-M-16.json",
+      "sha": "f2f3225a46e09237730a151d161f70c86b985172",
+      "mode": "100644",
+      "bytes": 294
+    },
+    {
+      "path": "open_clip/model_configs/ViT-M-32-alt.json",
+      "sha": "fd222aeac0f582ef6a1a33f1b3fec70a5b386ac0",
+      "mode": "100644",
+      "bytes": 294
+    },
+    {
+      "path": "open_clip/model_configs/ViT-M-32.json",
+      "sha": "4f718642821035d9776d1e006817d65ede074366",
+      "mode": "100644",
+      "bytes": 294
+    },
+    {
+      "path": "open_clip/model_configs/ViT-S-16-alt.json",
+      "sha": "a8c056555e4da3ba0d1475a61fc316362ecce76f",
+      "mode": "100644",
+      "bytes": 294
+    },
+    {
+      "path": "open_clip/model_configs/ViT-S-16.json",
+      "sha": "1d8504e59658803f3093e5b05de45f30a09b8185",
+      "mode": "100644",
+      "bytes": 294
+    },
+    {
+      "path": "open_clip/model_configs/ViT-S-32-alt.json",
+      "sha": "e1dfdec9824df09a2010e991ccfa1d9ee2f45807",
+      "mode": "100644",
+      "bytes": 294
+    },
+    {
+      "path": "open_clip/model_configs/ViT-S-32.json",
+      "sha": "9b8b4191b268de267268cfcb90fc01c6b9df07d8",
+      "mode": "100644",
+      "bytes": 294
+    },
+    {
+      "path": "open_clip/model_configs/ViT-bigG-14.json",
+      "sha": "2cfba479a2e8f3737e71ce240732bf3bc743d8b7",
+      "mode": "100644",
+      "bytes": 354
+    },
+    {
+      "path": "open_clip/model_configs/ViT-e-14.json",
+      "sha": "91a0fe14d25a107fb8ec48dd7faae313fd26ed7b",
+      "mode": "100644",
+      "bytes": 354
+    },
+    {
+      "path": "open_clip/model_configs/ViT-g-14.json",
+      "sha": "8c4b7325cc75b6112be7107d36ae2cb5762d9091",
+      "mode": "100644",
+      "bytes": 353
+    },
+    {
+      "path": "open_clip/model_configs/coca_ViT-B-32.json",
+      "sha": "7e7eb520a6a0096e5602d509ecd6186e278f4725",
+      "mode": "100644",
+      "bytes": 659
+    },
+    {
+      "path": "open_clip/model_configs/coca_ViT-L-14.json",
+      "sha": "3d5ca4ca2338540f06852df5ff35ea6277e64555",
+      "mode": "100644",
+      "bytes": 664
+    },
+    {
+      "path": "open_clip/model_configs/coca_base.json",
+      "sha": "cf8c6cecb78a49d7e7140145a0307cbd561077c2",
+      "mode": "100644",
+      "bytes": 669
+    },
+    {
+      "path": "open_clip/model_configs/coca_roberta-ViT-B-32.json",
+      "sha": "fb46354b95a17a46d7fcfd9d504e917ee6c1608c",
+      "mode": "100644",
+      "bytes": 517
+    },
+    {
+      "path": "open_clip/model_configs/convnext_base.json",
+      "sha": "bb6dba181d950ea5081155c90d47e72c94816b80",
+      "mode": "100644",
+      "bytes": 421
+    },
+    {
+      "path": "open_clip/model_configs/convnext_base_w.json",
+      "sha": "82ea7ae3659e5514f37ff982f0ab1141dff4bd18",
+      "mode": "100644",
+      "bytes": 422
+    },
+    {
+      "path": "open_clip/model_configs/convnext_base_w_320.json",
+      "sha": "0a07c4e16abaa4015ecc5f82ec845de16e1f9d88",
+      "mode": "100644",
+      "bytes": 422
+    },
+    {
+      "path": "open_clip/model_configs/convnext_large.json",
+      "sha": "c4a1fea73dbead71c218a0e74b9b15f9b252e3ef",
+      "mode": "100644",
+      "bytes": 423
+    },
+    {
+      "path": "open_clip/model_configs/convnext_large_d.json",
+      "sha": "ae8fed21b58e1a6a411daf8b792ee50f0ab42346",
+      "mode": "100644",
+      "bytes": 420
+    },
+    {
+      "path": "open_clip/model_configs/convnext_large_d_320.json",
+      "sha": "54c3df36a6f56ace0b12ada24c13058de96feed8",
+      "mode": "100644",
+      "bytes": 420
+    },
+    {
+      "path": "open_clip/model_configs/convnext_small.json",
+      "sha": "3592c2a5cd21aae8d2544931773cf7603f67ea28",
+      "mode": "100644",
+      "bytes": 422
+    },
+    {
+      "path": "open_clip/model_configs/convnext_tiny.json",
+      "sha": "ad11470f5ec40ffec771096971ce58d3d5b9249b",
+      "mode": "100644",
+      "bytes": 422
+    },
+    {
+      "path": "open_clip/model_configs/convnext_xlarge.json",
+      "sha": "2a909965932eef994177c829fefc2bdc1c219b3f",
+      "mode": "100644",
+      "bytes": 426
+    },
+    {
+      "path": "open_clip/model_configs/convnext_xxlarge.json",
+      "sha": "23a55a681c346d1a315d8a163c1cb6ad495e6a91",
+      "mode": "100644",
+      "bytes": 427
+    },
+    {
+      "path": "open_clip/model_configs/convnext_xxlarge_320.json",
+      "sha": "ac5134ca12cbaa97772cde059270d345386a74c7",
+      "mode": "100644",
+      "bytes": 427
+    },
+    {
+      "path": "open_clip/model_configs/mt5-base-ViT-B-32.json",
+      "sha": "58cad89cf0f446bbe15e4e25b1ac43424a828017",
+      "mode": "100644",
+      "bytes": 325
+    },
+    {
+      "path": "open_clip/model_configs/mt5-xl-ViT-H-14.json",
+      "sha": "b432810777ba7269dbb0e89edfe65cdd27e7d255",
+      "mode": "100644",
+      "bytes": 349
+    },
+    {
+      "path": "open_clip/model_configs/roberta-ViT-B-32.json",
+      "sha": "ed687d472a73bb2ac96025f355f80437ab14c260",
+      "mode": "100644",
+      "bytes": 343
+    },
+    {
+      "path": "open_clip/model_configs/swin_base_patch4_window7_224.json",
+      "sha": "bd6820f0cf2aa655e0a2723287f4b78895a58e6a",
+      "mode": "100644",
+      "bytes": 380
+    },
+    {
+      "path": "open_clip/model_configs/vit_medium_patch16_gap_256.json",
+      "sha": "8843eaf08cad16c3e7b5f496fd650715c9573f65",
+      "mode": "100644",
+      "bytes": 377
+    },
+    {
+      "path": "open_clip/model_configs/vit_relpos_medium_patch16_cls_224.json",
+      "sha": "ed217b202d5e6071c5307f4547c97ff4cfe2abd1",
+      "mode": "100644",
+      "bytes": 384
+    },
+    {
+      "path": "open_clip/model_configs/xlm-roberta-base-ViT-B-32.json",
+      "sha": "751bccc2c6fc41bc4ff20182de88d86739d518d9",
+      "mode": "100644",
+      "bytes": 327
+    },
+    {
+      "path": "open_clip/model_configs/xlm-roberta-large-ViT-H-14.json",
+      "sha": "31f271faa9bbb7a9da53900b483a4c00a16f3c4a",
+      "mode": "100644",
+      "bytes": 357
+    },
+    {
+      "path": "open_clip/modified_resnet.py",
+      "sha": "ea2c564f8a76ae77b1999710673f5ea676695b05",
+      "mode": "100644",
+      "bytes": 7216
+    },
+    {
+      "path": "open_clip/openai.py",
+      "sha": "cc4e13e876d6a7a3463b457e62c517cb063b1356",
+      "mode": "100644",
+      "bytes": 5446
+    },
+    {
+      "path": "open_clip/pretrained.py",
+      "sha": "87e7e527497d643fdf6ac931ac73b6e887a90d0d",
+      "mode": "100644",
+      "bytes": 14144
+    },
+    {
+      "path": "open_clip/push_to_hf_hub.py",
+      "sha": "23c0631c81dcb43829b7374fac09406ecefcb436",
+      "mode": "100644",
+      "bytes": 7660
+    },
+    {
+      "path": "open_clip/timm_model.py",
+      "sha": "dc71a693f9a42ec01fd88d307661bc382b4d05bc",
+      "mode": "100644",
+      "bytes": 5077
+    },
+    {
+      "path": "open_clip/tokenizer.py",
+      "sha": "23fcfcbcb4ca051ba5bba7520918693001999282",
+      "mode": "100644",
+      "bytes": 7411
+    },
+    {
+      "path": "open_clip/transform.py",
+      "sha": "4d90d4c71f9830a1f81a58f2efbb7e8be3876bb3",
+      "mode": "100644",
+      "bytes": 4807
+    },
+    {
+      "path": "open_clip/transformer.py",
+      "sha": "7b8945d993dcef9e97ab98ee19cefe8e7a94e50f",
+      "mode": "100644",
+      "bytes": 29566
+    },
+    {
+      "path": "open_clip/utils.py",
+      "sha": "51e80c5e296b24cae130ab0459baf268e0db7673",
+      "mode": "100644",
+      "bytes": 2223
+    },
+    {
+      "path": "open_clip/version.py",
+      "sha": "48aa744fb053599044caf0253b889b5cfe5b78e7",
+      "mode": "100644",
+      "bytes": 23
+    },
+    {
+      "path": "prompt_ensemble.py",
+      "sha": "6eb0eb65f8da8aa7934d8163c724ace748ccd931",
+      "mode": "100644",
+      "bytes": 2325
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "65e466b959d3a58ce05d46f3f3dbfbb26da180af",
+      "mode": "100644",
+      "bytes": 315
+    },
+    {
+      "path": "run_mvtec.sh",
+      "sha": "348994fd38da5ca9d17c458cf48dcb74787e6fe7",
+      "mode": "100644",
+      "bytes": 460
+    },
+    {
+      "path": "run_visa.sh",
+      "sha": "24bd5f7e4b99459d172f02f9ae7e89aeaea55206",
+      "mode": "100644",
+      "bytes": 107
+    },
+    {
+      "path": "simple_tokenizer.py",
+      "sha": "0a66286b7d5019c6e221932a813768038f839c91",
+      "mode": "100644",
+      "bytes": 4632
+    },
+    {
+      "path": "test.py",
+      "sha": "677bbe8c8a4cc637cc14b202a87fa831855be7ab",
+      "mode": "100644",
+      "bytes": 15261
+    },
+    {
+      "path": "train.py",
+      "sha": "b2a11ee7c01917f8132d0003cde77e6002a4e20d",
+      "mode": "100644",
+      "bytes": 8969
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}
