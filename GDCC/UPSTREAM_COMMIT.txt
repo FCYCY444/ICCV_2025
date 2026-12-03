@@ -1,0 +1,6 @@
+Original source: https://github.com/NUST-Machine-Intelligence-Laboratory/GDCC
+Resolved source: https://github.com/NUST-Machine-Intelligence-Laboratory/GDCC
+Imported upstream SHA: 1f7ecc877bc0c86f67e9bc9675a1fbb22c14e280
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03

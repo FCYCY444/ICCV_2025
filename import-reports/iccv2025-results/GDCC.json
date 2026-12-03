@@ -1,0 +1,534 @@
+{
+  "folder": "GDCC",
+  "repo": "NUST-Machine-Intelligence-Laboratory/GDCC",
+  "resolved_repo": "NUST-Machine-Intelligence-Laboratory/GDCC",
+  "status": "imported",
+  "upstream_commit": "1f7ecc877bc0c86f67e9bc9675a1fbb22c14e280",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "18e03e11d736f106d881e50025555e45813fd2825b33241d708e7736705f6feb",
+  "scope_paths": [],
+  "license_label": "MIT",
+  "source_file_count": 85,
+  "code_file_count": 73,
+  "source_bytes": 2631197,
+  "example_file": "run_layout_to_image.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": ".gitattributes",
+      "sha": "dfe0770424b2a19faf507a501ebfc23be8f54e7b",
+      "mode": "100644",
+      "bytes": 66
+    },
+    {
+      "path": ".gitignore",
+      "sha": "45602a1f547e5d21d42a965df19415d8be8e2bae",
+      "mode": "100644",
+      "bytes": 1882
+    },
+    {
+      "path": "LICENSE",
+      "sha": "d3aeb471b0ebde5883c86f55a7704154955cfac7",
+      "mode": "100644",
+      "bytes": 1065
+    },
+    {
+      "path": "README.md",
+      "sha": "5f2d6210e94224dc553abd68290756a5b6126ecc",
+      "mode": "100644",
+      "bytes": 4906
+    },
+    {
+      "path": "configs/data/coco_stuff_256x256.py",
+      "sha": "9094fa578a38be31aafa68b306a49a7e69b6d924",
+      "mode": "100644",
+      "bytes": 1515
+    },
+    {
+      "path": "configs/data/coco_stuff_512x512.py",
+      "sha": "94a51ff9a17c2121d861d8a83ed83fdfc8ca1500",
+      "mode": "100644",
+      "bytes": 1515
+    },
+    {
+      "path": "configs/data/nuimage_256x256.py",
+      "sha": "a1638e87b0d679b9f13a2afdbb37115596c7aa45",
+      "mode": "100644",
+      "bytes": 1474
+    },
+    {
+      "path": "configs/data/nuimage_512x512.py",
+      "sha": "b452982aae3f14bf07e85c87e1e533f825225fc8",
+      "mode": "100644",
+      "bytes": 1474
+    },
+    {
+      "path": "configs/mmdet_2.x_configs/_base_/datasets/cityscapes_detection.py",
+      "sha": "e341b59d6fa6265c2d17dc32aae2341871670a3d",
+      "mode": "100644",
+      "bytes": 1937
+    },
+    {
+      "path": "configs/mmdet_2.x_configs/_base_/datasets/cityscapes_instance.py",
+      "sha": "4e3c34e2c85b4fc2ba854e1b409af70dc2c34e94",
+      "mode": "100644",
+      "bytes": 1963
+    },
+    {
+      "path": "configs/mmdet_2.x_configs/_base_/datasets/coco_detection.py",
+      "sha": "149f590bb45fa65c29fd4c005e4a237d7dd2e117",
+      "mode": "100644",
+      "bytes": 1711
+    },
+    {
+      "path": "configs/mmdet_2.x_configs/_base_/datasets/coco_instance.py",
+      "sha": "9901a858414465d19d8ec6ced316b460166176b4",
+      "mode": "100644",
+      "bytes": 1737
+    },
+    {
+      "path": "configs/mmdet_2.x_configs/_base_/datasets/coco_instance_semantic.py",
+      "sha": "6c8bf07b278f615e7ff5e67490d7a92068574b5b",
+      "mode": "100644",
+      "bytes": 1922
+    },
+    {
+      "path": "configs/mmdet_2.x_configs/_base_/datasets/coco_panoptic.py",
+      "sha": "dbade7c0ac20141806b93f0ea7b5ca26d748246e",
+      "mode": "100644",
+      "bytes": 2079
+    },
+    {
+      "path": "configs/mmdet_2.x_configs/_base_/datasets/deepfashion.py",
+      "sha": "308b4b2ac4d9e3516ba4a57e9d3b6af91e97f24b",
+      "mode": "100644",
+      "bytes": 1888
+    },
+    {
+      "path": "configs/mmdet_2.x_configs/_base_/datasets/lvis_v0.5_instance.py",
+      "sha": "207e0053c24d73e05e78c764d05e65c102675320",
+      "mode": "100644",
+      "bytes": 786
+    },
+    {
+      "path": "configs/mmdet_2.x_configs/_base_/datasets/lvis_v1_instance.py",
+      "sha": "be791edd79495dce88d010eea63e33d398f242b0",
+      "mode": "100644",
+      "bytes": 736
+    },
+    {
+      "path": "configs/mmdet_2.x_configs/_base_/datasets/objects365v1_detection.py",
+      "sha": "8989b6f7c8ba8c743b9903abd55b1b8b626ffb3b",
+      "mode": "100644",
+      "bytes": 1714
+    },
+    {
+      "path": "configs/mmdet_2.x_configs/_base_/datasets/objects365v2_detection.py",
+      "sha": "99942c1cad6d0040fa719b44ac79e703ae62142f",
+      "mode": "100644",
+      "bytes": 1723
+    },
+    {
+      "path": "configs/mmdet_2.x_configs/_base_/datasets/openimages_detection.py",
+      "sha": "a65d30634adbdc7ce21c1bd24fed6c99adc50f09",
+      "mode": "100644",
+      "bytes": 2731
+    },
+    {
+      "path": "configs/mmdet_2.x_configs/_base_/datasets/voc0712.py",
+      "sha": "ae09acdd5c9580217815300abbad9f08b71b37ed",
+      "mode": "100644",
+      "bytes": 1916
+    },
+    {
+      "path": "configs/mmdet_2.x_configs/_base_/datasets/wider_face.py",
+      "sha": "d1d649be42bca2955fb56a784fe80bcc2fdce4e1",
+      "mode": "100644",
+      "bytes": 2011
+    },
+    {
+      "path": "configs/mmdet_2.x_configs/_base_/default_runtime.py",
+      "sha": "5b0b1452c0a625e331be7b1e6c5cf341cc91ff64",
+      "mode": "100644",
+      "bytes": 791
+    },
+    {
+      "path": "configs/mmdet_2.x_configs/_base_/models/ascend_retinanet_r50_fpn.py",
+      "sha": "9a18fd7f3530c53aac34f9537f009d8499623327",
+      "mode": "100644",
+      "bytes": 1779
+    },
+    {
+      "path": "configs/mmdet_2.x_configs/_base_/models/ascend_ssd300.py",
+      "sha": "1f91304016045f4efe7d9ef836aadb0d520c6101",
+      "mode": "100644",
+      "bytes": 1746
+    },
+    {
+      "path": "configs/mmdet_2.x_configs/_base_/models/cascade_mask_rcnn_r50_fpn.py",
+      "sha": "2902ccae5a8ffaa6ae9c49212b68a71035c83e60",
+      "mode": "100644",
+      "bytes": 6950
+    },
+    {
+      "path": "configs/mmdet_2.x_configs/_base_/models/cascade_rcnn_r50_fpn.py",
+      "sha": "42f74ae748a32bdce10ab9003fd45f87721d02ff",
+      "mode": "100644",
+      "bytes": 6325
+    },
+    {
+      "path": "configs/mmdet_2.x_configs/_base_/models/fast_rcnn_r50_fpn.py",
+      "sha": "9982fe0956d60022a2c702a824ffaff192e93e1e",
+      "mode": "100644",
+      "bytes": 2060
+    },
+    {
+      "path": "configs/mmdet_2.x_configs/_base_/models/faster_rcnn_r50_caffe_c4.py",
+      "sha": "dbf965afe3de8e91505cf5deeae0d32c55f93c4f",
+      "mode": "100644",
+      "bytes": 3827
+    },
+    {
+      "path": "configs/mmdet_2.x_configs/_base_/models/faster_rcnn_r50_caffe_dc5.py",
+      "sha": "a377a6f09664b5eca189fa77dcb47c69842fdbf2",
+      "mode": "100644",
+      "bytes": 3479
+    },
+    {
+      "path": "configs/mmdet_2.x_configs/_base_/models/faster_rcnn_r50_fpn.py",
+      "sha": "abd5a26d8323952c7f81a60b7e20b5bf2343bf48",
+      "mode": "100644",
+      "bytes": 3631
+    },
+    {
+      "path": "configs/mmdet_2.x_configs/_base_/models/mask_rcnn_r50_caffe_c4.py",
+      "sha": "122202e1a5d6b3367de9a8c632864cf168ca5b9d",
+      "mode": "100644",
+      "bytes": 4061
+    },
+    {
+      "path": "configs/mmdet_2.x_configs/_base_/models/mask_rcnn_r50_fpn.py",
+      "sha": "d1c259c96bf1ac63a843ec78b73f1b4dbfabc7a8",
+      "mode": "100644",
+      "bytes": 4054
+    },
+    {
+      "path": "configs/mmdet_2.x_configs/_base_/models/retinanet_r50_fpn.py",
+      "sha": "56e43fa7764cb0f48510415f21888ba0df0c6eb5",
+      "mode": "100644",
+      "bytes": 1767
+    },
+    {
+      "path": "configs/mmdet_2.x_configs/_base_/models/rpn_r50_caffe_c4.py",
+      "sha": "8b32ca99258e5ddf249d11eadcd46630d88bd55e",
+      "mode": "100644",
+      "bytes": 1788
+    },
+    {
+      "path": "configs/mmdet_2.x_configs/_base_/models/rpn_r50_fpn.py",
+      "sha": "edaf4d4b06b64b88a4ddd64419fc026e64a6af1d",
+      "mode": "100644",
+      "bytes": 1807
+    },
+    {
+      "path": "configs/mmdet_2.x_configs/_base_/models/ssd300.py",
+      "sha": "f17df010069e300f9f0b6eb456f87e61b8582787",
+      "mode": "100644",
+      "bytes": 1734
+    },
+    {
+      "path": "configs/mmdet_2.x_configs/_base_/schedules/schedule_1x.py",
+      "sha": "13b3783cbbe93b6c32bc415dc50f633dffa4aec7",
+      "mode": "100644",
+      "bytes": 319
+    },
+    {
+      "path": "configs/mmdet_2.x_configs/_base_/schedules/schedule_20e.py",
+      "sha": "00e859022156dcbef6501c04d03f335639f2c1f6",
+      "mode": "100644",
+      "bytes": 320
+    },
+    {
+      "path": "configs/mmdet_2.x_configs/_base_/schedules/schedule_2x.py",
+      "sha": "69dc9ee8080649ce3646b5775b0ca2e9c863d0f5",
+      "mode": "100644",
+      "bytes": 320
+    },
+    {
+      "path": "configs/mmdet_2.x_configs/cascade_rcnn/README.md",
+      "sha": "5a9e817618e1b5611ed90f21fa9708e61618f068",
+      "mode": "100644",
+      "bytes": 22245
+    },
+    {
+      "path": "configs/mmdet_2.x_configs/cascade_rcnn/cascade_mask_rcnn_r101_caffe_fpn_1x_coco.py",
+      "sha": "5ee6231034a2fccc42b11b99830f748091551851",
+      "mode": "100644",
+      "bytes": 230
+    },
+    {
+      "path": "configs/mmdet_2.x_configs/cascade_rcnn/cascade_mask_rcnn_r101_caffe_fpn_mstrain_3x_coco.py",
+      "sha": "1df87fc6f30b027f459f0d246987b9de67c4b6bd",
+      "mode": "100644",
+      "bytes": 238
+    },
+    {
+      "path": "configs/mmdet_2.x_configs/cascade_rcnn/cascade_mask_rcnn_r101_fpn_1x_coco.py",
+      "sha": "f59c155848d6a40ec31c4de880f7900d9067c6ab",
+      "mode": "100644",
+      "bytes": 205
+    },
+    {
+      "path": "configs/mmdet_2.x_configs/cascade_rcnn/cascade_mask_rcnn_r101_fpn_20e_coco.py",
+      "sha": "45ab7edffd33063022e95c6e2b44e503e69eda2c",
+      "mode": "100644",
+      "bytes": 206
+    },
+    {
+      "path": "configs/mmdet_2.x_configs/cascade_rcnn/cascade_mask_rcnn_r101_fpn_mstrain_3x_coco.py",
+      "sha": "1b20f167082d8927b59785dfd97d3652640c0e21",
+      "mode": "100644",
+      "bytes": 213
+    },
+    {
+      "path": "configs/mmdet_2.x_configs/cascade_rcnn/cascade_mask_rcnn_r50_caffe_fpn_1x_coco.py",
+      "sha": "12d37efc90ba33f59bb653f00f0166a0c548a5d4",
+      "mode": "100644",
+      "bytes": 1426
+    },
+    {
+      "path": "configs/mmdet_2.x_configs/cascade_rcnn/cascade_mask_rcnn_r50_caffe_fpn_mstrain_3x_coco.py",
+      "sha": "9fb817e82cf330cfa6b962fa88ad8c4eafb4899b",
+      "mode": "100644",
+      "bytes": 1631
+    },
+    {
+      "path": "configs/mmdet_2.x_configs/cascade_rcnn/cascade_mask_rcnn_r50_fpn_1x_coco.py",
+      "sha": "49ab539aa4cdf7c396b6f109efe2dc7a6d596a2a",
+      "mode": "100644",
+      "bytes": 182
+    },
+    {
+      "path": "configs/mmdet_2.x_configs/cascade_rcnn/cascade_mask_rcnn_r50_fpn_20e_coco.py",
+      "sha": "1296dc45dd89da9c0801e1242080c67957cace74",
+      "mode": "100644",
+      "bytes": 183
+    },
+    {
+      "path": "configs/mmdet_2.x_configs/cascade_rcnn/cascade_mask_rcnn_r50_fpn_mstrain_3x_coco.py",
+      "sha": "ed0c6d1a88d7c05105c741613d558f92f13b9a9a",
+      "mode": "100644",
+      "bytes": 110
+    },
+    {
+      "path": "configs/mmdet_2.x_configs/cascade_rcnn/cascade_mask_rcnn_x101_32x4d_fpn_1x_coco.py",
+      "sha": "06cbbe70dc84f25ba588e80d0061c634e63e94f9",
+      "mode": "100644",
+      "bytes": 427
+    },
+    {
+      "path": "configs/mmdet_2.x_configs/cascade_rcnn/cascade_mask_rcnn_x101_32x4d_fpn_20e_coco.py",
+      "sha": "4e352362b17919bb2ebfffb5b442292880cfb27a",
+      "mode": "100644",
+      "bytes": 428
+    },
+    {
+      "path": "configs/mmdet_2.x_configs/cascade_rcnn/cascade_mask_rcnn_x101_32x4d_fpn_mstrain_3x_coco.py",
+      "sha": "7d37d17dcb37c5d25cd3bcd3d207e4edab6667a1",
+      "mode": "100644",
+      "bytes": 435
+    },
+    {
+      "path": "configs/mmdet_2.x_configs/cascade_rcnn/cascade_mask_rcnn_x101_32x8d_fpn_mstrain_3x_coco.py",
+      "sha": "eeec1aa1aefabd12cd769eb039f26441b1bd584a",
+      "mode": "100644",
+      "bytes": 1878
+    },
+    {
+      "path": "configs/mmdet_2.x_configs/cascade_rcnn/cascade_mask_rcnn_x101_64x4d_fpn_1x_coco.py",
+      "sha": "7dbef5fa2a3a3d962df78ffb1b0b4357b783fd67",
+      "mode": "100644",
+      "bytes": 427
+    },
+    {
+      "path": "configs/mmdet_2.x_configs/cascade_rcnn/cascade_mask_rcnn_x101_64x4d_fpn_20e_coco.py",
+      "sha": "579b1aca49383f9d3874f4797bc1dbb2a1311e7c",
+      "mode": "100644",
+      "bytes": 428
+    },
+    {
+      "path": "configs/mmdet_2.x_configs/cascade_rcnn/cascade_mask_rcnn_x101_64x4d_fpn_mstrain_3x_coco.py",
+      "sha": "ed6cf4b53b709ecc81fc8a09d18e0f11e1ae8df5",
+      "mode": "100644",
+      "bytes": 435
+    },
+    {
+      "path": "configs/mmdet_2.x_configs/cascade_rcnn/cascade_rcnn_r101_caffe_fpn_1x_coco.py",
+      "sha": "1e90f4bb004798265af98489d6ed584a6a09d434",
+      "mode": "100644",
+      "bytes": 225
+    },
+    {
+      "path": "configs/mmdet_2.x_configs/cascade_rcnn/cascade_rcnn_r101_fpn_1x_coco.py",
+      "sha": "5c077760dd20dc5e00b3b2a1ca6de89347657231",
+      "mode": "100644",
+      "bytes": 200
+    },
+    {
+      "path": "configs/mmdet_2.x_configs/cascade_rcnn/cascade_rcnn_r101_fpn_20e_coco.py",
+      "sha": "b1719c25d59bc6dbe1c0ef71f08160057c21d5bf",
+      "mode": "100644",
+      "bytes": 201
+    },
+    {
+      "path": "configs/mmdet_2.x_configs/cascade_rcnn/cascade_rcnn_r50_caffe_fpn_1x_coco.py",
+      "sha": "696bcfb939e91c16898c2e039ec9a05d23105d1e",
+      "mode": "100644",
+      "bytes": 1389
+    },
+    {
+      "path": "configs/mmdet_2.x_configs/cascade_rcnn/cascade_rcnn_r50_fpn_1x_coco.py",
+      "sha": "87e21fbff82763caf0e14ba641493870a15578b1",
+      "mode": "100644",
+      "bytes": 178
+    },
+    {
+      "path": "configs/mmdet_2.x_configs/cascade_rcnn/cascade_rcnn_r50_fpn_20e_coco.py",
+      "sha": "6f886e1c407ff9376929a7092f82e5508d2b1ac9",
+      "mode": "100644",
+      "bytes": 149
+    },
+    {
+      "path": "configs/mmdet_2.x_configs/cascade_rcnn/cascade_rcnn_x101_32x4d_fpn_1x_coco.py",
+      "sha": "5ac02c10d743d0ce4b9cc4bb5f1e29cbc6aff06a",
+      "mode": "100644",
+      "bytes": 422
+    },
+    {
+      "path": "configs/mmdet_2.x_configs/cascade_rcnn/cascade_rcnn_x101_32x4d_fpn_20e_coco.py",
+      "sha": "486e45ead418d83a80224f241bc2355b82877640",
+      "mode": "100644",
+      "bytes": 423
+    },
+    {
+      "path": "configs/mmdet_2.x_configs/cascade_rcnn/cascade_rcnn_x101_64x4d_fpn_1x_coco.py",
+      "sha": "78229f0da3f5a1ac1dfc628821327efd5f34668d",
+      "mode": "100644",
+      "bytes": 446
+    },
+    {
+      "path": "configs/mmdet_2.x_configs/cascade_rcnn/cascade_rcnn_x101_64x4d_fpn_20e_coco.py",
+      "sha": "58812dec5a85d86d85b79d7b53ba33bc6327a815",
+      "mode": "100644",
+      "bytes": 447
+    },
+    {
+      "path": "configs/mmdet_2.x_configs/cascade_rcnn/metafile.yml",
+      "sha": "65863259cdd12d9cf46c2993b4578579d7dc884a",
+      "mode": "100644",
+      "bytes": 19093
+    },
+    {
+      "path": "configs/mmdet_2.x_configs/detr/README.md",
+      "sha": "9f2485d0f42771575b21bdca89f72d4cd99de0ce",
+      "mode": "100644",
+      "bytes": 3299
+    },
+    {
+      "path": "configs/mmdet_2.x_configs/detr/detr_r50_8x2_150e_coco.py",
+      "sha": "892447dec15f3ac0411c5b8d36725b84a40ecfec",
+      "mode": "100644",
+      "bytes": 5858
+    },
+    {
+      "path": "configs/mmdet_2.x_configs/detr/metafile.yml",
+      "sha": "45622cf9152c6461cd5924605de87c763009f491",
+      "mode": "100644",
+      "bytes": 971
+    },
+    {
+      "path": "images/overview.png",
+      "sha": "a84d6a27397d18f14539a34c673e61bc994a11b7",
+      "mode": "100644",
+      "bytes": 420014
+    },
+    {
+      "path": "images/qualitative_1.PNG",
+      "sha": "7e8770e4a3934cf60fa4c8dafa289693f6980f51",
+      "mode": "100644",
+      "bytes": 1504696
+    },
+    {
+      "path": "images/qualitative_2.PNG",
+      "sha": "142ba9c6c6855772bf7c64c508004805351317cd",
+      "mode": "100644",
+      "bytes": 500456
+    },
+    {
+      "path": "requirements/dev.txt",
+      "sha": "83677ce9a5131b6ed0bb5681c3e2778fba17ef4b",
+      "mode": "100644",
+      "bytes": 225
+    },
+    {
+      "path": "run_layout_to_image.py",
+      "sha": "955aa1a3283b41bf4f37bb527de9ac1d8f360875",
+      "mode": "100644",
+      "bytes": 5089
+    },
+    {
+      "path": "test_geodiffusion.py",
+      "sha": "cc0a5caf16cfe64d8459d5aa05879e397318ea38",
+      "mode": "100644",
+      "bytes": 4842
+    },
+    {
+      "path": "tools/dist_test.sh",
+      "sha": "e25be367641ca024a23c1a079e455ebd18897d13",
+      "mode": "100644",
+      "bytes": 327
+    },
+    {
+      "path": "tools/dist_test_512x512.sh",
+      "sha": "f78825705b76828b58015e77781d60a6873ff2b1",
+      "mode": "100644",
+      "bytes": 327
+    },
+    {
+      "path": "utils/data/coco_stuff.py",
+      "sha": "aec84fa7dbdae5b4711baaed6261ba55dc693d15",
+      "mode": "100644",
+      "bytes": 6521
+    },
+    {
+      "path": "utils/data/nuimage.py",
+      "sha": "cc49f6bb39d3343bcdee592a609753d94a3e4133",
+      "mode": "100644",
+      "bytes": 8689
+    },
+    {
+      "path": "utils/det_utils.py",
+      "sha": "1dabc23f4cd8c27c78c5eb3ab20383737cfe9f2a",
+      "mode": "100644",
+      "bytes": 12485
+    },
+    {
+      "path": "utils/generation_utils.py",
+      "sha": "fac80cc50f768ba02285ea86edc3f58d89bad146",
+      "mode": "100644",
+      "bytes": 6277
+    },
+    {
+      "path": "utils/misc.py",
+      "sha": "98bf4284dde4834cc3981fd1d6c5154776a6a569",
+      "mode": "100644",
+      "bytes": 11112
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}
