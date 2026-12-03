@@ -1,0 +1,540 @@
+{
+  "folder": "UnionCut",
+  "repo": "YFaris/UnionCut",
+  "resolved_repo": "YFaris/UnionCut",
+  "status": "imported",
+  "upstream_commit": "4a4481795fa4ac8e6a71e30f54ae3f10ea3703a0",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "f719326455a847263da064d6c094ec17ace58ee5eec31607649e7218fe96f8c0",
+  "scope_paths": [],
+  "license_label": "CC-BY-NC-SA-4.0",
+  "source_file_count": 86,
+  "code_file_count": 59,
+  "source_bytes": 8950319,
+  "example_file": "configs.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": "CRF/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "CRF/crf.py",
+      "sha": "f8164298800ddb5b4f72d9219d03a2e65955448b",
+      "mode": "100644",
+      "bytes": 1416
+    },
+    {
+      "path": "CutLER/MaskCut/maskcut.py",
+      "sha": "94733b6f2f734ef0a3760b013feac0fe6c3f9595",
+      "mode": "100644",
+      "bytes": 11749
+    },
+    {
+      "path": "CutLER/configs/cascade_mask_rcnn_R_50_FPN.yaml",
+      "sha": "371b6ded29e73ee6a581e529b8eb9116fd1cb0f2",
+      "mode": "100644",
+      "bytes": 1341
+    },
+    {
+      "path": "CutLER/configs/cascade_mask_rcnn_R_50_FPN_self_train.yaml",
+      "sha": "e1903a368b3688111d437237e72c799522e600e2",
+      "mode": "100644",
+      "bytes": 1485
+    },
+    {
+      "path": "CutLER/third_party/UnionSeg/DataLoader.py",
+      "sha": "a376472e3d7db91dac27b3e28aff62ef00b2f421",
+      "mode": "100644",
+      "bytes": 7388
+    },
+    {
+      "path": "CutLER/third_party/UnionSeg/NCut.py",
+      "sha": "af00692e750a76b42c366ae851406156b6373b3b",
+      "mode": "100644",
+      "bytes": 6504
+    },
+    {
+      "path": "CutLER/third_party/UnionSeg/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "CutLER/third_party/UnionSeg/augmentations.py",
+      "sha": "a04e4d0e68a56120bf9d6b8b4b88b1918b35c3b3",
+      "mode": "100644",
+      "bytes": 3176
+    },
+    {
+      "path": "CutLER/third_party/UnionSeg/configs.py",
+      "sha": "376c344cd7c8d6e1e7197cc8ce1c7e4a3cf12d0a",
+      "mode": "100644",
+      "bytes": 653
+    },
+    {
+      "path": "CutLER/third_party/UnionSeg/crf.py",
+      "sha": "f8164298800ddb5b4f72d9219d03a2e65955448b",
+      "mode": "100644",
+      "bytes": 1416
+    },
+    {
+      "path": "CutLER/third_party/UnionSeg/geometric_transforms.py",
+      "sha": "66cc6f8ab17d49e20a236e3ab3ab7c98611d47c7",
+      "mode": "100644",
+      "bytes": 5182
+    },
+    {
+      "path": "CutLER/third_party/UnionSeg/inference.py",
+      "sha": "43eda44dcb448c5cf9fe3e3dbc639bf0db60ef24",
+      "mode": "100644",
+      "bytes": 44407
+    },
+    {
+      "path": "CutLER/third_party/UnionSeg/model.py",
+      "sha": "dab04309d92a37702d4a4a430b802c6f6e9bdc71",
+      "mode": "100644",
+      "bytes": 5806
+    },
+    {
+      "path": "CutLER/third_party/UnionSeg/module/decoder_weights_niter600.pt",
+      "sha": "0987efe830b6d9154e37cc0ed54c5af3fa8b6b7b",
+      "mode": "100644",
+      "bytes": 3262
+    },
+    {
+      "path": "CutLER/third_party/UnionSeg/train.py",
+      "sha": "c34f15a72e63a33863e18443e2f313e3afa0a9dc",
+      "mode": "100644",
+      "bytes": 5233
+    },
+    {
+      "path": "CutLER/third_party/UnionSeg/utils.py",
+      "sha": "5b372100981c3c8b1cc623a55c8da60deda9f7e8",
+      "mode": "100644",
+      "bytes": 30545
+    },
+    {
+      "path": "CutLER/third_party/UnionSeg/vision_transformer.py",
+      "sha": "92ea2130d27658b106d310582c95f40dea3a71a9",
+      "mode": "100644",
+      "bytes": 11879
+    },
+    {
+      "path": "Evaluation/CorLoc.py",
+      "sha": "6ba701705ea6fc596838b9ec20d6ecb31ed1cae1",
+      "mode": "100644",
+      "bytes": 8862
+    },
+    {
+      "path": "Evaluation/saliency_metrics.py",
+      "sha": "8f78a93fee8bc105e6b56562b8935cf1ef380979",
+      "mode": "100644",
+      "bytes": 4472
+    },
+    {
+      "path": "LICENSE",
+      "sha": "cbe5ad1670406e4402217edfb82d2c56af7e8631",
+      "mode": "100644",
+      "bytes": 20849
+    },
+    {
+      "path": "README.md",
+      "sha": "25153968f8a3cfe4f72b854007f316758491943d",
+      "mode": "100644",
+      "bytes": 15101
+    },
+    {
+      "path": "UnionCut/AttentionVisual.py",
+      "sha": "395b3b259277a9c80f7e56f31155cae37441514a",
+      "mode": "100644",
+      "bytes": 30896
+    },
+    {
+      "path": "UnionCut/CythonGraphCut.cpython-311-x86_64-linux-gnu.so",
+      "sha": "a581c3517a6ebae46cf691b1cc71151fa9818523",
+      "mode": "100644",
+      "bytes": 280576
+    },
+    {
+      "path": "UnionCut/DINOinference.py",
+      "sha": "15a525f373b2557030f2554753d55d5f105e6ed5",
+      "mode": "100644",
+      "bytes": 50727
+    },
+    {
+      "path": "UnionCut/DINOinferenceCython.py",
+      "sha": "d720deabf8b23d80c80a040ee38a51028429337c",
+      "mode": "100644",
+      "bytes": 28316
+    },
+    {
+      "path": "UnionCut/NCut.py",
+      "sha": "6df58fe24dc18c83b29df99cdde42f4258283992",
+      "mode": "100644",
+      "bytes": 6331
+    },
+    {
+      "path": "UnionCut/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "UnionCut/demo/000010.jpg",
+      "sha": "075105ea0bcce3aa625672921248b5048d576276",
+      "mode": "100644",
+      "bytes": 105473
+    },
+    {
+      "path": "UnionCut/demo/000010_mask.jpg",
+      "sha": "9a098ce557268ee62744ce8eca443afd084d523e",
+      "mode": "100644",
+      "bytes": 13339
+    },
+    {
+      "path": "UnionCut/demo/000010_union.jpg",
+      "sha": "3df7e56a70069b6569e1487b8360d2dfeaf1d3db",
+      "mode": "100644",
+      "bytes": 914
+    },
+    {
+      "path": "UnionCut/demo/000031.jpg",
+      "sha": "9e4254afab3d028a50fb8828815e9038b7ccf0bd",
+      "mode": "100644",
+      "bytes": 109557
+    },
+    {
+      "path": "UnionCut/demo/000031_mask.jpg",
+      "sha": "44259906604a1f660cdbb1696ee48097f763a490",
+      "mode": "100644",
+      "bytes": 11075
+    },
+    {
+      "path": "UnionCut/demo/000031_union.jpg",
+      "sha": "19b660f44c84d103f13f183d81ab0a59efb6cf7f",
+      "mode": "100644",
+      "bytes": 768
+    },
+    {
+      "path": "UnionCut/demo/000559.jpg",
+      "sha": "d2f0f92b64ef2a2f80b59bdc1c1e11bd8c14601a",
+      "mode": "100644",
+      "bytes": 74217
+    },
+    {
+      "path": "UnionCut/demo/000559_mask.jpg",
+      "sha": "47dd06f73d9e331a9aadcaeb63ea447401da8d6c",
+      "mode": "100644",
+      "bytes": 22933
+    },
+    {
+      "path": "UnionCut/demo/000559_union.jpg",
+      "sha": "6af314d7d72d37af656d34aabc3f2913aa764298",
+      "mode": "100644",
+      "bytes": 1061
+    },
+    {
+      "path": "UnionCut/utils.py",
+      "sha": "9586250123a125a83ea2679e121b1b0ef8089916",
+      "mode": "100644",
+      "bytes": 28039
+    },
+    {
+      "path": "UnionCut/vision_transformer.py",
+      "sha": "92ea2130d27658b106d310582c95f40dea3a71a9",
+      "mode": "100644",
+      "bytes": 11879
+    },
+    {
+      "path": "UnionSeg/DataLoader.py",
+      "sha": "3e2f1e3a93addc87358d454b73e06d1002dee55f",
+      "mode": "100644",
+      "bytes": 7423
+    },
+    {
+      "path": "UnionSeg/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "UnionSeg/augmentations.py",
+      "sha": "a04e4d0e68a56120bf9d6b8b4b88b1918b35c3b3",
+      "mode": "100644",
+      "bytes": 3176
+    },
+    {
+      "path": "UnionSeg/demo/000010.jpg",
+      "sha": "075105ea0bcce3aa625672921248b5048d576276",
+      "mode": "100644",
+      "bytes": 105473
+    },
+    {
+      "path": "UnionSeg/demo/000010_mask.jpg",
+      "sha": "56006459246f2f63e7157e56be8e4743d3cb8d36",
+      "mode": "100644",
+      "bytes": 16492
+    },
+    {
+      "path": "UnionSeg/demo/000010_union.jpg",
+      "sha": "781685e2049f35f5dfb6a14e169710306fcdd726",
+      "mode": "100644",
+      "bytes": 2150
+    },
+    {
+      "path": "UnionSeg/demo/000031.jpg",
+      "sha": "9e4254afab3d028a50fb8828815e9038b7ccf0bd",
+      "mode": "100644",
+      "bytes": 109557
+    },
+    {
+      "path": "UnionSeg/demo/000031_mask.jpg",
+      "sha": "a89494d235da4c701d68e79389fa1363de4be5b0",
+      "mode": "100644",
+      "bytes": 13136
+    },
+    {
+      "path": "UnionSeg/demo/000031_union.jpg",
+      "sha": "de806765c6235ec63ea1c903afaaa43828c02afe",
+      "mode": "100644",
+      "bytes": 2358
+    },
+    {
+      "path": "UnionSeg/geometric_transforms.py",
+      "sha": "66cc6f8ab17d49e20a236e3ab3ab7c98611d47c7",
+      "mode": "100644",
+      "bytes": 5182
+    },
+    {
+      "path": "UnionSeg/inference.py",
+      "sha": "c386df2a235069ec5b8246985374234537a26d5d",
+      "mode": "100644",
+      "bytes": 46382
+    },
+    {
+      "path": "UnionSeg/model.py",
+      "sha": "ad1521359ddaa7757572b07e8c18084c9fe2c24c",
+      "mode": "100644",
+      "bytes": 5993
+    },
+    {
+      "path": "UnionSeg/module/decoder_weights_niter600.pt",
+      "sha": "0987efe830b6d9154e37cc0ed54c5af3fa8b6b7b",
+      "mode": "100644",
+      "bytes": 3262
+    },
+    {
+      "path": "UnionSeg/train.py",
+      "sha": "5df8af6406cd38bf21f0a18a9a1221f7a1b3efe2",
+      "mode": "100644",
+      "bytes": 5848
+    },
+    {
+      "path": "UnionSeg/utils.py",
+      "sha": "5a036ab64358d0c122e566d160de6658dcdfeb46",
+      "mode": "100644",
+      "bytes": 2609
+    },
+    {
+      "path": "configs.py",
+      "sha": "c221fe596eed732e50c13cb0095b13228ce0345c",
+      "mode": "100644",
+      "bytes": 642
+    },
+    {
+      "path": "doc/UnionCut_framework.png",
+      "sha": "23a9947a1afaa719f47e8ee25c29a9ebb5854764",
+      "mode": "100644",
+      "bytes": 2197952
+    },
+    {
+      "path": "doc/demo.png",
+      "sha": "7efe23ffe144a03b6ebe91d0f61bc34e6454b672",
+      "mode": "100644",
+      "bytes": 5225378
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "ece8538814a78f9aa94dcdaaefc6d5d6404414a9",
+      "mode": "100644",
+      "bytes": 283
+    },
+    {
+      "path": "tools/CascadeMaskRCNN/Base-RCNN-FPN.yaml",
+      "sha": "3e020f2e7b2f26765be317f907126a1556621abf",
+      "mode": "100644",
+      "bytes": 1318
+    },
+    {
+      "path": "tools/CascadeMaskRCNN/augmentation_impl.py",
+      "sha": "9cf0d4f4a71698c46af38dbbadf7dfe86a0b0626",
+      "mode": "100644",
+      "bytes": 23233
+    },
+    {
+      "path": "tools/CascadeMaskRCNN/boxes.py",
+      "sha": "783181349ea7c4d81ee6ec7e7b1f1a1c05cc2bee",
+      "mode": "100644",
+      "bytes": 1248
+    },
+    {
+      "path": "tools/CascadeMaskRCNN/build.py",
+      "sha": "b10482ed94e869c465975ae6ecae69a467189549",
+      "mode": "100644",
+      "bytes": 943
+    },
+    {
+      "path": "tools/CascadeMaskRCNN/cascade_mask_rcnn_R_50_FPN_demo.yaml",
+      "sha": "196ad4bc09b2029ae12bb686fb01791625d9f843",
+      "mode": "100644",
+      "bytes": 1371
+    },
+    {
+      "path": "tools/CascadeMaskRCNN/custom_cascade_rcnn.py",
+      "sha": "2492e091570470ac7aecdf40450622424b46dce5",
+      "mode": "100644",
+      "bytes": 15434
+    },
+    {
+      "path": "tools/CascadeMaskRCNN/cutler_config.py",
+      "sha": "344ea05de6d647661c63a4e7ecee4c677e1ce7b0",
+      "mode": "100644",
+      "bytes": 603
+    },
+    {
+      "path": "tools/CascadeMaskRCNN/defaults.py",
+      "sha": "f815451a499feb6334077be5acea07b692a7db7d",
+      "mode": "100644",
+      "bytes": 3566
+    },
+    {
+      "path": "tools/CascadeMaskRCNN/demo.py",
+      "sha": "6a25341bf43033868c59c09aea5d4f6eb4db6bac",
+      "mode": "100644",
+      "bytes": 5472
+    },
+    {
+      "path": "tools/CascadeMaskRCNN/fast_rcnn.py",
+      "sha": "5342d62808be05e1ad5a5800ba42e4d58fa1ffcd",
+      "mode": "100644",
+      "bytes": 26235
+    },
+    {
+      "path": "tools/CascadeMaskRCNN/h5_generation.py",
+      "sha": "84cc33208d13aec6fb41b77397cfb3b876eb8fa3",
+      "mode": "100644",
+      "bytes": 7514
+    },
+    {
+      "path": "tools/CascadeMaskRCNN/predictor.py",
+      "sha": "454ebfd0c66159dc1fbadfdfd56cb44a4d524a6a",
+      "mode": "100644",
+      "bytes": 7823
+    },
+    {
+      "path": "tools/CascadeMaskRCNN/rcnn.py",
+      "sha": "2e17f3b869926c26eb975e5d7f2efd4f916555e5",
+      "mode": "100644",
+      "bytes": 14094
+    },
+    {
+      "path": "tools/CascadeMaskRCNN/roi_heads.py",
+      "sha": "3f54e4a220dd59e2747221d1f3fe62c52e89179e",
+      "mode": "100644",
+      "bytes": 40419
+    },
+    {
+      "path": "tools/CascadeMaskRCNN/transform.py",
+      "sha": "443a997d0648825c5722e9ddca4856c7ff8b1415",
+      "mode": "100644",
+      "bytes": 12864
+    },
+    {
+      "path": "tools/PseudoMaskGeneration/COCO20K/MultiProcess_TokenUnionCut_COCO20K_pseudo_mask_generation.py",
+      "sha": "52560b28ccc4ffa76a76cf4028c6e71dfe43eabf",
+      "mode": "100644",
+      "bytes": 5342
+    },
+    {
+      "path": "tools/PseudoMaskGeneration/COCO20K/MultiProcess_TokenUnionSeg_COCO20K_pseudo_mask_generation.py",
+      "sha": "cf23046ccd905f4e34eaee3857685edf5b0587d4",
+      "mode": "100644",
+      "bytes": 5138
+    },
+    {
+      "path": "tools/PseudoMaskGeneration/DUTS-OMRON/MultiProcess_TokenUnionCut_DUTS-OMRON_pseudo_mask_generation.py",
+      "sha": "2acb241c22140be8b0860e769de921bbce375ba1",
+      "mode": "100644",
+      "bytes": 5341
+    },
+    {
+      "path": "tools/PseudoMaskGeneration/DUTS-OMRON/MultiProcess_TokenUnionSeg_DUTS-OMRON_pseudo_mask_generation.py",
+      "sha": "abce171ef96156cbd059e49dc134721bc9a9473d",
+      "mode": "100644",
+      "bytes": 5132
+    },
+    {
+      "path": "tools/PseudoMaskGeneration/DUTS-TE/MultiProcess_TokenUnionCut_DUTS_TE_pseudo_mask_generation.py",
+      "sha": "01767546d45aaa44e5edeeb853afe7f76527b651",
+      "mode": "100644",
+      "bytes": 5292
+    },
+    {
+      "path": "tools/PseudoMaskGeneration/DUTS-TE/MultiProcess_TokenUnionSeg_DUTS_TE_pseudo_mask_generation.py",
+      "sha": "dd6bda36c16a935d4112e437a701efc9d4b5d73e",
+      "mode": "100644",
+      "bytes": 5061
+    },
+    {
+      "path": "tools/PseudoMaskGeneration/DUTS-TR/MultiProcess_TokenUnionCut_DUTS_TR_pseudo_mask_generation.py",
+      "sha": "aabc28e266ca403af709b994d2d0396ddf35f944",
+      "mode": "100644",
+      "bytes": 5293
+    },
+    {
+      "path": "tools/PseudoMaskGeneration/ECSSD/MultiProcess_TokenUnionCut_ECSSD_pseudo_mask_generation.py",
+      "sha": "f7a95c26904a4f3c7eb0736c8a1a0f564f65df99",
+      "mode": "100644",
+      "bytes": 5253
+    },
+    {
+      "path": "tools/PseudoMaskGeneration/ECSSD/MultiProcess_TokenUnionSeg_ECSSD_pseudo_mask_generation.py",
+      "sha": "ca455a63353437f1753859772fcc32891da107d4",
+      "mode": "100644",
+      "bytes": 5022
+    },
+    {
+      "path": "tools/PseudoMaskGeneration/VOC07/MultiProcess_TokenUnionCut_VOC2007_pseudo_mask_generation.py",
+      "sha": "46ae6529e9fd0fba1f270570fdf9a899f1159904",
+      "mode": "100644",
+      "bytes": 5392
+    },
+    {
+      "path": "tools/PseudoMaskGeneration/VOC07/MultiProcess_TokenUnionSeg_VOC2007_pseudo_mask_generation.py",
+      "sha": "07e6e966c4ccf560345e7bd57a3cd7adeeef7881",
+      "mode": "100644",
+      "bytes": 5154
+    },
+    {
+      "path": "tools/PseudoMaskGeneration/VOC12/MultiProcess_TokenUnionCut_VOC2012_pseudo_mask_generation.py",
+      "sha": "0df919bdf9c76a17b14a43023df07213628dd757",
+      "mode": "100644",
+      "bytes": 5415
+    },
+    {
+      "path": "tools/PseudoMaskGeneration/VOC12/MultiProcess_TokenUnionSeg_VOC2012_pseudo_mask_generation.py",
+      "sha": "b8763adfc6ba8db3d11583d0059a2b68b180e99a",
+      "mode": "100644",
+      "bytes": 5224
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}

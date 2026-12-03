@@ -1,0 +1,6 @@
+Original source: https://github.com/YFaris/UnionCut
+Resolved source: https://github.com/YFaris/UnionCut
+Imported upstream SHA: 4a4481795fa4ac8e6a71e30f54ae3f10ea3703a0
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
