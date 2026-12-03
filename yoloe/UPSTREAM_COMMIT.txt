@@ -1,0 +1,6 @@
+Original source: https://github.com/THU-MIG/yoloe
+Resolved source: https://github.com/THU-MIG/yoloe
+Imported upstream SHA: 40cd606cabdbe2b566d6f14a6b162c89206e9a1b
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
