@@ -1,0 +1,1548 @@
+{
+  "folder": "ICCV-OuroMamba",
+  "repo": "gt-synergy-lab/ICCV-OuroMamba",
+  "resolved_repo": "gt-synergy-lab/ICCV-OuroMamba",
+  "status": "imported",
+  "upstream_commit": "562d7e3869afb7fe515db78f61f26ff6770233fa",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "36671e49ed9c64555a12184acbb6ad9145c8ccb4aadc607b4d60ec873ea1eca3",
+  "scope_paths": [],
+  "license_label": "MIT",
+  "source_file_count": 254,
+  "code_file_count": 208,
+  "source_bytes": 14261732,
+  "example_file": "system/pytorch_fp32_fp16.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha": "e1b7c7131aa64b0d22e72b727600064b79b3c847",
+      "mode": "100644",
+      "bytes": 689
+    },
+    {
+      "path": "LICENSE",
+      "sha": "0e54531368907855f7fe98e9652f72414d34f123",
+      "mode": "100644",
+      "bytes": 1071
+    },
+    {
+      "path": "README.md",
+      "sha": "d12c2832fcc934d4cf99cf66ecaaec3cc729aca7",
+      "mode": "100644",
+      "bytes": 617
+    },
+    {
+      "path": "data_gen/README.md",
+      "sha": "a7bda135897f32ab61dfaf9cf3c80b063a4548e1",
+      "mode": "100644",
+      "bytes": 1385
+    },
+    {
+      "path": "data_gen/mamba_ssm/__init__.py",
+      "sha": "f536fc98145d07bb92ed963abc941d8e9e4c6b02",
+      "mode": "100644",
+      "bytes": 220
+    },
+    {
+      "path": "data_gen/mamba_ssm/models/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "data_gen/mamba_ssm/models/config_mamba.py",
+      "sha": "ffd31abc835a6bbcd25b9aee7b26d8d2d8f34b46",
+      "mode": "100644",
+      "bytes": 325
+    },
+    {
+      "path": "data_gen/mamba_ssm/models/mixer_seq_simple.py",
+      "sha": "5b3ddfcfe4f8914ced0e688598ae64a96713e267",
+      "mode": "100644",
+      "bytes": 9961
+    },
+    {
+      "path": "data_gen/mamba_ssm/modules/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "data_gen/mamba_ssm/modules/mamba_simple.py",
+      "sha": "6d9f4b393df97b545cd0a44af8b9a1d92a2b50d5",
+      "mode": "100644",
+      "bytes": 59380
+    },
+    {
+      "path": "data_gen/mamba_ssm/modules/my_lib/minmax.py",
+      "sha": "f68df1b0a7c00911b0ef7172e572fba48705d211",
+      "mode": "100644",
+      "bytes": 5844
+    },
+    {
+      "path": "data_gen/mamba_ssm/ops/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "data_gen/mamba_ssm/ops/selective_scan_interface.py",
+      "sha": "dd927158c079017952ae228aff6e4f44530b3174",
+      "mode": "100644",
+      "bytes": 79847
+    },
+    {
+      "path": "data_gen/mamba_ssm/ops/triton/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "data_gen/mamba_ssm/ops/triton/layernorm.py",
+      "sha": "ba33ce1e5211fb533ad57b9ecae2afbebe20999d",
+      "mode": "100644",
+      "bytes": 21303
+    },
+    {
+      "path": "data_gen/mamba_ssm/ops/triton/selective_state_update.py",
+      "sha": "fa95de73f173292914c5f00fbe9426937d00e502",
+      "mode": "100644",
+      "bytes": 7007
+    },
+    {
+      "path": "data_gen/mamba_ssm/utils/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "data_gen/mamba_ssm/utils/generation.py",
+      "sha": "460ff7b1bccfab4a165f4726fcd3bbe5ba8570cb",
+      "mode": "100644",
+      "bytes": 14586
+    },
+    {
+      "path": "data_gen/mamba_ssm/utils/hf.py",
+      "sha": "0d7555acddbd260636d1d14d5bd6324f6af0056a",
+      "mode": "100644",
+      "bytes": 966
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/.dockerignore",
+      "sha": "6d0eac4b37afd0c217cb6517e9d040f231f72fe2",
+      "mode": "100644",
+      "bytes": 6
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/.gitignore",
+      "sha": "9c5a185833990ffc13edd392ce49d29ab9d481a6",
+      "mode": "100644",
+      "bytes": 2296
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/Dockerfile",
+      "sha": "fbcb3f4364cf73b552c0f06abea77439cd3a7b7e",
+      "mode": "100644",
+      "bytes": 668
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/LICENSE",
+      "sha": "fb524b1ceba3b3ce1007c77c5ab3e12ba90611a3",
+      "mode": "100644",
+      "bytes": 11365
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/README.md",
+      "sha": "b4ef2be110f8becead0ebde40e12099f7f8f9098",
+      "mode": "100644",
+      "bytes": 18079
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/app/app_pixart_dmd.py",
+      "sha": "f9b27fe9137efd4eb7f828a006aa04420e59b58f",
+      "mode": "100644",
+      "bytes": 15169
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/app/app_pixart_sigma.py",
+      "sha": "c0134586c671aade4bcf1a0879be10800555c52b",
+      "mode": "100644",
+      "bytes": 17615
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/asset/PixArt.svg",
+      "sha": "8f31930d5d88cf7ab79dc3edebdd7604fa6c26f1",
+      "mode": "100644",
+      "bytes": 5934
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/asset/docs/convert_image2json.md",
+      "sha": "6473ae04fbb01206bb9cca7c2b890fe89e53f13d",
+      "mode": "100644",
+      "bytes": 833
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/asset/docs/data_feature_extraction.md",
+      "sha": "93c2760ad19638bf9da28f35acff0d48db5ae938",
+      "mode": "100644",
+      "bytes": 4188
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/asset/docs/pixart.md",
+      "sha": "06feb0456f0bfd0a0a64e38b6aa097cfadef3727",
+      "mode": "100644",
+      "bytes": 3583
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/asset/docs/pixart_dmd.md",
+      "sha": "5684d388ffcd6f1983b3af0c69d0fd44c7374185",
+      "mode": "100644",
+      "bytes": 1999
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/asset/docs/pixart_lora.md",
+      "sha": "4348f36f2e4767e7eb2250e12c5bdf5f75f3d2a1",
+      "mode": "100644",
+      "bytes": 2238
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/asset/examples.py",
+      "sha": "48acf40d78d6af6626427d81577752a7cb38fcc7",
+      "mode": "100644",
+      "bytes": 1831
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/asset/imgs/dmd.png",
+      "sha": "8e544ccf49146a91f77041d8a7dc45b089400906",
+      "mode": "100644",
+      "bytes": 3264473
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/asset/imgs/lora_512.png",
+      "sha": "749f9ed9dc2f8668cb41cc8e2e3edec682f20259",
+      "mode": "100644",
+      "bytes": 231683
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/asset/imgs/noise_snr.png",
+      "sha": "f8abb2232b925a0efff59a18a7dbbdccaeb9eb62",
+      "mode": "100644",
+      "bytes": 93852
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/asset/logo-sigma.png",
+      "sha": "dc2fa7c8defb50b7deae3023186e78c812e96671",
+      "mode": "100644",
+      "bytes": 54168
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/asset/logo.png",
+      "sha": "fe8f6fc0da5b1b2aa322eeb1437546d21e55a6e2",
+      "mode": "100644",
+      "bytes": 55809
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/asset/samples.txt",
+      "sha": "be921ef7af8bd237cebc92bd5f70d3d3ec57ad07",
+      "mode": "100644",
+      "bytes": 22490
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/configs/PixArt_xl2_internal.py",
+      "sha": "56b12c52457bdef5320d0618cda440d688a0a90b",
+      "mode": "100644",
+      "bytes": 2673
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/configs/pixart_alpha_config/PixArt_xl2_img1024_dreambooth.py",
+      "sha": "886784ddfe787028ccdf1fb90f8d159d7bf2a0c9",
+      "mode": "100644",
+      "bytes": 987
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/configs/pixart_alpha_config/PixArt_xl2_img1024_internal.py",
+      "sha": "a4e874813859eff844a16bdfdf71dee48ee62bf0",
+      "mode": "100644",
+      "bytes": 797
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/configs/pixart_alpha_config/PixArt_xl2_img1024_internalms.py",
+      "sha": "952a2b1e5797b1fabb3407b13579d1cc587d2ead",
+      "mode": "100644",
+      "bytes": 1077
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/configs/pixart_alpha_config/PixArt_xl2_img256_internal.py",
+      "sha": "fb4a21eee530851261170576bb360180f9d58a15",
+      "mode": "100644",
+      "bytes": 799
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/configs/pixart_alpha_config/PixArt_xl2_img512_internal.py",
+      "sha": "c7d06e958c3008260c92a113352d2e4106e35c01",
+      "mode": "100644",
+      "bytes": 811
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/configs/pixart_alpha_config/PixArt_xl2_img512_internalms.py",
+      "sha": "b0383fbd0963cd3b7ff0458dfb1865ba7b7b1ebe",
+      "mode": "100644",
+      "bytes": 1052
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/configs/pixart_app_config/PixArt-DMD_xl2_img512_internalms.py",
+      "sha": "fe5ddfd2ee847886bed95e41d8a054711b44c244",
+      "mode": "100644",
+      "bytes": 1152
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/configs/pixart_sigma_config/PixArt_sigma_xl2_img1024_internalms.py",
+      "sha": "bfeddc245c0f0f9e45ebd39b7bbd5b6851bef4bc",
+      "mode": "100644",
+      "bytes": 1361
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/configs/pixart_sigma_config/PixArt_sigma_xl2_img1024_internalms_kvcompress.py",
+      "sha": "f1a7b6de3974f1d789ad7906df240a5e57041b62",
+      "mode": "100644",
+      "bytes": 1550
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/configs/pixart_sigma_config/PixArt_sigma_xl2_img1024_lcm.py",
+      "sha": "e3623722f222270c57828f9a83dcaaae4026fd01",
+      "mode": "100644",
+      "bytes": 1465
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/configs/pixart_sigma_config/PixArt_sigma_xl2_img256_internal.py",
+      "sha": "9a41144f3784c67df3f4cad11985417e93fe56bf",
+      "mode": "100644",
+      "bytes": 1301
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/configs/pixart_sigma_config/PixArt_sigma_xl2_img2K_internalms_kvcompress.py",
+      "sha": "0b719dbdb1c636039d3a0ef8559d34e5b42a140e",
+      "mode": "100644",
+      "bytes": 1430
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/configs/pixart_sigma_config/PixArt_sigma_xl2_img512_internalms.py",
+      "sha": "93f2e5a27fdaf1a84803b5b7ceca1c24e549cbce",
+      "mode": "100644",
+      "bytes": 1357
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/diffusion/__init__.py",
+      "sha": "54508d56cbff959d571efbc6c1a8041e0ace22a1",
+      "mode": "100644",
+      "bytes": 427
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/diffusion/data/__init__.py",
+      "sha": "5bed3472a43d5e1b81d9400560c298e98b971a38",
+      "mode": "100644",
+      "bytes": 62
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/diffusion/data/builder.py",
+      "sha": "f7eb0c61dd28d7903cc69b790bc77019c5f01852",
+      "mode": "100644",
+      "bytes": 1830
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/diffusion/data/datasets/InternalData.py",
+      "sha": "006933fbe8a3877f6f7fa75cff27a7b0aea34d0f",
+      "mode": "100644",
+      "bytes": 13484
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/diffusion/data/datasets/InternalData_ms.py",
+      "sha": "642a7e1eda4ee4f81154abe10ca59bcf34ff46cd",
+      "mode": "100644",
+      "bytes": 15608
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/diffusion/data/datasets/__init__.py",
+      "sha": "12a03ac01d6c4778b3846708bb472b6e05a7f3f5",
+      "mode": "100644",
+      "bytes": 163
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/diffusion/data/datasets/dmd.py",
+      "sha": "fc3d8a78342e3852813760769f59ecfbc3806682",
+      "mode": "100644",
+      "bytes": 6967
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/diffusion/data/datasets/utils.py",
+      "sha": "27fae41e9e759e446b3f5f1fad13abd0520aa396",
+      "mode": "100644",
+      "bytes": 9756
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/diffusion/data/transforms.py",
+      "sha": "fe35a149436b030c71c6f14830ae08e008e53177",
+      "mode": "100644",
+      "bytes": 745
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/diffusion/dpm_solver.py",
+      "sha": "232449c276973b75c7c9c93f8904bf017a42ac39",
+      "mode": "100644",
+      "bytes": 1230
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/diffusion/iddpm.py",
+      "sha": "c9459f4c807d2318a699392d51a86bc10bbe318f",
+      "mode": "100644",
+      "bytes": 1877
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/diffusion/lcm_scheduler.py",
+      "sha": "9d69dcedcc33ec494b3b152b8922c2cb3f976bc9",
+      "mode": "100644",
+      "bytes": 22186
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/diffusion/model/__init__.py",
+      "sha": "5a0d2755ad3a52d9d304763f96bf8b8c13dbbe76",
+      "mode": "100644",
+      "bytes": 20
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/diffusion/model/builder.py",
+      "sha": "22821d03ef3410325885ad89a289c8ba1c032bac",
+      "mode": "100644",
+      "bytes": 453
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/diffusion/model/diffusion_utils.py",
+      "sha": "cedd4fa2433f32c34df1157839b423ecb444e403",
+      "mode": "100644",
+      "bytes": 3200
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/diffusion/model/dpm_solver.py",
+      "sha": "6381eda3e747c7acbc040601d3db027c9208031a",
+      "mode": "100644",
+      "bytes": 70340
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/diffusion/model/edm_sample.py",
+      "sha": "f930bd3be0e533f3829d83813479763229941881",
+      "mode": "100644",
+      "bytes": 8022
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/diffusion/model/gaussian_diffusion.py",
+      "sha": "2d6226d26c90d5d611e9e3834ee9d2fa672735ec",
+      "mode": "100644",
+      "bytes": 42515
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/diffusion/model/llava/__init__.py",
+      "sha": "17f8019ecb9ba08eac7a70690c3450a950449a3c",
+      "mode": "100644",
+      "bytes": 79
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/diffusion/model/llava/llava_mpt.py",
+      "sha": "c343585a0e77e2517f85df3ec0c3a9ec906deb21",
+      "mode": "100644",
+      "bytes": 16715
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/diffusion/model/llava/mpt/attention.py",
+      "sha": "2ca1069cd14ca055d918fa623d7da5efb4c5fd89",
+      "mode": "100644",
+      "bytes": 16124
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/diffusion/model/llava/mpt/blocks.py",
+      "sha": "04493aa4c03ef1b14ec539c9af8e9c38e8befc8b",
+      "mode": "100644",
+      "bytes": 2493
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/diffusion/model/llava/mpt/configuration_mpt.py",
+      "sha": "35d1269cd4b599799d6df7953a8d0c30b33d1e65",
+      "mode": "100644",
+      "bytes": 9080
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/diffusion/model/llava/mpt/modeling_mpt.py",
+      "sha": "017b4d33867594ee31db0b0c177ed47af317bd73",
+      "mode": "100644",
+      "bytes": 18038
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/diffusion/model/llava/mpt/norm.py",
+      "sha": "bec4a4ca3304c2188312387743a49b75015542be",
+      "mode": "100644",
+      "bytes": 2563
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/diffusion/model/llava/mpt/param_init_fns.py",
+      "sha": "418b83ca2363288046f4b48b1d706c5607341fb5",
+      "mode": "100644",
+      "bytes": 12558
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/diffusion/model/nets/PixArt.py",
+      "sha": "fddd3dc299f467d65c4e1f0fad452f87414e70f5",
+      "mode": "100644",
+      "bytes": 13501
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/diffusion/model/nets/PixArtMS.py",
+      "sha": "3f9ffaf21cec1991d66ed9eda35a704c5bee0c2f",
+      "mode": "100644",
+      "bytes": 12487
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/diffusion/model/nets/PixArt_blocks.py",
+      "sha": "5e235762e4bd8b243a996eac601f1de85364f7f2",
+      "mode": "100644",
+      "bytes": 17041
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/diffusion/model/nets/__init__.py",
+      "sha": "837498bfc42e284fd9f7e081a66a87250a395009",
+      "mode": "100644",
+      "bytes": 100
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/diffusion/model/respace.py",
+      "sha": "61cd9dfb329741399f6ab7d0d3e7394bcb2c3112",
+      "mode": "100644",
+      "bytes": 5726
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/diffusion/model/sa_solver.py",
+      "sha": "e51cdc8c8b941f68682b9bac576d0d35a496ea7a",
+      "mode": "100644",
+      "bytes": 58748
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/diffusion/model/t5.py",
+      "sha": "19cb6f93378cf2419c14ac03174949819e1a5826",
+      "mode": "100644",
+      "bytes": 10276
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/diffusion/model/timestep_sampler.py",
+      "sha": "ec6a583841ea7e39eb02d5027a5cf2f52890195b",
+      "mode": "100644",
+      "bytes": 6035
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/diffusion/model/utils.py",
+      "sha": "d9de176aed8c04823490db42d30509bf96140b75",
+      "mode": "100644",
+      "bytes": 18657
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/diffusion/sa_sampler.py",
+      "sha": "09372337f0e5868c5cfc5081418d2bf5907c7a59",
+      "mode": "100644",
+      "bytes": 3299
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/diffusion/sa_solver_diffusers.py",
+      "sha": "8e57e9365bf4659136711a9cc2d9566bc16bafe0",
+      "mode": "100644",
+      "bytes": 41967
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/diffusion/utils/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/diffusion/utils/checkpoint.py",
+      "sha": "51a34370bc87aa9580b087fb0c0864c22d22ab41",
+      "mode": "100644",
+      "bytes": 3457
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/diffusion/utils/data_sampler.py",
+      "sha": "30b49ea319dec3b688ebeed61bfe91e421649b93",
+      "mode": "100644",
+      "bytes": 6707
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/diffusion/utils/dist_utils.py",
+      "sha": "c365c3383873fb9ab978c399ac2d02a2d836bcb9",
+      "mode": "100644",
+      "bytes": 10025
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/diffusion/utils/logger.py",
+      "sha": "bf3e2165902e9e841070c6cfb92eab3732c7ca5b",
+      "mode": "100644",
+      "bytes": 3401
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/diffusion/utils/lr_scheduler.py",
+      "sha": "44ac4419b4125ae1ce21f03f2beb5dde67bfb5f2",
+      "mode": "100644",
+      "bytes": 3495
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/diffusion/utils/misc.py",
+      "sha": "85256a91a7a1bdee238b4044f1fc1754d3111633",
+      "mode": "100644",
+      "bytes": 15582
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/diffusion/utils/optimizer.py",
+      "sha": "dfb7eb9f41a833997f8515e712fa28d4af91bf0a",
+      "mode": "100644",
+      "bytes": 9295
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/environment.yml",
+      "sha": "a12bcf234acfbda722e17098e12179d98fffb067",
+      "mode": "100644",
+      "bytes": 433
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/generate.py",
+      "sha": "56bc62c0201ccda74c5e558ee3364643d149681d",
+      "mode": "100644",
+      "bytes": 5160
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/notebooks/PixArt_xl2_img512_internal_for_pokemon_sample_training.py",
+      "sha": "a59d1e1525e47d87105b24f5ee6280a4fc2f3f14",
+      "mode": "100644",
+      "bytes": 933
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/notebooks/convert-checkpoint-to-diffusers.ipynb",
+      "sha": "681aac1d214fce1600dfb082ffedacd0ef0a14c8",
+      "mode": "100644",
+      "bytes": 1759
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/notebooks/infer.ipynb",
+      "sha": "6fba5169ae0b19e711d6c1ffe88250143130abd0",
+      "mode": "100644",
+      "bytes": 191559
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/notebooks/train.ipynb",
+      "sha": "24d5b56ceee922736c6a7c6bf0dc97ce515dd2be",
+      "mode": "100644",
+      "bytes": 6046
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/ouroquant/quantizer.py",
+      "sha": "610120a41f952ee9915c9cc8dda5341ea26aecff",
+      "mode": "100644",
+      "bytes": 23261
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/ouroquant/utils.py",
+      "sha": "c9c8a5725d2db93603fd52926d8742602598443f",
+      "mode": "100644",
+      "bytes": 11472
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/requirements.txt",
+      "sha": "9198049ad78b72cfb49ff42bf51c86838a5bcd2e",
+      "mode": "100644",
+      "bytes": 288
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/scripts/DMD/transformer_train/args.py",
+      "sha": "9d64f85d20ccd79f7fa5a60a16ecca7b2244aae5",
+      "mode": "100644",
+      "bytes": 13095
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/scripts/DMD/transformer_train/attention_processor.py",
+      "sha": "f686380d96bd5f50c4420247ee47fded46cf05d4",
+      "mode": "100644",
+      "bytes": 3650
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/scripts/DMD/transformer_train/generate.py",
+      "sha": "1e87198a32dbd7887237253639f57f8e30c1c352",
+      "mode": "100644",
+      "bytes": 2964
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/scripts/DMD/transformer_train/utils.py",
+      "sha": "56417d47a486e088cbc3e37dce34d1d6df4356eb",
+      "mode": "100644",
+      "bytes": 8282
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/scripts/diffusers_patches.py",
+      "sha": "dab3e3b74537a321f81cfe5357b4f2379bdacb50",
+      "mode": "100644",
+      "bytes": 24333
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/scripts/inference.py",
+      "sha": "7f308670611cc17341853c1f375140aec0f19d7d",
+      "mode": "100644",
+      "bytes": 10758
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/scripts/inference_pipeline.py",
+      "sha": "48294c2110a1391954a120beb9da3cc22c5f9238",
+      "mode": "100644",
+      "bytes": 6334
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/scripts/interface.py",
+      "sha": "bcb40bd09542cf00cc0d35223bc50d36f2ebac62",
+      "mode": "100644",
+      "bytes": 11449
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/scripts/run_pixart_dmd.py",
+      "sha": "7a66f6b7ed8cb2262903fb4e02c7011d761e4606",
+      "mode": "100644",
+      "bytes": 5558
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/scripts/style.css",
+      "sha": "c635eaa8cd6e4bf96c879a5034a4d31c41287e47",
+      "mode": "100644",
+      "bytes": 234
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/tools/augment.py",
+      "sha": "82f756bcc839c19ba03d511dce0f168f25f40f3c",
+      "mode": "100644",
+      "bytes": 3703
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/tools/convert_diffusers_to_pipeline.py",
+      "sha": "4ef169e66ec5247c7fcbaea0e99662dfec91b586",
+      "mode": "100644",
+      "bytes": 3849
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/tools/convert_diffusers_to_pixart.py",
+      "sha": "6a61bfb25e3ca1d691cc9a64c7f1076b3b68a640",
+      "mode": "100644",
+      "bytes": 7869
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/tools/convert_images_to_json.py",
+      "sha": "241e0acf67605d4d1b6ed5f22bde0399f31070b6",
+      "mode": "100644",
+      "bytes": 2993
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/tools/convert_pixart_to_diffusers.py",
+      "sha": "21525e8d012c4504a5e99969623147843e4b86d6",
+      "mode": "100644",
+      "bytes": 11606
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/tools/datasets.py",
+      "sha": "a2d16f63e30179dadaf69d525bd48271340a28ff",
+      "mode": "100644",
+      "bytes": 4123
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/tools/download.py",
+      "sha": "75d455a34251e09c0b5a90a76587af3ef0b8d78c",
+      "mode": "100644",
+      "bytes": 2048
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/tools/engine.py",
+      "sha": "baa546615c5edd7945eca3e08fe990c15692e38a",
+      "mode": "100644",
+      "bytes": 2119
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/tools/extract_features.py",
+      "sha": "06150d49c1bf3134151b63dd2d23a3a25175c842",
+      "mode": "100644",
+      "bytes": 15699
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/tools/generate_dmd_data_noise_pairs.py",
+      "sha": "56928b39f5d5c99896c380a3ce8c943e1e38aa0e",
+      "mode": "100644",
+      "bytes": 4634
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/tools/losses.py",
+      "sha": "b3867692bfab77ba61a142d3228957c80cfa4d2f",
+      "mode": "100644",
+      "bytes": 3388
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/tools/merge_transformers.py",
+      "sha": "714a676a11753726f7a46a7d42e000f996fa6616",
+      "mode": "100644",
+      "bytes": 2240
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/tools/models_mamba.py",
+      "sha": "edac46f1a5d00e26cf15b6a148addf1402c33a8a",
+      "mode": "100644",
+      "bytes": 27387
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/tools/samplers.py",
+      "sha": "e49775890ec8740f3be1157a75dcec705dfa873d",
+      "mode": "100644",
+      "bytes": 2584
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/tools/utils.py",
+      "sha": "74cd86ebab5904936eb9c2538b13cc3eea58856f",
+      "mode": "100644",
+      "bytes": 10448
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/train_scripts/train.py",
+      "sha": "5a9a30c6962b0ed6f099fb769dbc12bdf878cc33",
+      "mode": "100644",
+      "bytes": 22982
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/train_scripts/train_dmd.sh",
+      "sha": "70dd9c6f262eef679c99189c2b61440f1a1bac08",
+      "mode": "100644",
+      "bytes": 1309
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/train_scripts/train_dreambooth_lora.py",
+      "sha": "413affc2c744c3a2bf5980bdce99787fd3766656",
+      "mode": "100644",
+      "bytes": 27151
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/train_scripts/train_pixart_dmd.py",
+      "sha": "fa9b2039af43498ff9eab906a2e5d860935554dc",
+      "mode": "100644",
+      "bytes": 41535
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/train_scripts/train_pixart_lcm.py",
+      "sha": "f0d84a5800d2d5d96ddcf991b2a536d920aa39d1",
+      "mode": "100644",
+      "bytes": 27914
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/train_scripts/train_pixart_lora.sh",
+      "sha": "2e2e504e2fa80b21202441fb40a094cf87616d05",
+      "mode": "100644",
+      "bytes": 813
+    },
+    {
+      "path": "quant/pixart/PixArt-sigma/train_scripts/train_pixart_lora_hf.py",
+      "sha": "f454219a7f3bff16b8601777db9091b785e94198",
+      "mode": "100644",
+      "bytes": 45212
+    },
+    {
+      "path": "quant/pixart/images/example_fp16.png",
+      "sha": "956227d9d6f188a03a2f5639b26c7790e64f44c2",
+      "mode": "100644",
+      "bytes": 1634240
+    },
+    {
+      "path": "quant/pixart/images/example_w4a4.png",
+      "sha": "2ef7bd14908499b08f151949b782316e44e238d2",
+      "mode": "100644",
+      "bytes": 1972008
+    },
+    {
+      "path": "quant/pixart/images/example_w4a8.png",
+      "sha": "bb1793b6852745013e27ebc3aaf7893b6cc21c1d",
+      "mode": "100644",
+      "bytes": 1836153
+    },
+    {
+      "path": "quant/pixart/modified/generate.py",
+      "sha": "56bc62c0201ccda74c5e558ee3364643d149681d",
+      "mode": "100644",
+      "bytes": 5160
+    },
+    {
+      "path": "quant/pixart/modified/ouroquant/quantizer.py",
+      "sha": "610120a41f952ee9915c9cc8dda5341ea26aecff",
+      "mode": "100644",
+      "bytes": 23261
+    },
+    {
+      "path": "quant/pixart/modified/ouroquant/utils.py",
+      "sha": "c9c8a5725d2db93603fd52926d8742602598443f",
+      "mode": "100644",
+      "bytes": 11472
+    },
+    {
+      "path": "quant/pixart/modified/tools/augment.py",
+      "sha": "82f756bcc839c19ba03d511dce0f168f25f40f3c",
+      "mode": "100644",
+      "bytes": 3703
+    },
+    {
+      "path": "quant/pixart/modified/tools/datasets.py",
+      "sha": "a2d16f63e30179dadaf69d525bd48271340a28ff",
+      "mode": "100644",
+      "bytes": 4123
+    },
+    {
+      "path": "quant/pixart/modified/tools/engine.py",
+      "sha": "baa546615c5edd7945eca3e08fe990c15692e38a",
+      "mode": "100644",
+      "bytes": 2119
+    },
+    {
+      "path": "quant/pixart/modified/tools/losses.py",
+      "sha": "b3867692bfab77ba61a142d3228957c80cfa4d2f",
+      "mode": "100644",
+      "bytes": 3388
+    },
+    {
+      "path": "quant/pixart/modified/tools/models_mamba.py",
+      "sha": "edac46f1a5d00e26cf15b6a148addf1402c33a8a",
+      "mode": "100644",
+      "bytes": 27387
+    },
+    {
+      "path": "quant/pixart/modified/tools/samplers.py",
+      "sha": "e49775890ec8740f3be1157a75dcec705dfa873d",
+      "mode": "100644",
+      "bytes": 2584
+    },
+    {
+      "path": "quant/pixart/modified/tools/utils.py",
+      "sha": "74cd86ebab5904936eb9c2538b13cc3eea58856f",
+      "mode": "100644",
+      "bytes": 10448
+    },
+    {
+      "path": "quant/pixart/pixart.yml",
+      "sha": "fc329e3b9e55d1f02980a95eccfffa3c504f4fb2",
+      "mode": "100644",
+      "bytes": 4086
+    },
+    {
+      "path": "quant/readme.md",
+      "sha": "642ddfe9f06035b81c53b6c075b422797403a47f",
+      "mode": "100644",
+      "bytes": 4680
+    },
+    {
+      "path": "quant/vim/dataset/ouromamba_dataset/make.sh",
+      "sha": "f7dfe5c9fb8527c0dcbc6d5924d80db0e42d8095",
+      "mode": "100644",
+      "bytes": 1102
+    },
+    {
+      "path": "quant/vim/eval_vim.sh",
+      "sha": "f081f4455007af86ce69d65632f664456eea7bfd",
+      "mode": "100644",
+      "bytes": 4635
+    },
+    {
+      "path": "quant/vim/modified/calibrate.py",
+      "sha": "ecb13351827d9b054c52c79603adeec5fe232674",
+      "mode": "100644",
+      "bytes": 9351
+    },
+    {
+      "path": "quant/vim/modified/generate_static_outlier_list.py",
+      "sha": "f185a2c94373a3d679d34b0a6d6b1c0dfafc116e",
+      "mode": "100644",
+      "bytes": 10138
+    },
+    {
+      "path": "quant/vim/modified/mamba_simple.py",
+      "sha": "8da8cd0e514f1150791d3c18975dc76571b098b8",
+      "mode": "100644",
+      "bytes": 20366
+    },
+    {
+      "path": "quant/vim/modified/quant.py",
+      "sha": "b7b0cee4e38cda4ca46d42a3fdfb956b55c4cc48",
+      "mode": "100644",
+      "bytes": 11988
+    },
+    {
+      "path": "quant/vim/modified/quantizer.py",
+      "sha": "6b1f3f48e721bf79d6d4016e2c09677ec198e299",
+      "mode": "100644",
+      "bytes": 27137
+    },
+    {
+      "path": "quant/vim/modified/selective_scan_interface.py",
+      "sha": "9ae58df8552593aea00131cd3a416dd2d3fdba9e",
+      "mode": "100644",
+      "bytes": 40317
+    },
+    {
+      "path": "quant/vim/pretrained/.gitattributes",
+      "sha": "a6344aac8c09253b3b630fb776ae94478aa0275b",
+      "mode": "100644",
+      "bytes": 1519
+    },
+    {
+      "path": "quant/vim/pretrained/README.md",
+      "sha": "9041b4978658b8dcd3d4d0c01d11df7d5db4b431",
+      "mode": "100644",
+      "bytes": 1885
+    },
+    {
+      "path": "quant/vim/quantize/LICENSE.txt",
+      "sha": "f4abe24eb520fbb077753ae4f34bfaa43cb3b83f",
+      "mode": "100644",
+      "bytes": 11348
+    },
+    {
+      "path": "quant/vim/quantize/cuda_measure/cuda_sandbox.py",
+      "sha": "56e1ec6ddfecfb75515ae06f133ca86988906d0b",
+      "mode": "100644",
+      "bytes": 2043
+    },
+    {
+      "path": "quant/vim/quantize/cuda_measure/setup_vim_GEMM.py",
+      "sha": "0a607bc52eb12da7875ae4790ba6ad7640d66ef7",
+      "mode": "100644",
+      "bytes": 495
+    },
+    {
+      "path": "quant/vim/quantize/cuda_measure/vim_GEMM.cpp",
+      "sha": "24f57e1610f79a81e3c596796142b4a38bf25635",
+      "mode": "100644",
+      "bytes": 970
+    },
+    {
+      "path": "quant/vim/quantize/cuda_measure/vim_GEMM_kernel.cu",
+      "sha": "1c6a816ad96d1b4653f2cfaafd6eb4d219d0ec98",
+      "mode": "100644",
+      "bytes": 14045
+    },
+    {
+      "path": "quant/vim/quantize/generate_static_outlier_list.py",
+      "sha": "f185a2c94373a3d679d34b0a6d6b1c0dfafc116e",
+      "mode": "100644",
+      "bytes": 10138
+    },
+    {
+      "path": "quant/vim/quantize/mamba-1p1p1/.github/workflows/publish.yaml",
+      "sha": "f2d5226c2815002cf00954788ee9f7c9650a2778",
+      "mode": "100644",
+      "bytes": 8867
+    },
+    {
+      "path": "quant/vim/quantize/mamba-1p1p1/.gitignore",
+      "sha": "e1cdc5a560e37c2ace6757232255e68655477cfb",
+      "mode": "100644",
+      "bytes": 39
+    },
+    {
+      "path": "quant/vim/quantize/mamba-1p1p1/AUTHORS",
+      "sha": "38557a872f8d603ed963a05c211de7032de5926b",
+      "mode": "100644",
+      "bytes": 53
+    },
+    {
+      "path": "quant/vim/quantize/mamba-1p1p1/LICENSE",
+      "sha": "f4abe24eb520fbb077753ae4f34bfaa43cb3b83f",
+      "mode": "100644",
+      "bytes": 11348
+    },
+    {
+      "path": "quant/vim/quantize/mamba-1p1p1/README.md",
+      "sha": "1dee9cd443444196f33557732f27f7a39cc81ee3",
+      "mode": "100644",
+      "bytes": 8314
+    },
+    {
+      "path": "quant/vim/quantize/mamba-1p1p1/assets/selection.png",
+      "sha": "69b109a8eed4e3c7516b23e2b39d37e842a4464b",
+      "mode": "100644",
+      "bytes": 818624
+    },
+    {
+      "path": "quant/vim/quantize/mamba-1p1p1/benchmarks/benchmark_generation_mamba_simple.py",
+      "sha": "8a8c64e039960a55ee3072b045ac1911fc4606eb",
+      "mode": "100644",
+      "bytes": 3163
+    },
+    {
+      "path": "quant/vim/quantize/mamba-1p1p1/csrc/selective_scan/reverse_scan.cuh",
+      "sha": "d7e93174bb391d45271e6c77669a5e52d6c9cc78",
+      "mode": "100644",
+      "bytes": 17978
+    },
+    {
+      "path": "quant/vim/quantize/mamba-1p1p1/csrc/selective_scan/selective_scan.cpp",
+      "sha": "cde867cd32d39b5a5c222dffc6b1e65bb191979c",
+      "mode": "100644",
+      "bytes": 21714
+    },
+    {
+      "path": "quant/vim/quantize/mamba-1p1p1/csrc/selective_scan/selective_scan.h",
+      "sha": "e2c7bcdbd5ddadc5975caa641ecb1dcd3b73dafd",
+      "mode": "100644",
+      "bytes": 2771
+    },
+    {
+      "path": "quant/vim/quantize/mamba-1p1p1/csrc/selective_scan/selective_scan_bwd_bf16_complex.cu",
+      "sha": "c55f0e858af4ebd246a5d251308ab920b4e01a50",
+      "mode": "100644",
+      "bytes": 395
+    },
+    {
+      "path": "quant/vim/quantize/mamba-1p1p1/csrc/selective_scan/selective_scan_bwd_bf16_real.cu",
+      "sha": "72adaf5cb13c6429e2f345a0a823c6bc3722b95a",
+      "mode": "100644",
+      "bytes": 391
+    },
+    {
+      "path": "quant/vim/quantize/mamba-1p1p1/csrc/selective_scan/selective_scan_bwd_fp16_complex.cu",
+      "sha": "df126d7c8d5f9f0862273d2fe21ea15b35757b64",
+      "mode": "100644",
+      "bytes": 391
+    },
+    {
+      "path": "quant/vim/quantize/mamba-1p1p1/csrc/selective_scan/selective_scan_bwd_fp16_real.cu",
+      "sha": "3ff271b50eaff208ae33c16c87ab7aaee76dfd76",
+      "mode": "100644",
+      "bytes": 387
+    },
+    {
+      "path": "quant/vim/quantize/mamba-1p1p1/csrc/selective_scan/selective_scan_bwd_fp32_complex.cu",
+      "sha": "5554902342785b289b81c060a71a51734fc1e6bf",
+      "mode": "100644",
+      "bytes": 388
+    },
+    {
+      "path": "quant/vim/quantize/mamba-1p1p1/csrc/selective_scan/selective_scan_bwd_fp32_real.cu",
+      "sha": "a7ed642231da80c455c0499702cc8a1cb4536ec2",
+      "mode": "100644",
+      "bytes": 384
+    },
+    {
+      "path": "quant/vim/quantize/mamba-1p1p1/csrc/selective_scan/selective_scan_bwd_kernel.cuh",
+      "sha": "2ed101148a4b32560111e5a832fc8b5881a4b243",
+      "mode": "100644",
+      "bytes": 33634
+    },
+    {
+      "path": "quant/vim/quantize/mamba-1p1p1/csrc/selective_scan/selective_scan_common.h",
+      "sha": "9140dcdf3b68ad2de95bcd3fd9543a9d320cef68",
+      "mode": "100644",
+      "bytes": 8573
+    },
+    {
+      "path": "quant/vim/quantize/mamba-1p1p1/csrc/selective_scan/selective_scan_fwd_bf16.cu",
+      "sha": "2b8615b1d522c119125d4cb6ff3dce42f2bd4659",
+      "mode": "100644",
+      "bytes": 500
+    },
+    {
+      "path": "quant/vim/quantize/mamba-1p1p1/csrc/selective_scan/selective_scan_fwd_fp16.cu",
+      "sha": "015e2a0eff633daf2693e43a2648008652a38c7c",
+      "mode": "100644",
+      "bytes": 492
+    },
+    {
+      "path": "quant/vim/quantize/mamba-1p1p1/csrc/selective_scan/selective_scan_fwd_fp32.cu",
+      "sha": "c142fe0208ea784679122ba04997d3432b05efcc",
+      "mode": "100644",
+      "bytes": 486
+    },
+    {
+      "path": "quant/vim/quantize/mamba-1p1p1/csrc/selective_scan/selective_scan_fwd_kernel.cuh",
+      "sha": "440a209108bfe120c73d123bbf0b82ccf43a5638",
+      "mode": "100644",
+      "bytes": 19247
+    },
+    {
+      "path": "quant/vim/quantize/mamba-1p1p1/csrc/selective_scan/static_switch.h",
+      "sha": "7920ac045d0a2a1f4c4159ee3eebe51fe1e2c203",
+      "mode": "100644",
+      "bytes": 1278
+    },
+    {
+      "path": "quant/vim/quantize/mamba-1p1p1/csrc/selective_scan/uninitialized_copy.cuh",
+      "sha": "630622dddcc9041737307810000584a843a01764",
+      "mode": "100644",
+      "bytes": 2646
+    },
+    {
+      "path": "quant/vim/quantize/mamba-1p1p1/evals/lm_harness_eval.py",
+      "sha": "d5895af73f112af617b9eb3d753e1e200935c87d",
+      "mode": "100644",
+      "bytes": 1287
+    },
+    {
+      "path": "quant/vim/quantize/mamba-1p1p1/mamba_ssm/__init__.py",
+      "sha": "f536fc98145d07bb92ed963abc941d8e9e4c6b02",
+      "mode": "100644",
+      "bytes": 220
+    },
+    {
+      "path": "quant/vim/quantize/mamba-1p1p1/mamba_ssm/models/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "quant/vim/quantize/mamba-1p1p1/mamba_ssm/models/config_mamba.py",
+      "sha": "ffd31abc835a6bbcd25b9aee7b26d8d2d8f34b46",
+      "mode": "100644",
+      "bytes": 325
+    },
+    {
+      "path": "quant/vim/quantize/mamba-1p1p1/mamba_ssm/models/mixer_seq_simple.py",
+      "sha": "5b3ddfcfe4f8914ced0e688598ae64a96713e267",
+      "mode": "100644",
+      "bytes": 9961
+    },
+    {
+      "path": "quant/vim/quantize/mamba-1p1p1/mamba_ssm/modules/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "quant/vim/quantize/mamba-1p1p1/mamba_ssm/modules/mamba_simple.py",
+      "sha": "a44f67e08fe436f830811453d0719aadf43f7bfa",
+      "mode": "100644",
+      "bytes": 18824
+    },
+    {
+      "path": "quant/vim/quantize/mamba-1p1p1/mamba_ssm/modules/my_lib/minmax.py",
+      "sha": "f68df1b0a7c00911b0ef7172e572fba48705d211",
+      "mode": "100644",
+      "bytes": 5844
+    },
+    {
+      "path": "quant/vim/quantize/mamba-1p1p1/mamba_ssm/ops/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "quant/vim/quantize/mamba-1p1p1/mamba_ssm/ops/selective_scan_interface.py",
+      "sha": "94fe2b28990256eab06772a712bfaadd48171ce3",
+      "mode": "100644",
+      "bytes": 36145
+    },
+    {
+      "path": "quant/vim/quantize/mamba-1p1p1/mamba_ssm/ops/triton/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "quant/vim/quantize/mamba-1p1p1/mamba_ssm/ops/triton/layernorm.py",
+      "sha": "ba33ce1e5211fb533ad57b9ecae2afbebe20999d",
+      "mode": "100644",
+      "bytes": 21303
+    },
+    {
+      "path": "quant/vim/quantize/mamba-1p1p1/mamba_ssm/ops/triton/selective_state_update.py",
+      "sha": "fa95de73f173292914c5f00fbe9426937d00e502",
+      "mode": "100644",
+      "bytes": 7007
+    },
+    {
+      "path": "quant/vim/quantize/mamba-1p1p1/mamba_ssm/utils/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "quant/vim/quantize/mamba-1p1p1/mamba_ssm/utils/generation.py",
+      "sha": "460ff7b1bccfab4a165f4726fcd3bbe5ba8570cb",
+      "mode": "100644",
+      "bytes": 14586
+    },
+    {
+      "path": "quant/vim/quantize/mamba-1p1p1/mamba_ssm/utils/hf.py",
+      "sha": "0d7555acddbd260636d1d14d5bd6324f6af0056a",
+      "mode": "100644",
+      "bytes": 966
+    },
+    {
+      "path": "quant/vim/quantize/mamba-1p1p1/setup.py",
+      "sha": "d2a1f2f28dc6ef2f65b98b2f63e61ef4f4c11dbc",
+      "mode": "100644",
+      "bytes": 10450
+    },
+    {
+      "path": "quant/vim/quantize/mamba-1p1p1/tests/ops/test_selective_scan.py",
+      "sha": "8a834b3c93267d05f81c3e5156b35622a3c2d956",
+      "mode": "100644",
+      "bytes": 13064
+    },
+    {
+      "path": "quant/vim/quantize/mamba-1p1p1/tests/ops/triton/test_selective_state_update.py",
+      "sha": "70a8d79d9cad3e4d33897478caf178bd96d0ae5a",
+      "mode": "100644",
+      "bytes": 2001
+    },
+    {
+      "path": "quant/vim/quantize/ouroquant/calibrate.py",
+      "sha": "ecb13351827d9b054c52c79603adeec5fe232674",
+      "mode": "100644",
+      "bytes": 9351
+    },
+    {
+      "path": "quant/vim/quantize/ouroquant/quantizer.py",
+      "sha": "6b1f3f48e721bf79d6d4016e2c09677ec198e299",
+      "mode": "100644",
+      "bytes": 27137
+    },
+    {
+      "path": "quant/vim/quantize/ouroquant/utils.py",
+      "sha": "c9c8a5725d2db93603fd52926d8742602598443f",
+      "mode": "100644",
+      "bytes": 11472
+    },
+    {
+      "path": "quant/vim/quantize/quant.py",
+      "sha": "b7b0cee4e38cda4ca46d42a3fdfb956b55c4cc48",
+      "mode": "100644",
+      "bytes": 11988
+    },
+    {
+      "path": "quant/vim/quantize/requirements.txt",
+      "sha": "11d7c1c60b1d495ebb7073632be9b904ea34508f",
+      "mode": "100644",
+      "bytes": 2450
+    },
+    {
+      "path": "quant/vim/quantize/tools/augment.py",
+      "sha": "82f756bcc839c19ba03d511dce0f168f25f40f3c",
+      "mode": "100644",
+      "bytes": 3703
+    },
+    {
+      "path": "quant/vim/quantize/tools/datasets.py",
+      "sha": "ec99502f27322c0bd7689f43299c8bf5280c629f",
+      "mode": "100644",
+      "bytes": 4177
+    },
+    {
+      "path": "quant/vim/quantize/tools/engine.py",
+      "sha": "baa546615c5edd7945eca3e08fe990c15692e38a",
+      "mode": "100644",
+      "bytes": 2119
+    },
+    {
+      "path": "quant/vim/quantize/tools/losses.py",
+      "sha": "b3867692bfab77ba61a142d3228957c80cfa4d2f",
+      "mode": "100644",
+      "bytes": 3388
+    },
+    {
+      "path": "quant/vim/quantize/tools/models_mamba.py",
+      "sha": "edac46f1a5d00e26cf15b6a148addf1402c33a8a",
+      "mode": "100644",
+      "bytes": 27387
+    },
+    {
+      "path": "quant/vim/quantize/tools/samplers.py",
+      "sha": "e49775890ec8740f3be1157a75dcec705dfa873d",
+      "mode": "100644",
+      "bytes": 2584
+    },
+    {
+      "path": "quant/vim/quantize/tools/utils.py",
+      "sha": "74cd86ebab5904936eb9c2538b13cc3eea58856f",
+      "mode": "100644",
+      "bytes": 10448
+    },
+    {
+      "path": "quant/vim/vim.yml",
+      "sha": "823b85a85cd292d12565dca906e688fc16ae8362",
+      "mode": "100644",
+      "bytes": 3247
+    },
+    {
+      "path": "system/README.md",
+      "sha": "e7bc391235762e527b908f4f0550ab17cd2c3870",
+      "mode": "100644",
+      "bytes": 1629
+    },
+    {
+      "path": "system/custom_quantization_cuda.cu",
+      "sha": "18e93ace50991984fb08378ac6fcef415c4ee113",
+      "mode": "100644",
+      "bytes": 33943
+    },
+    {
+      "path": "system/custom_quantization_cuda.egg-info/PKG-INFO",
+      "sha": "4ae7e9410bff12e1a7ae68beacc7331c3e1ca7a7",
+      "mode": "100644",
+      "bytes": 68
+    },
+    {
+      "path": "system/custom_quantization_cuda.egg-info/SOURCES.txt",
+      "sha": "8b14435d2f37657fb244413ead40eb5d7b5e332a",
+      "mode": "100644",
+      "bytes": 289
+    },
+    {
+      "path": "system/custom_quantization_cuda.egg-info/dependency_links.txt",
+      "sha": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "mode": "100644",
+      "bytes": 1
+    },
+    {
+      "path": "system/custom_quantization_cuda.egg-info/top_level.txt",
+      "sha": "d2d83825e3aa2d1bf02d0beb98f28638d696798e",
+      "mode": "100644",
+      "bytes": 25
+    },
+    {
+      "path": "system/cutlass_int4_gemm_sharedscale_half.cu",
+      "sha": "738103d486e9c4a2dc6ea3cbcc8db161dfeff9aa",
+      "mode": "100644",
+      "bytes": 22622
+    },
+    {
+      "path": "system/group_quantization_cuda.cu",
+      "sha": "e54bed797c8726ea914ad6acbddabca285228fbf",
+      "mode": "100644",
+      "bytes": 33553
+    },
+    {
+      "path": "system/int4gemm.cu",
+      "sha": "6327728b22eaa9327c7264b0f497712763037bdf",
+      "mode": "100644",
+      "bytes": 10290
+    },
+    {
+      "path": "system/int8_gemm.cu",
+      "sha": "83aabdff698f3dd84cea3f4dbb66134fd9d10264",
+      "mode": "100644",
+      "bytes": 11104
+    },
+    {
+      "path": "system/output.txt",
+      "sha": "33aab850e15927c62517832164991a7aeefd7985",
+      "mode": "100644",
+      "bytes": 1907245
+    },
+    {
+      "path": "system/pytorch_fp32_fp16.py",
+      "sha": "7885a1614a1da9eacf3e0b97b1dccebd6ab7e9dd",
+      "mode": "100644",
+      "bytes": 2747
+    },
+    {
+      "path": "system/setup.py",
+      "sha": "a2d9fced9f46661f402030aa920467f59900c2f0",
+      "mode": "100644",
+      "bytes": 642
+    },
+    {
+      "path": "system/setup_gemm_int4.py",
+      "sha": "5a1161860183b181be26aebfdbc64f7f2c19dc7c",
+      "mode": "100644",
+      "bytes": 939
+    },
+    {
+      "path": "system/setup_gemm_int8_int4.py",
+      "sha": "38efd0667b99b450ca54947705cdfb40e76a83a2",
+      "mode": "100644",
+      "bytes": 955
+    },
+    {
+      "path": "system/setup_grouped.py",
+      "sha": "66a0ef8cec4de8d037dbb8479562a5d79bf445ca",
+      "mode": "100644",
+      "bytes": 662
+    },
+    {
+      "path": "system/setup_submission.py",
+      "sha": "ea5261af7ca7080274f299b2a5b9350e4f3835c0",
+      "mode": "100644",
+      "bytes": 667
+    },
+    {
+      "path": "system/src/quantizer.py",
+      "sha": "92ac24d6c892c3bf20c8b1405a5e8dd601cda36a",
+      "mode": "100644",
+      "bytes": 52799
+    },
+    {
+      "path": "system/submission_quantization_cuda.cu",
+      "sha": "7aaef593a29af0cb9c7b03fa42e946f52da8e848",
+      "mode": "100644",
+      "bytes": 24710
+    },
+    {
+      "path": "system/test_csc_csr_conversion.py",
+      "sha": "e98350ae15b150edecea71f03f86b768aa928360",
+      "mode": "100644",
+      "bytes": 14708
+    },
+    {
+      "path": "system/test_cutlass_int4gemm.py",
+      "sha": "4690487a85b7cb54062a36507f2edda8de7059fc",
+      "mode": "100644",
+      "bytes": 5813
+    },
+    {
+      "path": "system/test_cutlass_int8gemm.py",
+      "sha": "f7a4abe45d6874f99c5a07c39ee77cc0cee066c5",
+      "mode": "100644",
+      "bytes": 6908
+    },
+    {
+      "path": "system/test_full_fused_gemm.py",
+      "sha": "18992fdd759cefc07b5504e7658d9b398615fba1",
+      "mode": "100644",
+      "bytes": 8958
+    },
+    {
+      "path": "system/test_full_grouped_quant_gemm.py",
+      "sha": "e8e9bcda3a020d97e4c949c12f25cfe1c12d8d24",
+      "mode": "100644",
+      "bytes": 10667
+    },
+    {
+      "path": "system/test_group_quantization_inlier_gemm.py",
+      "sha": "2c649188b6dc0ea7a3288d6783dc65c239e2d1f6",
+      "mode": "100644",
+      "bytes": 4517
+    },
+    {
+      "path": "system/test_inlier_gemm.py",
+      "sha": "e723fdf8cc2dbb6a5093c8610cdb5e9f7de9c3ba",
+      "mode": "100644",
+      "bytes": 7265
+    },
+    {
+      "path": "system/test_outlier_extracter.py",
+      "sha": "b5809af1df523f6fd5e671f93bd342dd8d26aedc",
+      "mode": "100644",
+      "bytes": 9680
+    },
+    {
+      "path": "system/test_submission.py",
+      "sha": "0316d97ef3b5922064003a3ab3a42d0a3f0eb40e",
+      "mode": "100644",
+      "bytes": 7740
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}

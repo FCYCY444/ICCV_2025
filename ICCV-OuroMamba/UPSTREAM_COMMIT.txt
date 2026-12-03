@@ -1,0 +1,6 @@
+Original source: https://github.com/gt-synergy-lab/ICCV-OuroMamba
+Resolved source: https://github.com/gt-synergy-lab/ICCV-OuroMamba
+Imported upstream SHA: 562d7e3869afb7fe515db78f61f26ff6770233fa
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
