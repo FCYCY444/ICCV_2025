@@ -1,0 +1,384 @@
+{
+  "folder": "CSL",
+  "repo": "PanLiuCSU/CSL",
+  "resolved_repo": "PanLiuCSU/CSL",
+  "status": "imported",
+  "upstream_commit": "5cac455c1bb76e2449c62025e0bc22d2410b135c",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "6611696188c149d9c835ec0a51d87616cb1784d5918474eb3003d096424676d6",
+  "scope_paths": [],
+  "license_label": "MIT",
+  "source_file_count": 60,
+  "code_file_count": 18,
+  "source_bytes": 9971582,
+  "example_file": "CSL.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha": "0ccfca9c51e4aa8f09faa573e7fe9155343ee9fc",
+      "mode": "100644",
+      "bytes": 576
+    },
+    {
+      "path": "CSL.py",
+      "sha": "0c9d9b7920a3246063a780ef1e7adac914261ad9",
+      "mode": "100644",
+      "bytes": 3068
+    },
+    {
+      "path": "LICENSE",
+      "sha": "edb26b04fa8f613411ae7d106fa45158aa3a52ed",
+      "mode": "100644",
+      "bytes": 1065
+    },
+    {
+      "path": "configs/cityscapes.yaml",
+      "sha": "24ba6f0d08c806b4dd0d68a1d6fd3671de9eabdd",
+      "mode": "100644",
+      "bytes": 765
+    },
+    {
+      "path": "configs/pascal.yaml",
+      "sha": "1223e577ca614d9d208d6853f1c5a091c97f53b2",
+      "mode": "100644",
+      "bytes": 716
+    },
+    {
+      "path": "dataset/semi.py",
+      "sha": "3ba3be18451647c1c9aa993009f8dd439e32ca10",
+      "mode": "100644",
+      "bytes": 3140
+    },
+    {
+      "path": "environment.yml",
+      "sha": "5038ad49d37eafd7ff1483bb7eaa9cb190b19f1f",
+      "mode": "100644",
+      "bytes": 6713
+    },
+    {
+      "path": "model/backbone/resnet.py",
+      "sha": "9183a389239b3cce662c7d89b294881dd5b3dc3c",
+      "mode": "100644",
+      "bytes": 5891
+    },
+    {
+      "path": "model/backbone/xception.py",
+      "sha": "230b5f5ab664841e974a3372f17cbd2d650ab8da",
+      "mode": "100644",
+      "bytes": 7204
+    },
+    {
+      "path": "model/model_helper.py",
+      "sha": "41e5763401b3ee113dcbac0518c84f69081c8992",
+      "mode": "100644",
+      "bytes": 2065
+    },
+    {
+      "path": "model/semseg/deeplabv3plus.py",
+      "sha": "e972fec270231cb8f08cba8995b30a34b7f76d67",
+      "mode": "100644",
+      "bytes": 3804
+    },
+    {
+      "path": "readme.md",
+      "sha": "450cf73d4758c75a51e731d0bc0c89e19ca9a00e",
+      "mode": "100644",
+      "bytes": 6582
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "2d7cbdea23ad262364e0671c59394db2981cee11",
+      "mode": "100644",
+      "bytes": 459
+    },
+    {
+      "path": "scripts/csl.sh",
+      "sha": "d69dab189992c2ed5eca816a94b616bf9ea87e49",
+      "mode": "100755",
+      "bytes": 769
+    },
+    {
+      "path": "scripts/supervised.sh",
+      "sha": "fc73ccbe1643adf37c21eaeb34c22ab9fa2301bf",
+      "mode": "100755",
+      "bytes": 738
+    },
+    {
+      "path": "splits/cityscapes/1_16/labeled.txt",
+      "sha": "fee13cdefaf8c64aaba98ea6b4cac8ccdfc0198d",
+      "mode": "100644",
+      "bytes": 24892
+    },
+    {
+      "path": "splits/cityscapes/1_16/unlabeled.txt",
+      "sha": "6dcebef8973d8d51c68324e1cc06261180eaad9b",
+      "mode": "100644",
+      "bytes": 373888
+    },
+    {
+      "path": "splits/cityscapes/1_2/labeled.txt",
+      "sha": "81ca60efaf15818dd6b8d13861573b3eac816a06",
+      "mode": "100644",
+      "bytes": 199451
+    },
+    {
+      "path": "splits/cityscapes/1_2/unlabeled.txt",
+      "sha": "fc7f3cb5359d0974fe7da7a4e4206cc095f6b0c9",
+      "mode": "100644",
+      "bytes": 199327
+    },
+    {
+      "path": "splits/cityscapes/1_30/labeled.txt",
+      "sha": "4378f84ab11c9636a2c5184bd0231b5002123916",
+      "mode": "100644",
+      "bytes": 13459
+    },
+    {
+      "path": "splits/cityscapes/1_30/unlabeled.txt",
+      "sha": "cddf8f5c2dc6ac11ef4d9e5e184fcaf2d185d2f1",
+      "mode": "100644",
+      "bytes": 385319
+    },
+    {
+      "path": "splits/cityscapes/1_4/labeled.txt",
+      "sha": "badec2ba00fefed039f0fd5479554e216960dd1b",
+      "mode": "100644",
+      "bytes": 99691
+    },
+    {
+      "path": "splits/cityscapes/1_4/unlabeled.txt",
+      "sha": "921237fd91a6c4cb92f583d6d9e8c9e9934274ff",
+      "mode": "100644",
+      "bytes": 299087
+    },
+    {
+      "path": "splits/cityscapes/1_8/labeled.txt",
+      "sha": "79cb775b47f9b3a7424559f7960fff4d72e07a47",
+      "mode": "100644",
+      "bytes": 49839
+    },
+    {
+      "path": "splits/cityscapes/1_8/unlabeled.txt",
+      "sha": "157df1d9494dddfe22a245adfd3316854a3995ef",
+      "mode": "100644",
+      "bytes": 348939
+    },
+    {
+      "path": "splits/cityscapes/val.txt",
+      "sha": "74844e2764aed026a2b3cfd384dc29d63089b64e",
+      "mode": "100644",
+      "bytes": 65899
+    },
+    {
+      "path": "splits/pascal/1464/labeled.txt",
+      "sha": "915063461d3bdc093dcb85af9afcc216cfb7f3ca",
+      "mode": "100644",
+      "bytes": 89303
+    },
+    {
+      "path": "splits/pascal/1464/unlabeled.txt",
+      "sha": "2eef0ff8944f72ca3fd4833ab7a6599fe0e05cc4",
+      "mode": "100644",
+      "bytes": 556197
+    },
+    {
+      "path": "splits/pascal/183/labeled.txt",
+      "sha": "f326c734e8571be19e8ffb080d51289a0a139b0c",
+      "mode": "100644",
+      "bytes": 11162
+    },
+    {
+      "path": "splits/pascal/183/unlabeled.txt",
+      "sha": "0acb57a5ffa5a67245cd9e71db8106daa70538c4",
+      "mode": "100644",
+      "bytes": 634338
+    },
+    {
+      "path": "splits/pascal/1_16/labeled.txt",
+      "sha": "68844d3100d83a51fb679a41df193d69103c6bbe",
+      "mode": "100644",
+      "bytes": 40382
+    },
+    {
+      "path": "splits/pascal/1_16/unlabeled.txt",
+      "sha": "b90608064cdf79e057d367f6fc832b4a3e7ae699",
+      "mode": "100644",
+      "bytes": 605120
+    },
+    {
+      "path": "splits/pascal/1_4/labeled.txt",
+      "sha": "2340ae7624f89ede9c1542e41ba37437f4ca6d6b",
+      "mode": "100644",
+      "bytes": 161406
+    },
+    {
+      "path": "splits/pascal/1_4/unlabeled.txt",
+      "sha": "b3f1bdf069fd470f5c6e282866ff4b15b8f7d754",
+      "mode": "100644",
+      "bytes": 484096
+    },
+    {
+      "path": "splits/pascal/1_8/labeled.txt",
+      "sha": "f844ccc8118155ed1f11c48df7d61f54a589591a",
+      "mode": "100644",
+      "bytes": 80703
+    },
+    {
+      "path": "splits/pascal/1_8/unlabeled.txt",
+      "sha": "a5af84198a53c82507179a2f957c321490cf3d71",
+      "mode": "100644",
+      "bytes": 564799
+    },
+    {
+      "path": "splits/pascal/366/labeled.txt",
+      "sha": "5f38a319d32b619f4a2d3c0fe61bc412f9332102",
+      "mode": "100644",
+      "bytes": 22325
+    },
+    {
+      "path": "splits/pascal/366/unlabeled.txt",
+      "sha": "ea5239b918cc5a900a2cd2177dbbaaed0bb40bf8",
+      "mode": "100644",
+      "bytes": 623175
+    },
+    {
+      "path": "splits/pascal/732/labeled.txt",
+      "sha": "1a29c51095c84120906fb8c374667f8b44885db2",
+      "mode": "100644",
+      "bytes": 44651
+    },
+    {
+      "path": "splits/pascal/732/unlabeled.txt",
+      "sha": "96587e3caced237b8dad811c9bf930c9f1482602",
+      "mode": "100644",
+      "bytes": 600849
+    },
+    {
+      "path": "splits/pascal/92/labeled.txt",
+      "sha": "d32e35f9ec1bbd4382e56c6c1c0d8146d6ab23ee",
+      "mode": "100644",
+      "bytes": 5611
+    },
+    {
+      "path": "splits/pascal/92/unlabeled.txt",
+      "sha": "9dd92d506c7cc036180f939ff612c5a0a74b1c0e",
+      "mode": "100644",
+      "bytes": 639889
+    },
+    {
+      "path": "splits/pascal/train_aug.txt",
+      "sha": "540d1e40856b7177471f2f22f70be5aa9df3b412",
+      "mode": "100644",
+      "bytes": 645502
+    },
+    {
+      "path": "splits/pascal/u2pl_1_16/labeled.txt",
+      "sha": "222946a194cffcbcd5c742f256b4cef3beeca8b8",
+      "mode": "100644",
+      "bytes": 40382
+    },
+    {
+      "path": "splits/pascal/u2pl_1_16/unlabeled.txt",
+      "sha": "c2ea478ba033ebf86221dcc9443b59bd45bf26ca",
+      "mode": "100644",
+      "bytes": 605120
+    },
+    {
+      "path": "splits/pascal/u2pl_1_4/labeled.txt",
+      "sha": "09402ccc85d91decea6ceaf8d110cc8d2b0d3b53",
+      "mode": "100644",
+      "bytes": 161406
+    },
+    {
+      "path": "splits/pascal/u2pl_1_4/unlabeled.txt",
+      "sha": "a2304946742dfc763e00ce5cc6f69eebdd0c2ba8",
+      "mode": "100644",
+      "bytes": 484096
+    },
+    {
+      "path": "splits/pascal/u2pl_1_8/labeled.txt",
+      "sha": "86b798f403a3fff5cf2dd43d90cb1a2bbcbeabc7",
+      "mode": "100644",
+      "bytes": 80703
+    },
+    {
+      "path": "splits/pascal/u2pl_1_8/unlabeled.txt",
+      "sha": "038b368aa2c2be1d4e83475d32892e3c3c6229ef",
+      "mode": "100644",
+      "bytes": 564799
+    },
+    {
+      "path": "splits/pascal/val.txt",
+      "sha": "84f57f1b2e285c57d4ef86e73674c34452e895ee",
+      "mode": "100644",
+      "bytes": 88389
+    },
+    {
+      "path": "supervised.py",
+      "sha": "b2b296e8ce46a4c373bb6d8d7fa40df6af8f2e07",
+      "mode": "100644",
+      "bytes": 2835
+    },
+    {
+      "path": "train/semi_supervised_train.py",
+      "sha": "8b2081be8bb5118a30b23c0efd8b8d4223b3ebf9",
+      "mode": "100644",
+      "bytes": 5704
+    },
+    {
+      "path": "train/supervised_train.py",
+      "sha": "4b3020942c66c241191c0970c11f914345642313",
+      "mode": "100644",
+      "bytes": 6148
+    },
+    {
+      "path": "util/PCOS.py",
+      "sha": "1aaee6715af240596b208fce047c43d2cb5a5860",
+      "mode": "100644",
+      "bytes": 4319
+    },
+    {
+      "path": "util/classes.py",
+      "sha": "1df485eaedbe5bd67c385047eaa0d62d506f7d31",
+      "mode": "100644",
+      "bytes": 2980
+    },
+    {
+      "path": "util/loggingCallback.py",
+      "sha": "8670ea39a2b2e0947ac85d0ea5941f012c88b4ea",
+      "mode": "100644",
+      "bytes": 2351
+    },
+    {
+      "path": "util/ohem.py",
+      "sha": "64da5480e836f8d63d09c6595dba96c774ef93e0",
+      "mode": "100644",
+      "bytes": 2292
+    },
+    {
+      "path": "util/recorder.py",
+      "sha": "e15dc1f88c2762104665320487acb2504531fad5",
+      "mode": "100644",
+      "bytes": 701
+    },
+    {
+      "path": "util/transform.py",
+      "sha": "cc40cc70eeea29a23d647d440c37d4329bfab8bc",
+      "mode": "100644",
+      "bytes": 3262
+    },
+    {
+      "path": "util/utils.py",
+      "sha": "f99b36ee90834c34a18d1414fc29be73e4494196",
+      "mode": "100644",
+      "bytes": 3241
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}

@@ -1,0 +1,6 @@
+Original source: https://github.com/PanLiuCSU/CSL
+Resolved source: https://github.com/PanLiuCSU/CSL
+Imported upstream SHA: 5cac455c1bb76e2449c62025e0bc22d2410b135c
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
