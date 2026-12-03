@@ -1,13 +1,696 @@
 {
   "folder": "MultiADS",
   "repo": "boschresearch/MultiADS",
-  "status": "link_only",
   "resolved_repo": "boschresearch/MultiADS",
+  "status": "imported",
+  "upstream_commit": "90e4ebfb0104117ae21e1c51ca0c46c0b2a90dda",
+  "ref": "main",
   "checked_on": "2026-12-03",
-  "license_label": "unverified",
-  "reason": "License at LICENSE is not an independently reviewed exact custom grant or a recognized standard redistribution grant. Source link only; manual review needed.",
-  "source_file_count": 0,
-  "code_file_count": 0,
+  "manifest_fingerprint": "5c636b8b69ae5b9a72736e06e01577cc4ae8e5be5d4c4d3717bd3d80f468169f",
+  "scope_paths": [],
+  "license_label": "AGPL-3.0",
+  "source_file_count": 112,
+  "code_file_count": 42,
+  "source_bytes": 18159598,
+  "example_file": "dataset.py",
   "omitted": [],
+  "files": [
+    {
+      "path": ".DS_Store",
+      "sha": "95d6379161ec5e74d81466d2f41f91f81b90fca7",
+      "mode": "100644",
+      "bytes": 8196
+    },
+    {
+      "path": ".gitignore",
+      "sha": "a3c12b7d6e6c2000271f069c5b80f14fac61a471",
+      "mode": "100644",
+      "bytes": 3217
+    },
+    {
+      "path": "3rd-party-licenses.txt",
+      "sha": "b845c5c7147722c4f0f59a432b236b30840a8db4",
+      "mode": "100644",
+      "bytes": 14640
+    },
+    {
+      "path": "LICENSE",
+      "sha": "112ba8fb48015a672ed06c19d3d42d09ca820fbc",
+      "mode": "100644",
+      "bytes": 34480
+    },
+    {
+      "path": "README.md",
+      "sha": "4b99d323e2f2d46eebf8ce769bf3e6b6cad36ab6",
+      "mode": "100644",
+      "bytes": 5648
+    },
+    {
+      "path": "data/MAD-Real/meta.json",
+      "sha": "9fd650915210a83ca237a27c263e5fc5f69fa972",
+      "mode": "100644",
+      "bytes": 181281
+    },
+    {
+      "path": "data/MAD-Sim/meta.json",
+      "sha": "d5c59feecd7979136f504a165bb6ca2517817bb9",
+      "mode": "100644",
+      "bytes": 2471863
+    },
+    {
+      "path": "data/Real-IAD/meta.json",
+      "sha": "fdc7f76abb5fb95b6d676a6bce5eddddb3c18c44",
+      "mode": "100644",
+      "bytes": 8230070
+    },
+    {
+      "path": "data/mpdd/meta.json",
+      "sha": "654d9857a671f093a3c83faf1ca63462c424ebce",
+      "mode": "100644",
+      "bytes": 333959
+    },
+    {
+      "path": "data/mvtec/meta.json",
+      "sha": "5195b005b9f2cc2e4d0a8f337253f658bd3d379b",
+      "mode": "100644",
+      "bytes": 1268440
+    },
+    {
+      "path": "data/visa/meta.json",
+      "sha": "0999305464629ddb69f81b033356de07729f75d9",
+      "mode": "100644",
+      "bytes": 2534071
+    },
+    {
+      "path": "data/visa/meta_wo_md.json",
+      "sha": "331719be4b5ea1c121c8bde040952f6b68ed1d55",
+      "mode": "100644",
+      "bytes": 420183
+    },
+    {
+      "path": "dataset.py",
+      "sha": "b36758e604188def55e6190f5e765d01b75f4d84",
+      "mode": "100644",
+      "bytes": 33122
+    },
+    {
+      "path": "domain_adaption.py",
+      "sha": "50e8a629e7a2b6234020b9712ca493b93039aafe",
+      "mode": "100644",
+      "bytes": 2562
+    },
+    {
+      "path": "environment.yml",
+      "sha": "fdc8199419321a222703ce9136c85ccc70413b74",
+      "mode": "100644",
+      "bytes": 609
+    },
+    {
+      "path": "few_shot.py",
+      "sha": "a1ca95d4c9fe55a8602ca6cee0cbce7835296a91",
+      "mode": "100644",
+      "bytes": 2533
+    },
+    {
+      "path": "images/architecture.png",
+      "sha": "bd995281ed95be1217d7c99130b283081479b477",
+      "mode": "100644",
+      "bytes": 878085
+    },
+    {
+      "path": "loss.py",
+      "sha": "e2645b44d8610823ee8c88e7ab23275df08e4ee9",
+      "mode": "100644",
+      "bytes": 12812
+    },
+    {
+      "path": "model.py",
+      "sha": "fef2c42cd2b2d4be31c5c06779f36ee49436001f",
+      "mode": "100644",
+      "bytes": 879
+    },
+    {
+      "path": "notebooks/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "notebooks/data_process.ipynb",
+      "sha": "be208f8bbc7be49127ff2b77d4c191de55aef75e",
+      "mode": "100644",
+      "bytes": 17821
+    },
+    {
+      "path": "open_clip/__init__.py",
+      "sha": "088c86441ec71a241320de79b7b66a6afeb3a049",
+      "mode": "100644",
+      "bytes": 963
+    },
+    {
+      "path": "open_clip/bpe_simple_vocab_16e6.txt.gz",
+      "sha": "7b5088a527f720063f044eb928eee315f63b2fc0",
+      "mode": "100644",
+      "bytes": 1356917
+    },
+    {
+      "path": "open_clip/coca_model.py",
+      "sha": "72ae681a059f7e777562e5e7e774f75659ec767a",
+      "mode": "100644",
+      "bytes": 17824
+    },
+    {
+      "path": "open_clip/constants.py",
+      "sha": "a670bb3fab442baeb9af53b91c312e6982af57ee",
+      "mode": "100644",
+      "bytes": 116
+    },
+    {
+      "path": "open_clip/factory.py",
+      "sha": "b94aa5329c60c617c0913a80777e30e1b959831f",
+      "mode": "100644",
+      "bytes": 15355
+    },
+    {
+      "path": "open_clip/generation_utils.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "open_clip/hf_configs.py",
+      "sha": "e236222bafce0358445ea16953ca0b2d5a84758a",
+      "mode": "100644",
+      "bytes": 1675
+    },
+    {
+      "path": "open_clip/hf_model.py",
+      "sha": "fbccc812757bf10b122ff14096980e0e38d1d221",
+      "mode": "100644",
+      "bytes": 6298
+    },
+    {
+      "path": "open_clip/loss.py",
+      "sha": "4fbf61dacf8d16c22f9978459257d527408196b8",
+      "mode": "100644",
+      "bytes": 7943
+    },
+    {
+      "path": "open_clip/model.py",
+      "sha": "b1bf75169ccaaab8405df990c7ec4b3a2561cf31",
+      "mode": "100644",
+      "bytes": 17866
+    },
+    {
+      "path": "open_clip/model_configs/RN101-quickgelu.json",
+      "sha": "d0db2c161d13138788c4609d373b023b8454d624",
+      "mode": "100644",
+      "bytes": 388
+    },
+    {
+      "path": "open_clip/model_configs/RN101.json",
+      "sha": "b88b4d3acbaa701c614ab0ea65fc88fcfe289c32",
+      "mode": "100644",
+      "bytes": 364
+    },
+    {
+      "path": "open_clip/model_configs/RN50-quickgelu.json",
+      "sha": "8c2f91260cdeb043434dc1e893cce81d4ce7f0d1",
+      "mode": "100644",
+      "bytes": 389
+    },
+    {
+      "path": "open_clip/model_configs/RN50.json",
+      "sha": "33aa884d54fee0076c33676831e49d5e1ffcb8f2",
+      "mode": "100644",
+      "bytes": 364
+    },
+    {
+      "path": "open_clip/model_configs/RN50x16.json",
+      "sha": "3161e1a2c9a839161e652a4d729c2cdc971161db",
+      "mode": "100644",
+      "bytes": 365
+    },
+    {
+      "path": "open_clip/model_configs/RN50x4.json",
+      "sha": "e155237f8ce1026aaaeecc80751eabe6f329f0bb",
+      "mode": "100644",
+      "bytes": 365
+    },
+    {
+      "path": "open_clip/model_configs/RN50x64.json",
+      "sha": "f5aaa2ee3de21ddb03cbd12766a3419bf34898c7",
+      "mode": "100644",
+      "bytes": 370
+    },
+    {
+      "path": "open_clip/model_configs/ViT-B-16-plus-240.json",
+      "sha": "5bbd12bcd01f64d6d0a0aa8316b129327a0d169a",
+      "mode": "100644",
+      "bytes": 295
+    },
+    {
+      "path": "open_clip/model_configs/ViT-B-16-plus.json",
+      "sha": "5dc1e09baccef2b15055c1bffeb9903e760101c6",
+      "mode": "100644",
+      "bytes": 295
+    },
+    {
+      "path": "open_clip/model_configs/ViT-B-16.json",
+      "sha": "395eea77ec3907c0611531aba63459b193e67b9c",
+      "mode": "100644",
+      "bytes": 294
+    },
+    {
+      "path": "open_clip/model_configs/ViT-B-32-plus-256.json",
+      "sha": "2f09c857de9a4c01ae51297a7e2451984879f9de",
+      "mode": "100644",
+      "bytes": 295
+    },
+    {
+      "path": "open_clip/model_configs/ViT-B-32-quickgelu.json",
+      "sha": "ce6bd923593293ed50dfcfb28b73ca7403bcf3c5",
+      "mode": "100644",
+      "bytes": 318
+    },
+    {
+      "path": "open_clip/model_configs/ViT-B-32.json",
+      "sha": "07c8e28eb06fa1813ba932fe4eec668262d1c47f",
+      "mode": "100644",
+      "bytes": 294
+    },
+    {
+      "path": "open_clip/model_configs/ViT-H-14.json",
+      "sha": "3e3a7e934e7f02e41f4829996c4950e05f015a74",
+      "mode": "100644",
+      "bytes": 324
+    },
+    {
+      "path": "open_clip/model_configs/ViT-H-16.json",
+      "sha": "588485455fdf8193ec16474450b94e31c91ea93c",
+      "mode": "100644",
+      "bytes": 324
+    },
+    {
+      "path": "open_clip/model_configs/ViT-L-14-280.json",
+      "sha": "2262deaefa82792d35d73c0d7c8e620525092581",
+      "mode": "100644",
+      "bytes": 296
+    },
+    {
+      "path": "open_clip/model_configs/ViT-L-14-336.json",
+      "sha": "8d1f74c2639c3a3705df9865b9c08215675ddc97",
+      "mode": "100644",
+      "bytes": 296
+    },
+    {
+      "path": "open_clip/model_configs/ViT-L-14.json",
+      "sha": "d4a4bbb1dd4ed4edb317d3ace4f3ad13b211c241",
+      "mode": "100644",
+      "bytes": 296
+    },
+    {
+      "path": "open_clip/model_configs/ViT-L-16-320.json",
+      "sha": "fc2d13ca9ec7f0b56a886ddaf66c4a7ba7a442ba",
+      "mode": "100644",
+      "bytes": 296
+    },
+    {
+      "path": "open_clip/model_configs/ViT-L-16.json",
+      "sha": "82a1cedfa290adacbbdc02bc5d589734c22d41d3",
+      "mode": "100644",
+      "bytes": 296
+    },
+    {
+      "path": "open_clip/model_configs/ViT-M-16-alt.json",
+      "sha": "1a317aad8e02d9c26d2decc7cc49a18dfdf9e0d8",
+      "mode": "100644",
+      "bytes": 325
+    },
+    {
+      "path": "open_clip/model_configs/ViT-M-16.json",
+      "sha": "f2f3225a46e09237730a151d161f70c86b985172",
+      "mode": "100644",
+      "bytes": 294
+    },
+    {
+      "path": "open_clip/model_configs/ViT-M-32-alt.json",
+      "sha": "fd222aeac0f582ef6a1a33f1b3fec70a5b386ac0",
+      "mode": "100644",
+      "bytes": 294
+    },
+    {
+      "path": "open_clip/model_configs/ViT-M-32.json",
+      "sha": "4f718642821035d9776d1e006817d65ede074366",
+      "mode": "100644",
+      "bytes": 294
+    },
+    {
+      "path": "open_clip/model_configs/ViT-S-16-alt.json",
+      "sha": "a8c056555e4da3ba0d1475a61fc316362ecce76f",
+      "mode": "100644",
+      "bytes": 294
+    },
+    {
+      "path": "open_clip/model_configs/ViT-S-16.json",
+      "sha": "1d8504e59658803f3093e5b05de45f30a09b8185",
+      "mode": "100644",
+      "bytes": 294
+    },
+    {
+      "path": "open_clip/model_configs/ViT-S-32-alt.json",
+      "sha": "e1dfdec9824df09a2010e991ccfa1d9ee2f45807",
+      "mode": "100644",
+      "bytes": 294
+    },
+    {
+      "path": "open_clip/model_configs/ViT-S-32.json",
+      "sha": "9b8b4191b268de267268cfcb90fc01c6b9df07d8",
+      "mode": "100644",
+      "bytes": 294
+    },
+    {
+      "path": "open_clip/model_configs/ViT-bigG-14.json",
+      "sha": "2cfba479a2e8f3737e71ce240732bf3bc743d8b7",
+      "mode": "100644",
+      "bytes": 354
+    },
+    {
+      "path": "open_clip/model_configs/ViT-e-14.json",
+      "sha": "91a0fe14d25a107fb8ec48dd7faae313fd26ed7b",
+      "mode": "100644",
+      "bytes": 354
+    },
+    {
+      "path": "open_clip/model_configs/ViT-g-14.json",
+      "sha": "8c4b7325cc75b6112be7107d36ae2cb5762d9091",
+      "mode": "100644",
+      "bytes": 353
+    },
+    {
+      "path": "open_clip/model_configs/coca_ViT-B-32.json",
+      "sha": "7e7eb520a6a0096e5602d509ecd6186e278f4725",
+      "mode": "100644",
+      "bytes": 659
+    },
+    {
+      "path": "open_clip/model_configs/coca_ViT-L-14.json",
+      "sha": "3d5ca4ca2338540f06852df5ff35ea6277e64555",
+      "mode": "100644",
+      "bytes": 664
+    },
+    {
+      "path": "open_clip/model_configs/coca_base.json",
+      "sha": "cf8c6cecb78a49d7e7140145a0307cbd561077c2",
+      "mode": "100644",
+      "bytes": 669
+    },
+    {
+      "path": "open_clip/model_configs/coca_roberta-ViT-B-32.json",
+      "sha": "fb46354b95a17a46d7fcfd9d504e917ee6c1608c",
+      "mode": "100644",
+      "bytes": 517
+    },
+    {
+      "path": "open_clip/model_configs/convnext_base.json",
+      "sha": "bb6dba181d950ea5081155c90d47e72c94816b80",
+      "mode": "100644",
+      "bytes": 421
+    },
+    {
+      "path": "open_clip/model_configs/convnext_base_w.json",
+      "sha": "82ea7ae3659e5514f37ff982f0ab1141dff4bd18",
+      "mode": "100644",
+      "bytes": 422
+    },
+    {
+      "path": "open_clip/model_configs/convnext_base_w_320.json",
+      "sha": "0a07c4e16abaa4015ecc5f82ec845de16e1f9d88",
+      "mode": "100644",
+      "bytes": 422
+    },
+    {
+      "path": "open_clip/model_configs/convnext_large.json",
+      "sha": "c4a1fea73dbead71c218a0e74b9b15f9b252e3ef",
+      "mode": "100644",
+      "bytes": 423
+    },
+    {
+      "path": "open_clip/model_configs/convnext_large_d.json",
+      "sha": "ae8fed21b58e1a6a411daf8b792ee50f0ab42346",
+      "mode": "100644",
+      "bytes": 420
+    },
+    {
+      "path": "open_clip/model_configs/convnext_large_d_320.json",
+      "sha": "54c3df36a6f56ace0b12ada24c13058de96feed8",
+      "mode": "100644",
+      "bytes": 420
+    },
+    {
+      "path": "open_clip/model_configs/convnext_small.json",
+      "sha": "3592c2a5cd21aae8d2544931773cf7603f67ea28",
+      "mode": "100644",
+      "bytes": 422
+    },
+    {
+      "path": "open_clip/model_configs/convnext_tiny.json",
+      "sha": "ad11470f5ec40ffec771096971ce58d3d5b9249b",
+      "mode": "100644",
+      "bytes": 422
+    },
+    {
+      "path": "open_clip/model_configs/convnext_xlarge.json",
+      "sha": "2a909965932eef994177c829fefc2bdc1c219b3f",
+      "mode": "100644",
+      "bytes": 426
+    },
+    {
+      "path": "open_clip/model_configs/convnext_xxlarge.json",
+      "sha": "23a55a681c346d1a315d8a163c1cb6ad495e6a91",
+      "mode": "100644",
+      "bytes": 427
+    },
+    {
+      "path": "open_clip/model_configs/convnext_xxlarge_320.json",
+      "sha": "ac5134ca12cbaa97772cde059270d345386a74c7",
+      "mode": "100644",
+      "bytes": 427
+    },
+    {
+      "path": "open_clip/model_configs/mt5-base-ViT-B-32.json",
+      "sha": "58cad89cf0f446bbe15e4e25b1ac43424a828017",
+      "mode": "100644",
+      "bytes": 325
+    },
+    {
+      "path": "open_clip/model_configs/mt5-xl-ViT-H-14.json",
+      "sha": "b432810777ba7269dbb0e89edfe65cdd27e7d255",
+      "mode": "100644",
+      "bytes": 349
+    },
+    {
+      "path": "open_clip/model_configs/roberta-ViT-B-32.json",
+      "sha": "ed687d472a73bb2ac96025f355f80437ab14c260",
+      "mode": "100644",
+      "bytes": 343
+    },
+    {
+      "path": "open_clip/model_configs/swin_base_patch4_window7_224.json",
+      "sha": "bd6820f0cf2aa655e0a2723287f4b78895a58e6a",
+      "mode": "100644",
+      "bytes": 380
+    },
+    {
+      "path": "open_clip/model_configs/vit_medium_patch16_gap_256.json",
+      "sha": "8843eaf08cad16c3e7b5f496fd650715c9573f65",
+      "mode": "100644",
+      "bytes": 377
+    },
+    {
+      "path": "open_clip/model_configs/vit_relpos_medium_patch16_cls_224.json",
+      "sha": "ed217b202d5e6071c5307f4547c97ff4cfe2abd1",
+      "mode": "100644",
+      "bytes": 384
+    },
+    {
+      "path": "open_clip/model_configs/xlm-roberta-base-ViT-B-32.json",
+      "sha": "751bccc2c6fc41bc4ff20182de88d86739d518d9",
+      "mode": "100644",
+      "bytes": 327
+    },
+    {
+      "path": "open_clip/model_configs/xlm-roberta-large-ViT-H-14.json",
+      "sha": "31f271faa9bbb7a9da53900b483a4c00a16f3c4a",
+      "mode": "100644",
+      "bytes": 357
+    },
+    {
+      "path": "open_clip/modified_resnet.py",
+      "sha": "ea2c564f8a76ae77b1999710673f5ea676695b05",
+      "mode": "100644",
+      "bytes": 7216
+    },
+    {
+      "path": "open_clip/openai.py",
+      "sha": "cc4e13e876d6a7a3463b457e62c517cb063b1356",
+      "mode": "100644",
+      "bytes": 5446
+    },
+    {
+      "path": "open_clip/pretrained.py",
+      "sha": "87e7e527497d643fdf6ac931ac73b6e887a90d0d",
+      "mode": "100644",
+      "bytes": 14144
+    },
+    {
+      "path": "open_clip/push_to_hf_hub.py",
+      "sha": "23c0631c81dcb43829b7374fac09406ecefcb436",
+      "mode": "100644",
+      "bytes": 7660
+    },
+    {
+      "path": "open_clip/timm_model.py",
+      "sha": "dc71a693f9a42ec01fd88d307661bc382b4d05bc",
+      "mode": "100644",
+      "bytes": 5077
+    },
+    {
+      "path": "open_clip/tokenizer.py",
+      "sha": "23fcfcbcb4ca051ba5bba7520918693001999282",
+      "mode": "100644",
+      "bytes": 7411
+    },
+    {
+      "path": "open_clip/transform.py",
+      "sha": "4d90d4c71f9830a1f81a58f2efbb7e8be3876bb3",
+      "mode": "100644",
+      "bytes": 4807
+    },
+    {
+      "path": "open_clip/transformer.py",
+      "sha": "1a013e4f9ce85c83616565e8af651b4dde2d0f2a",
+      "mode": "100644",
+      "bytes": 28485
+    },
+    {
+      "path": "open_clip/utils.py",
+      "sha": "51e80c5e296b24cae130ab0459baf268e0db7673",
+      "mode": "100644",
+      "bytes": 2223
+    },
+    {
+      "path": "open_clip/version.py",
+      "sha": "48aa744fb053599044caf0253b889b5cfe5b78e7",
+      "mode": "100644",
+      "bytes": 23
+    },
+    {
+      "path": "prompts/new_prompt_ensemble_mpdd.py",
+      "sha": "5c88e192cb350d7a315af1a97fd2b921abbad6b9",
+      "mode": "100644",
+      "bytes": 4793
+    },
+    {
+      "path": "prompts/new_prompt_ensemble_mpdd_single.py",
+      "sha": "86de9398962b5eb57bbcfbcdecf1c65066f3c962",
+      "mode": "100644",
+      "bytes": 3749
+    },
+    {
+      "path": "prompts/prompt_ensemble_mad_real.py",
+      "sha": "34926e5bae9558224db1fe4f265e3e899dd8a913",
+      "mode": "100644",
+      "bytes": 3653
+    },
+    {
+      "path": "prompts/prompt_ensemble_mad_sim.py",
+      "sha": "8b935494a795864362ca5492a1820ae30e0a9598",
+      "mode": "100644",
+      "bytes": 4702
+    },
+    {
+      "path": "prompts/prompt_ensemble_mvtec_20cls.py",
+      "sha": "93b8e643dc0c7a2f3416a479fe9b856bbb9f1fd1",
+      "mode": "100644",
+      "bytes": 13583
+    },
+    {
+      "path": "prompts/prompt_ensemble_mvtec_20cls_single.py",
+      "sha": "e9b07e79818b6d5d4754a364805161156c4f6edf",
+      "mode": "100644",
+      "bytes": 10599
+    },
+    {
+      "path": "prompts/prompt_ensemble_real_IAD.py",
+      "sha": "01638fc9ca61948dbd9bb53b1fa892a335f7be57",
+      "mode": "100644",
+      "bytes": 7206
+    },
+    {
+      "path": "prompts/prompt_ensemble_real_IAD_simple.py",
+      "sha": "b6745dd32ce8663dab1c35ca9191ca72d82bc23e",
+      "mode": "100644",
+      "bytes": 5776
+    },
+    {
+      "path": "prompts/prompt_ensemble_visa_19cls.py",
+      "sha": "7349b86dfb881d64a7c97be6e8f197088a883bf0",
+      "mode": "100644",
+      "bytes": 10331
+    },
+    {
+      "path": "prompts/prompt_ensemble_visa_19cls_single.py",
+      "sha": "9f140d91e9f899d01ced783b8eb9ad23c1b93d89",
+      "mode": "100644",
+      "bytes": 7817
+    },
+    {
+      "path": "prompts/prompt_ensemble_visa_19cls_test.py",
+      "sha": "10de1e8c1b2d22f74761ccdf15e58d918954cfd1",
+      "mode": "100644",
+      "bytes": 12512
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "24d291712da76c57a470461c5906137ddcc70de0",
+      "mode": "100644",
+      "bytes": 325
+    },
+    {
+      "path": "test.py",
+      "sha": "2eb213458ea2aaece132ac2760f73a6f8bdf0d58",
+      "mode": "100644",
+      "bytes": 18967
+    },
+    {
+      "path": "test_multi_defect.py",
+      "sha": "7a8c64ec3caefb4544a0afd4ed79b86bb04db4fd",
+      "mode": "100644",
+      "bytes": 25444
+    },
+    {
+      "path": "test_prior_knowledge.py",
+      "sha": "a7b9121d65df91c488a295137f4468ca343a26dd",
+      "mode": "100644",
+      "bytes": 21006
+    },
+    {
+      "path": "train.py",
+      "sha": "bcf26bc773b81a1e80f12b36e3dacd5388d4d638",
+      "mode": "100644",
+      "bytes": 12032
+    },
+    {
+      "path": "train_multi_seg.py",
+      "sha": "242f966ad672d384ff541ab0e7d48c291093a3c2",
+      "mode": "100644",
+      "bytes": 15212
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
   "provenance_file": "SOURCE.md"
 }

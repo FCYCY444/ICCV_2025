@@ -1,0 +1,6 @@
+Original source: https://github.com/boschresearch/MultiADS
+Resolved source: https://github.com/boschresearch/MultiADS
+Imported upstream SHA: 90e4ebfb0104117ae21e1c51ca0c46c0b2a90dda
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
