@@ -1,0 +1,6 @@
+Original source: https://github.com/AVC2-UESTC/MobileIE
+Resolved source: https://github.com/AVC2-UESTC/MobileIE
+Imported upstream SHA: 7030d125e28a0b9c30075f84f79f165acd13bdc5
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03

@@ -1,0 +1,486 @@
+{
+  "folder": "MobileIE",
+  "repo": "AVC2-UESTC/MobileIE",
+  "resolved_repo": "AVC2-UESTC/MobileIE",
+  "status": "imported",
+  "upstream_commit": "7030d125e28a0b9c30075f84f79f165acd13bdc5",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "5004340234a2d2f8d7cf08e929e0b638ceb2767cd633df84d5e8660090b9d6bc",
+  "scope_paths": [],
+  "license_label": "Apache-2.0",
+  "source_file_count": 77,
+  "code_file_count": 47,
+  "source_bytes": 6120191,
+  "example_file": "complexity.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "mode": "100644",
+      "bytes": 11357
+    },
+    {
+      "path": "README.md",
+      "sha": "84b1507e82a37d2424fef086c7ef2766ed665770",
+      "mode": "100644",
+      "bytes": 3306
+    },
+    {
+      "path": "complexity.py",
+      "sha": "0a53a8d8842219228796b622ceb846097061d053",
+      "mode": "100644",
+      "bytes": 2185
+    },
+    {
+      "path": "config/isp.yaml",
+      "sha": "501c7127df38452f9a77a4144aa6f9aa930211fa",
+      "mode": "100644",
+      "bytes": 608
+    },
+    {
+      "path": "config/lle.yaml",
+      "sha": "1864990f35aa0c7b836c3f4d58e5b726b9e418bb",
+      "mode": "100644",
+      "bytes": 687
+    },
+    {
+      "path": "data/__init__.py",
+      "sha": "cf4174e897919dfab65d921dc246d94ffc427d27",
+      "mode": "100644",
+      "bytes": 2404
+    },
+    {
+      "path": "data/ispdata.py",
+      "sha": "83a5445fefe2ec13020fffb5f3e15066424901c5",
+      "mode": "100644",
+      "bytes": 1387
+    },
+    {
+      "path": "data/lledata.py",
+      "sha": "8d4f38054f4f6c33e08888114ea347c9ceb372c2",
+      "mode": "100644",
+      "bytes": 1118
+    },
+    {
+      "path": "datasets/isp/Input/10.png",
+      "sha": "258153f4f88995d436787a070003b7c86ca406c4",
+      "mode": "100644",
+      "bytes": 63337
+    },
+    {
+      "path": "datasets/isp/Input/15.png",
+      "sha": "6531f0e8cb8b5ee8c327a352dcac31af2e75c3a3",
+      "mode": "100644",
+      "bytes": 69345
+    },
+    {
+      "path": "datasets/isp/gt/10.png",
+      "sha": "92c6e8e490382dbf49f8203ced64a99c2b3fd93d",
+      "mode": "100644",
+      "bytes": 121315
+    },
+    {
+      "path": "datasets/isp/gt/15.png",
+      "sha": "7e805ae20c569c2d5728dbbfe72910a99c811256",
+      "mode": "100644",
+      "bytes": 53643
+    },
+    {
+      "path": "datasets/lle/gt/1.png",
+      "sha": "44ce2fa69de517295da8eb692951ecb285bf4b1e",
+      "mode": "100644",
+      "bytes": 424319
+    },
+    {
+      "path": "datasets/lle/gt/22.png",
+      "sha": "7ae73a973566d2a98ee0242cc6461c96cd8cccbf",
+      "mode": "100644",
+      "bytes": 428830
+    },
+    {
+      "path": "datasets/lle/input/1.png",
+      "sha": "b48999b55e35e2e87ec5025330e6930f8c3af01d",
+      "mode": "100644",
+      "bytes": 346317
+    },
+    {
+      "path": "datasets/lle/input/22.png",
+      "sha": "687ca0d5575c5d38a693fd114938cc88f31fa969",
+      "mode": "100644",
+      "bytes": 316087
+    },
+    {
+      "path": "datasets/uie/gt/3_img_.png",
+      "sha": "4956b2a6eb657cbe1d34d9534a6daff6d91d3093",
+      "mode": "100644",
+      "bytes": 646806
+    },
+    {
+      "path": "datasets/uie/gt/8_img_.png",
+      "sha": "e74e4991bf547e70f25232835531175574f53649",
+      "mode": "100644",
+      "bytes": 469393
+    },
+    {
+      "path": "datasets/uie/input/3_img_.png",
+      "sha": "089f2af748496db6905e53d0a465b92aca5fc4d0",
+      "mode": "100644",
+      "bytes": 549185
+    },
+    {
+      "path": "datasets/uie/input/8_img_.png",
+      "sha": "df68b4a51ac7473c661795e74d08a37b0f184f6f",
+      "mode": "100644",
+      "bytes": 355540
+    },
+    {
+      "path": "figs/framework.png",
+      "sha": "87e54255ae639a58ab10f7638d78fa07a99e1a9a",
+      "mode": "100644",
+      "bytes": 1901435
+    },
+    {
+      "path": "logger.py",
+      "sha": "1dd9453bc52975dc1558ddd21184b662bb40a064",
+      "mode": "100644",
+      "bytes": 1355
+    },
+    {
+      "path": "loss.py",
+      "sha": "4c077bbd9cf8b52b022e4f3b336bfc3e6c8e2b0b",
+      "mode": "100644",
+      "bytes": 3446
+    },
+    {
+      "path": "main.py",
+      "sha": "a9cf8edbacb2a990eec2721b12952acb70b1fccb",
+      "mode": "100644",
+      "bytes": 5480
+    },
+    {
+      "path": "model/__init__.py",
+      "sha": "2d39dadd531e2a204cfb05f07a700f762da4d457",
+      "mode": "100644",
+      "bytes": 1212
+    },
+    {
+      "path": "model/isp.py",
+      "sha": "197d57f40d76b8e2a9cd36cd211a3dfd6bffddf9",
+      "mode": "100644",
+      "bytes": 3523
+    },
+    {
+      "path": "model/lle.py",
+      "sha": "3c18671b38006146fdfe3c9c589eff2dadaaa385",
+      "mode": "100644",
+      "bytes": 3499
+    },
+    {
+      "path": "model/utils.py",
+      "sha": "f237ef1f20dd737fd0340e259293917af1073786",
+      "mode": "100644",
+      "bytes": 14721
+    },
+    {
+      "path": "model/utils_IWO.py",
+      "sha": "2c71c2ddf787c1fc59b3e9440211d65989e3f8b8",
+      "mode": "100644",
+      "bytes": 15727
+    },
+    {
+      "path": "onnx2tflite/build/lib/onnx2tflite/__init__.py",
+      "sha": "9f4f7345e144cab2b550f6d85cf1f9909f788d76",
+      "mode": "100644",
+      "bytes": 58
+    },
+    {
+      "path": "onnx2tflite/build/lib/onnx2tflite/__main__.py",
+      "sha": "7742dcb209fe73fcac4a851f96cd3ec2d084dfaa",
+      "mode": "100644",
+      "bytes": 2419
+    },
+    {
+      "path": "onnx2tflite/build/lib/onnx2tflite/converter.py",
+      "sha": "b8a9bda4aee4850ab6a46397c80e586874ada5d7",
+      "mode": "100644",
+      "bytes": 5812
+    },
+    {
+      "path": "onnx2tflite/dist/onnx2tflite-2.0-py3.8.egg",
+      "sha": "f65256cb13ed0e72380ee336eba635a092fa5f82",
+      "mode": "100644",
+      "bytes": 10621
+    },
+    {
+      "path": "onnx2tflite/onnx2tflite.egg-info/PKG-INFO",
+      "sha": "c3a8282e584039d26228366e6762361d09cffc18",
+      "mode": "100644",
+      "bytes": 7330
+    },
+    {
+      "path": "onnx2tflite/onnx2tflite.egg-info/SOURCES.txt",
+      "sha": "a4d18973d0f9b0a1578f4142be7df05003ddcbc9",
+      "mode": "100644",
+      "bytes": 351
+    },
+    {
+      "path": "onnx2tflite/onnx2tflite.egg-info/dependency_links.txt",
+      "sha": "8b137891791fe96927ad78e64b0aad7bded08bdc",
+      "mode": "100644",
+      "bytes": 1
+    },
+    {
+      "path": "onnx2tflite/onnx2tflite.egg-info/requires.txt",
+      "sha": "e63ad34606d7dff8188d55ba5d90ba6a5d84afd5",
+      "mode": "100644",
+      "bytes": 81
+    },
+    {
+      "path": "onnx2tflite/onnx2tflite.egg-info/top_level.txt",
+      "sha": "458ff7fa98e58ccd64f4dda6672cba1e4431e6c0",
+      "mode": "100644",
+      "bytes": 12
+    },
+    {
+      "path": "onnx2tflite/onnx2tflite.py",
+      "sha": "b95d498dac2340975e85bfcf6d1dfb94f03ffb8a",
+      "mode": "100644",
+      "bytes": 499
+    },
+    {
+      "path": "onnx2tflite/onnx2tflite/__init__.py",
+      "sha": "9f4f7345e144cab2b550f6d85cf1f9909f788d76",
+      "mode": "100644",
+      "bytes": 58
+    },
+    {
+      "path": "onnx2tflite/onnx2tflite/__main__.py",
+      "sha": "7742dcb209fe73fcac4a851f96cd3ec2d084dfaa",
+      "mode": "100644",
+      "bytes": 2419
+    },
+    {
+      "path": "onnx2tflite/onnx2tflite/components/__init__.py",
+      "sha": "b3068eb58b7a9d89f330dd9373582e5c88885fe2",
+      "mode": "100644",
+      "bytes": 234
+    },
+    {
+      "path": "onnx2tflite/onnx2tflite/components/builder.py",
+      "sha": "6e65ca46217c3817d7255ac7e29945ccca38093b",
+      "mode": "100644",
+      "bytes": 4082
+    },
+    {
+      "path": "onnx2tflite/onnx2tflite/components/builder1.py",
+      "sha": "660dbdc86d718caf3d8051fb6e39b2710564cd1d",
+      "mode": "100644",
+      "bytes": 8603
+    },
+    {
+      "path": "onnx2tflite/onnx2tflite/components/dataloader.py",
+      "sha": "5282a168d05007fe55543b3d7410526de6192907",
+      "mode": "100644",
+      "bytes": 2490
+    },
+    {
+      "path": "onnx2tflite/onnx2tflite/components/onnx_loader.py",
+      "sha": "85ba3cd52666e41f4422d4d74188c1628d0eaf9a",
+      "mode": "100644",
+      "bytes": 6110
+    },
+    {
+      "path": "onnx2tflite/onnx2tflite/components/output_check.py",
+      "sha": "be1d25256fecaa380db8e7692edfe20cd7bf4d74",
+      "mode": "100644",
+      "bytes": 3444
+    },
+    {
+      "path": "onnx2tflite/onnx2tflite/converter.py",
+      "sha": "8af78679fb28118400d8402ba48a683e38b694a8",
+      "mode": "100644",
+      "bytes": 6409
+    },
+    {
+      "path": "onnx2tflite/onnx2tflite/layers/__init__.py",
+      "sha": "98af7fa86dce896999ac8c233c2bc9863d34c8a4",
+      "mode": "100644",
+      "bytes": 157
+    },
+    {
+      "path": "onnx2tflite/onnx2tflite/layers/activations_layers.py",
+      "sha": "aaf415a2df9a235dd9c407580ef179178ea236f4",
+      "mode": "100644",
+      "bytes": 6313
+    },
+    {
+      "path": "onnx2tflite/onnx2tflite/layers/common_layers.py",
+      "sha": "b8f6d80ea5aace1d3703b836f6ec97850fb54b7c",
+      "mode": "100644",
+      "bytes": 15733
+    },
+    {
+      "path": "onnx2tflite/onnx2tflite/layers/conv_layers.py",
+      "sha": "2c6f036ef0003a0551b48210fb332cdfa26c19be",
+      "mode": "100644",
+      "bytes": 17396
+    },
+    {
+      "path": "onnx2tflite/onnx2tflite/layers/deformation_layers.py",
+      "sha": "28036e3c2066af2e0f2a6a1768939fa0ba59f7bc",
+      "mode": "100644",
+      "bytes": 15243
+    },
+    {
+      "path": "onnx2tflite/onnx2tflite/layers/mathematics_layers.py",
+      "sha": "dea3de23b2d15bc15d858ea830f6c3768543580b",
+      "mode": "100644",
+      "bytes": 9899
+    },
+    {
+      "path": "onnx2tflite/onnx2tflite/utils/__init__.py",
+      "sha": "f3bf93a2679dcdf0f7cd285bd510bce875fe986f",
+      "mode": "100644",
+      "bytes": 91
+    },
+    {
+      "path": "onnx2tflite/onnx2tflite/utils/definitions.py",
+      "sha": "17e1fe2552ecdf7d40076300a7710a071847d7f1",
+      "mode": "100644",
+      "bytes": 1694
+    },
+    {
+      "path": "onnx2tflite/onnx2tflite/utils/dimension_utils.py",
+      "sha": "9166e69f28f81a1cc6a5646728aeb4ff4d5ca70a",
+      "mode": "100644",
+      "bytes": 1544
+    },
+    {
+      "path": "onnx2tflite/onnx2tflite/utils/graph_tools.py",
+      "sha": "82ca61015b84ea72b7e105550053bfb80152a005",
+      "mode": "100644",
+      "bytes": 2868
+    },
+    {
+      "path": "onnx2tflite/onnx2tflite/utils/op_registry.py",
+      "sha": "c96a5f303024cc841ec2b544ea4b57f4666286dc",
+      "mode": "100644",
+      "bytes": 1095
+    },
+    {
+      "path": "onnx2tflite/setup.py",
+      "sha": "ba7e41941ba1f2699f7da2a1e66d1f21734721e9",
+      "mode": "100644",
+      "bytes": 559
+    },
+    {
+      "path": "onnx2tflite/test/test_concat.py",
+      "sha": "75d676e7cad79d419dfaf4ca0bf5f245d14d2854",
+      "mode": "100644",
+      "bytes": 1469
+    },
+    {
+      "path": "onnx2tflite/test/test_reshape_transpose.py",
+      "sha": "f8cb5a50cbee71a0c52de88b51846b23230c3a23",
+      "mode": "100644",
+      "bytes": 1318
+    },
+    {
+      "path": "onnx2tflite/test/test_squeeze.py",
+      "sha": "0e61408d2c96ad54cfcc60325a41193bf3473bf9",
+      "mode": "100644",
+      "bytes": 1149
+    },
+    {
+      "path": "onnx2tflite/test/test_torchvison.py",
+      "sha": "98286d1053e646557832eabb60c63d0221afa887",
+      "mode": "100644",
+      "bytes": 2228
+    },
+    {
+      "path": "onnx_to_tf.py",
+      "sha": "679436b2d78c8654a106d52a7c023eb084ca90db",
+      "mode": "100644",
+      "bytes": 444
+    },
+    {
+      "path": "option.py",
+      "sha": "0e2dad6c14e05c090d88488996e5c11db29b52c3",
+      "mode": "100644",
+      "bytes": 2146
+    },
+    {
+      "path": "pretrain/lolv1.onnx",
+      "sha": "acf5600dca39648f6d169401758d5c10386c5fc3",
+      "mode": "100644",
+      "bytes": 18844
+    },
+    {
+      "path": "pretrain/lolv1.tflite",
+      "sha": "8a7f38f4c9c8a865faa53561060de7784400ea8a",
+      "mode": "100644",
+      "bytes": 23228
+    },
+    {
+      "path": "pretrain/lolv1_best_slim.pkl",
+      "sha": "4e0c68ac2826d28490936b9f65e1a204b0884baf",
+      "mode": "100644",
+      "bytes": 21868
+    },
+    {
+      "path": "pretrain/lolv2_real_best_slim.pkl",
+      "sha": "250e15c475a3ce683cd0e3070f7641bd9e9f44ef",
+      "mode": "100644",
+      "bytes": 21868
+    },
+    {
+      "path": "pretrain/mai25_isp_challenge_best_slim.pkl",
+      "sha": "c1f83260c39b7229f8e921bdda5bf2089a966784",
+      "mode": "100644",
+      "bytes": 22124
+    },
+    {
+      "path": "pretrain/uieb_best_slim.pkl",
+      "sha": "dca73d51da65017255cc265b92c2f2149efcbdef",
+      "mode": "100644",
+      "bytes": 21868
+    },
+    {
+      "path": "pretrain/zrr_best_slim.pkl",
+      "sha": "f09c379b9ce38d28cc5e7a358ddba3553caeedec",
+      "mode": "100644",
+      "bytes": 22124
+    },
+    {
+      "path": "test_TFLite_ISP.py",
+      "sha": "638ef62c73e6238ee27497a72da35a5360e707a3",
+      "mode": "100644",
+      "bytes": 2991
+    },
+    {
+      "path": "test_TFLite_RGB.py",
+      "sha": "a098c16b4dd935281ceb05d617698707414cff5f",
+      "mode": "100644",
+      "bytes": 2509
+    },
+    {
+      "path": "tf_to_TFLite.py",
+      "sha": "c8c85bcafdfdb87c01da91d649d1371b972ae269",
+      "mode": "100644",
+      "bytes": 461
+    },
+    {
+      "path": "torch_to_onnx.py",
+      "sha": "a10efde4181dc491c7968491efd2dd3292e17ec5",
+      "mode": "100644",
+      "bytes": 2360
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}
