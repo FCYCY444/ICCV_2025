@@ -1,0 +1,6 @@
+Original source: https://github.com/OptMN-Lab/SAMO
+Resolved source: https://github.com/OptMN-Lab/SAMO
+Imported upstream SHA: 3b686c9926045e3fae22eb9c4618983fdd96986f
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03

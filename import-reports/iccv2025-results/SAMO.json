@@ -1,0 +1,312 @@
+{
+  "folder": "SAMO",
+  "repo": "OptMN-Lab/SAMO",
+  "resolved_repo": "OptMN-Lab/SAMO",
+  "status": "imported",
+  "upstream_commit": "3b686c9926045e3fae22eb9c4618983fdd96986f",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "87b7c210aaeca34c2005b6fa0677740ea9826c390f3857db70d618428eafa49f",
+  "scope_paths": [],
+  "license_label": "MIT",
+  "source_file_count": 48,
+  "code_file_count": 44,
+  "source_bytes": 1564809,
+  "example_file": "setup.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha": "b60035e43d4e4fff00fb10d545985d508ad0aa3c",
+      "mode": "100644",
+      "bytes": 1066
+    },
+    {
+      "path": "README.md",
+      "sha": "dd6f5633ecc0fe280749337feb957aab5fe87247",
+      "mode": "100644",
+      "bytes": 1069
+    },
+    {
+      "path": "experiments/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "experiments/celeba/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "experiments/celeba/data.py",
+      "sha": "1ef6d86698808bd939d2bb7bc9058a638bd062cb",
+      "mode": "100644",
+      "bytes": 2146
+    },
+    {
+      "path": "experiments/celeba/hessian.py",
+      "sha": "3310c32ba1f8e2bcf76980189dab836791b967e0",
+      "mode": "100644",
+      "bytes": 3601
+    },
+    {
+      "path": "experiments/celeba/hvp_operator.py",
+      "sha": "e6bc360c161a01646a8cfafc44846dcfa8c78894",
+      "mode": "100644",
+      "bytes": 5341
+    },
+    {
+      "path": "experiments/celeba/models.py",
+      "sha": "a43091d2ac4577331ba73c4a4e8639d40fe336c1",
+      "mode": "100644",
+      "bytes": 2344
+    },
+    {
+      "path": "experiments/celeba/run.sh",
+      "sha": "c8655ce6a35ddc7cf022a87e9b3e59c8b86c2cee",
+      "mode": "100644",
+      "bytes": 284
+    },
+    {
+      "path": "experiments/celeba/trainer.py",
+      "sha": "381c321b45851dcfd0ca8f5852f93d76a25d0d00",
+      "mode": "100644",
+      "bytes": 9134
+    },
+    {
+      "path": "experiments/celeba/trainer_one_task.py",
+      "sha": "c88c8118444c91be27f2b32dc9dffd2db542be11",
+      "mode": "100644",
+      "bytes": 4446
+    },
+    {
+      "path": "experiments/celeba/trainer_samo.py",
+      "sha": "8331aa2cdb49120573b8e0baf14af33b077fda26",
+      "mode": "100644",
+      "bytes": 11925
+    },
+    {
+      "path": "experiments/celeba/utils.py",
+      "sha": "b31b5b91c510d99078d2e58fd2539341840c98d5",
+      "mode": "100644",
+      "bytes": 5320
+    },
+    {
+      "path": "experiments/cityscapes/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "experiments/cityscapes/data.py",
+      "sha": "a5c18084898dd5435a4757b7ae83eda10f67e554",
+      "mode": "100644",
+      "bytes": 3390
+    },
+    {
+      "path": "experiments/cityscapes/models.py",
+      "sha": "f76bb146bb39cda154935af9b380951f1c2ed4f2",
+      "mode": "100644",
+      "bytes": 19160
+    },
+    {
+      "path": "experiments/cityscapes/run.sh",
+      "sha": "82fa9a6ec282fcd4448a2f9f2d9ef7abd248fccf",
+      "mode": "100644",
+      "bytes": 255
+    },
+    {
+      "path": "experiments/cityscapes/trainer.py",
+      "sha": "f68edd6cb2dffadf7c3e0e9ac6d3d4de6887ac1f",
+      "mode": "100644",
+      "bytes": 11661
+    },
+    {
+      "path": "experiments/cityscapes/trainer_samo.py",
+      "sha": "8ad99f9bed4609f33f3410c09ab51c574c12b301",
+      "mode": "100644",
+      "bytes": 18692
+    },
+    {
+      "path": "experiments/cityscapes/utils.py",
+      "sha": "e442e9d8142bfccac208e9d525280bb58252bfb1",
+      "mode": "100644",
+      "bytes": 5437
+    },
+    {
+      "path": "experiments/nyuv2/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "experiments/nyuv2/data.py",
+      "sha": "c4ec77d5c70b9e0d847c7512a33b3ffb190f034c",
+      "mode": "100644",
+      "bytes": 3954
+    },
+    {
+      "path": "experiments/nyuv2/models.py",
+      "sha": "6185593a16ce8ad1bcc945a197f318dcab09cbab",
+      "mode": "100644",
+      "bytes": 19917
+    },
+    {
+      "path": "experiments/nyuv2/run.sh",
+      "sha": "82fa9a6ec282fcd4448a2f9f2d9ef7abd248fccf",
+      "mode": "100644",
+      "bytes": 255
+    },
+    {
+      "path": "experiments/nyuv2/trainer.py",
+      "sha": "0803bdbe794d7117b57451740befa92aeb3d5801",
+      "mode": "100644",
+      "bytes": 14328
+    },
+    {
+      "path": "experiments/nyuv2/trainer_samo.py",
+      "sha": "0e5ad3eb36208eb78108fe768665f1615893d238",
+      "mode": "100644",
+      "bytes": 21614
+    },
+    {
+      "path": "experiments/nyuv2/utils.py",
+      "sha": "64b6b29c35224b614f5ff381852746bd6e6fd2bd",
+      "mode": "100644",
+      "bytes": 6119
+    },
+    {
+      "path": "experiments/office_home/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "experiments/office_home/data.py",
+      "sha": "271ff47daa38f7e5e1659b97c0e18269d0629b5c",
+      "mode": "100644",
+      "bytes": 2080
+    },
+    {
+      "path": "experiments/office_home/models.py",
+      "sha": "991f40a696f82afb5035561865c0287994dc4ed2",
+      "mode": "100644",
+      "bytes": 17765
+    },
+    {
+      "path": "experiments/office_home/run.sh",
+      "sha": "3ec4aea80d32572803de13f9571616de408849fb",
+      "mode": "100644",
+      "bytes": 255
+    },
+    {
+      "path": "experiments/office_home/trainer.py",
+      "sha": "7c97825adeca8fc16e59b61dfef87f492af262a0",
+      "mode": "100644",
+      "bytes": 9340
+    },
+    {
+      "path": "experiments/office_home/trainer_one_task.py",
+      "sha": "133ea149148dee31b748688528e495aa51f7aea1",
+      "mode": "100644",
+      "bytes": 6040
+    },
+    {
+      "path": "experiments/office_home/trainer_samo.py",
+      "sha": "f6065742f64fcd89f197f5cf961a52cae400a58e",
+      "mode": "100644",
+      "bytes": 13151
+    },
+    {
+      "path": "experiments/office_home/utils.py",
+      "sha": "072ba62446bd2af609df8fdf5c6aeb8dd29715fe",
+      "mode": "100644",
+      "bytes": 6087
+    },
+    {
+      "path": "experiments/quantum_chemistry/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "experiments/quantum_chemistry/models.py",
+      "sha": "4e64a57ace850c81fa3b93d0377f72bc7de12c80",
+      "mode": "100644",
+      "bytes": 2202
+    },
+    {
+      "path": "experiments/quantum_chemistry/run.sh",
+      "sha": "f05680c94810cfb8887841a407316d85549a1f17",
+      "mode": "100644",
+      "bytes": 281
+    },
+    {
+      "path": "experiments/quantum_chemistry/trainer.py",
+      "sha": "4a460065b78ed913322d54e7f7281e42b6561c35",
+      "mode": "100644",
+      "bytes": 9373
+    },
+    {
+      "path": "experiments/quantum_chemistry/trainer_samo.py",
+      "sha": "5bc80d3a36e51492765392847ac39ac0612c9825",
+      "mode": "100644",
+      "bytes": 15378
+    },
+    {
+      "path": "experiments/quantum_chemistry/utils.py",
+      "sha": "2d9826f8cbc5c8f89db965ff40f7f2bef3ee7f28",
+      "mode": "100644",
+      "bytes": 4799
+    },
+    {
+      "path": "experiments/utils.py",
+      "sha": "aae22925ea96b6c091494f473e25ee3f4324fde2",
+      "mode": "100644",
+      "bytes": 5716
+    },
+    {
+      "path": "methods/__init__.py",
+      "sha": "5b3aca08749a7a505a1df862abab631934f8fe5e",
+      "mode": "100644",
+      "bytes": 138
+    },
+    {
+      "path": "methods/min_norm_solvers.py",
+      "sha": "ca37b82814b2231bcb054aa6baf8ced4bbde334e",
+      "mode": "100644",
+      "bytes": 8101
+    },
+    {
+      "path": "methods/weight_methods.py",
+      "sha": "795ab11d417fbd5e169991f45aee81700bd82ef9",
+      "mode": "100644",
+      "bytes": 75248
+    },
+    {
+      "path": "misc/samo.png",
+      "sha": "16e0182c3a8e0e4c1b51ffb23b1b06c90faa4e88",
+      "mode": "100644",
+      "bytes": 1216259
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "77e47d60cbace9ccb4c440d33cc97d8258df149e",
+      "mode": "100644",
+      "bytes": 136
+    },
+    {
+      "path": "setup.py",
+      "sha": "5204053bfc137fb15da96dabcfcc52c5baf6db85",
+      "mode": "100644",
+      "bytes": 1002
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}
