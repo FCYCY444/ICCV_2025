@@ -1,0 +1,56 @@
+# Python
+__pycache__
+*.pyc
+*.egg-info
+dist
+core.*
+# Log
+./*.log
+./*.log.*
+./*.json
+./*.jsonl
+./*.out
+
+# Data
+!**/alpaca-data-conversation.json
+
+# Editor
+.idea
+*.swp
+
+
+# Other
+.DS_Store
+wandb
+output
+
+checkpoints/*
+ckpts*
+
+.ipynb_checkpoints
+*.ipynb
+
+*.whl
+*.pth
+*.jsonl
+*.pdf
+
+#data
+exact_match
+datasets/*
+llava/train/*
+llava/serve/*
+images
+debug_output
+log_output
+eval_output
+playground
+test_images
+tools_
+tools
+llava.egg-info
+
+scripts/llama2
+scripts/qwen25
+
+demo/demo*

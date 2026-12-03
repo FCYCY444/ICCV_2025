@@ -1,0 +1,6 @@
+Original source: https://github.com/jefferyZhan/Griffon
+Resolved source: https://github.com/jefferyZhan/Griffon
+Imported upstream SHA: 8463d4298ec4165450f26f0f4d9ac4068b3af917
+Branch: master
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
