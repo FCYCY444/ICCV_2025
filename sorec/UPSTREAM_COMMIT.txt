@@ -1,0 +1,6 @@
+Original source: https://github.com/mmaiLab/sorec
+Resolved source: https://github.com/mmaiLab/sorec
+Imported upstream SHA: e32ebdf6497ecd13ae8df8779b81a3753ec8d33b
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
