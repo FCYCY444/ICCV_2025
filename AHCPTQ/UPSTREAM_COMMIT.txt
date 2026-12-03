@@ -1,0 +1,6 @@
+Original source: https://github.com/Keio-CSG/AHCPTQ
+Resolved source: https://github.com/Keio-CSG/AHCPTQ
+Imported upstream SHA: 70cc9971767105486ea22d1c8db8e65853f50f08
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
