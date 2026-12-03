@@ -1,0 +1,6 @@
+Original source: https://github.com/yuffeenn/TinyNeXt
+Resolved source: https://github.com/yuffeenn/TinyNeXt
+Imported upstream SHA: 3eb30a847f8e5916b975f139d101a0da1f0d7e67
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
