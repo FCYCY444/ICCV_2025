@@ -1,0 +1,6 @@
+Original source: https://github.com/DFQ-Dojo/dfq-toolkit
+Resolved source: https://github.com/DFQ-Dojo/dfq-toolkit
+Imported upstream SHA: 4dc4857411621480d1fc15b1e9dea7bf205f5f55
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03

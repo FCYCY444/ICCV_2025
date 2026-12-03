@@ -1,13 +1,2400 @@
 {
   "folder": "dfq-toolkit",
   "repo": "DFQ-Dojo/dfq-toolkit",
-  "status": "link_only",
   "resolved_repo": "DFQ-Dojo/dfq-toolkit",
+  "status": "imported",
+  "upstream_commit": "4dc4857411621480d1fc15b1e9dea7bf205f5f55",
+  "ref": "main",
   "checked_on": "2026-12-03",
-  "license_label": "unverified",
-  "reason": "License at LICENSE is not an independently reviewed exact custom grant or a recognized standard redistribution grant. Source link only; manual review needed.",
-  "source_file_count": 0,
-  "code_file_count": 0,
+  "manifest_fingerprint": "2d278389fe234a348485b8243c22ba7c3359bbbec3c22e6f104660670c178c85",
+  "scope_paths": [],
+  "license_label": "AGPL-3.0",
+  "source_file_count": 396,
+  "code_file_count": 255,
+  "source_bytes": 7034962,
+  "example_file": "resnet/clear.py",
   "omitted": [],
+  "files": [
+    {
+      "path": ".editorconfig",
+      "sha": "bf8f80854583ef64d7260e50103caf638b0f9181",
+      "mode": "100644",
+      "bytes": 267
+    },
+    {
+      "path": ".gitignore",
+      "sha": "2b7bb765e83b39adc13e3d72363195fe541c3a7f",
+      "mode": "100644",
+      "bytes": 258
+    },
+    {
+      "path": "LICENSE",
+      "sha": "be3f7b28e564e7dd05eaf59d64adba1a4065ac0e",
+      "mode": "100644",
+      "bytes": 34523
+    },
+    {
+      "path": "README.md",
+      "sha": "95e6c737919432f0d129391782b988124da3cb92",
+      "mode": "100644",
+      "bytes": 4200
+    },
+    {
+      "path": "resnet/.gitignore",
+      "sha": "db7daf8f571e8750c6b2b5a95353fed48d03d0b7",
+      "mode": "100644",
+      "bytes": 702
+    },
+    {
+      "path": "resnet/.python-version",
+      "sha": "bd28b9c5c27e0dfa60da94179ec9b23f2be8be0c",
+      "mode": "100644",
+      "bytes": 4
+    },
+    {
+      "path": "resnet/LICENSE",
+      "sha": "c4325fb41ebf204bb7721cb8573af56a0544f57e",
+      "mode": "100644",
+      "bytes": 35278
+    },
+    {
+      "path": "resnet/README.md",
+      "sha": "1e45ecb9f1cb2c33d19acf5b7a102152bea69af6",
+      "mode": "100644",
+      "bytes": 6418
+    },
+    {
+      "path": "resnet/backbone/LSQ.py",
+      "sha": "236843cdb0d0235cd761c9ec403121dad7790b60",
+      "mode": "100644",
+      "bytes": 10328
+    },
+    {
+      "path": "resnet/backbone/__init__.py",
+      "sha": "314eb748f899d9fc39604dc6ed07b7d1ef26db1b",
+      "mode": "100644",
+      "bytes": 54
+    },
+    {
+      "path": "resnet/backbone/feature_pyramid_network.py",
+      "sha": "7ee29939a0c8d0ca91da05b1f20e72a4227e5ba3",
+      "mode": "100644",
+      "bytes": 9275
+    },
+    {
+      "path": "resnet/backbone/resnet50_fpn_model.py",
+      "sha": "f812b6b8a6a79bbd78bebcea616a2a36b6f4691b",
+      "mode": "100644",
+      "bytes": 10577
+    },
+    {
+      "path": "resnet/clear.py",
+      "sha": "5de3740adcb565a3a3b5a7b15904e961eae76190",
+      "mode": "100644",
+      "bytes": 492
+    },
+    {
+      "path": "resnet/coco91_indices.json",
+      "sha": "decbe58ce56ecc7a010a201e0f6888a9200f4fb3",
+      "mode": "100644",
+      "bytes": 1824
+    },
+    {
+      "path": "resnet/create_dir.py",
+      "sha": "b9be641900405fd2d1379daf25e185ebf15909e2",
+      "mode": "100644",
+      "bytes": 331
+    },
+    {
+      "path": "resnet/distill_data.py",
+      "sha": "e6e056b9054ed4bc9271658c8bfe0c46657123aa",
+      "mode": "100644",
+      "bytes": 21935
+    },
+    {
+      "path": "resnet/draw_box_utils.py",
+      "sha": "1b4580d48fbb96346d1d86147af63b8b38452a4c",
+      "mode": "100644",
+      "bytes": 6703
+    },
+    {
+      "path": "resnet/feature_qat.py",
+      "sha": "4c616ad742ed1e67cbc2d116b88247ec820e0df2",
+      "mode": "100644",
+      "bytes": 16390
+    },
+    {
+      "path": "resnet/feature_qat_multi.py",
+      "sha": "dd85e5258f07c189dd9260b10abd3f83c574d303",
+      "mode": "100644",
+      "bytes": 19732
+    },
+    {
+      "path": "resnet/main.py",
+      "sha": "9ec9c4a155fbe9ef2d4dce0638cec3d3bbd6f11a",
+      "mode": "100644",
+      "bytes": 84
+    },
+    {
+      "path": "resnet/my_dataset_coco.py",
+      "sha": "a3b31ec681f0f31e8e04fd78df7ef234a9aa6de4",
+      "mode": "100644",
+      "bytes": 5412
+    },
+    {
+      "path": "resnet/my_dataset_voc.py",
+      "sha": "e3df05774bdf3044c1197c204e85ab012db2d6bb",
+      "mode": "100644",
+      "bytes": 8329
+    },
+    {
+      "path": "resnet/network_files/__init__.py",
+      "sha": "3a2ed22998b2b41c826fd9f0f0535b979aa1b21f",
+      "mode": "100644",
+      "bytes": 140
+    },
+    {
+      "path": "resnet/network_files/boxes.py",
+      "sha": "b093b3e2c4a08a3729a66959c23348b215d0a213",
+      "mode": "100644",
+      "bytes": 5586
+    },
+    {
+      "path": "resnet/network_files/det_utils.py",
+      "sha": "22e7fc1acfcf9191f591a7d6833896e3951ae468",
+      "mode": "100644",
+      "bytes": 14417
+    },
+    {
+      "path": "resnet/network_files/faster_rcnn_framework.py",
+      "sha": "b6e8e3858c668f55c3a087c895ded4089001d95c",
+      "mode": "100644",
+      "bytes": 18175
+    },
+    {
+      "path": "resnet/network_files/image_list.py",
+      "sha": "37e444e7e805f134508cdab1d6f2aff68ffc8f5a",
+      "mode": "100644",
+      "bytes": 828
+    },
+    {
+      "path": "resnet/network_files/mask_rcnn.py",
+      "sha": "1818591ae21b719f12a1f7de4873216392cb935c",
+      "mode": "100644",
+      "bytes": 12342
+    },
+    {
+      "path": "resnet/network_files/roi_head.py",
+      "sha": "c2e4b34e4a51f31000032cff50919ac2398cf987",
+      "mode": "100644",
+      "bytes": 20542
+    },
+    {
+      "path": "resnet/network_files/rpn_function.py",
+      "sha": "21bae596f8202b1aed5e8c7b6d53472825261d9e",
+      "mode": "100644",
+      "bytes": 24637
+    },
+    {
+      "path": "resnet/network_files/transform.py",
+      "sha": "cce871cac3f02c80852e114a5527a7ea23f711dc",
+      "mode": "100644",
+      "bytes": 19187
+    },
+    {
+      "path": "resnet/pascal_voc_indices.json",
+      "sha": "1c795887b8f2199889ea08abeeac54567185151c",
+      "mode": "100644",
+      "bytes": 388
+    },
+    {
+      "path": "resnet/plot_curve.py",
+      "sha": "2fab172d55ddac96f4a87baa3f58664ec9c434be",
+      "mode": "100644",
+      "bytes": 1917
+    },
+    {
+      "path": "resnet/predict.py",
+      "sha": "05cbe4ae30f5cc7d8cadc2ea7753938a15e44622",
+      "mode": "100644",
+      "bytes": 3496
+    },
+    {
+      "path": "resnet/predict_ckpt.py",
+      "sha": "97cf6c79902aff61d35ab251324fc2ef71f42a9f",
+      "mode": "100644",
+      "bytes": 4634
+    },
+    {
+      "path": "resnet/pyproject.toml",
+      "sha": "10b3c5e7d5c97c2cb0aa8a3d2e8adbc586baf2ab",
+      "mode": "100644",
+      "bytes": 520
+    },
+    {
+      "path": "resnet/requirements.txt",
+      "sha": "b652c2197e8b1fc414836e0e86b7ad8c9e611eed",
+      "mode": "100644",
+      "bytes": 80
+    },
+    {
+      "path": "resnet/train.py",
+      "sha": "b2256536ba509c76d648dba1e4e1919639bd148d",
+      "mode": "100644",
+      "bytes": 13438
+    },
+    {
+      "path": "resnet/train_multi_GPU.py",
+      "sha": "00af8661f4d58fff999d0e0225d411b327a4f8dc",
+      "mode": "100644",
+      "bytes": 16687
+    },
+    {
+      "path": "resnet/train_multi_gpu_faster_rcnn.py",
+      "sha": "8b6934ec633ec076f8fd8acd42258acec5ad7678",
+      "mode": "100644",
+      "bytes": 16974
+    },
+    {
+      "path": "resnet/train_utils/__init__.py",
+      "sha": "553fb3ed8608400972c51ca903463a1d9ffa2577",
+      "mode": "100644",
+      "bytes": 322
+    },
+    {
+      "path": "resnet/train_utils/coco_eval.py",
+      "sha": "a363cc262d37239a506571410d610a4e60cae34d",
+      "mode": "100644",
+      "bytes": 6639
+    },
+    {
+      "path": "resnet/train_utils/coco_utils.py",
+      "sha": "b317e358262656184dfbfc5e923defbff15c6a20",
+      "mode": "100644",
+      "bytes": 3372
+    },
+    {
+      "path": "resnet/train_utils/distributed_utils.py",
+      "sha": "8173b0c33d1f63843167524a903ec4b1582369c7",
+      "mode": "100644",
+      "bytes": 10470
+    },
+    {
+      "path": "resnet/train_utils/group_by_aspect_ratio.py",
+      "sha": "821949be835b2bceec8676f9a376dc63252e0042",
+      "mode": "100644",
+      "bytes": 7594
+    },
+    {
+      "path": "resnet/train_utils/kd_loss.py",
+      "sha": "caa0a784458f7901672ccd36f327f7ec5047f2e7",
+      "mode": "100644",
+      "bytes": 7328
+    },
+    {
+      "path": "resnet/train_utils/kl_div.py",
+      "sha": "ec237831219a5fbf147fc51d20cb8aec40ee13ca",
+      "mode": "100644",
+      "bytes": 2785
+    },
+    {
+      "path": "resnet/train_utils/loggers.py",
+      "sha": "f4698576ff9f15d31095969f4040fea2ef6bdc9e",
+      "mode": "100644",
+      "bytes": 1803
+    },
+    {
+      "path": "resnet/train_utils/mse.py",
+      "sha": "05add0750f6c02bdf400e486a6b4b2eb3fe11171",
+      "mode": "100644",
+      "bytes": 913
+    },
+    {
+      "path": "resnet/train_utils/train_eval_utils.py",
+      "sha": "4f80cf45568c1424b7449d9f4e7ebf1de88198b9",
+      "mode": "100644",
+      "bytes": 9684
+    },
+    {
+      "path": "resnet/transforms.py",
+      "sha": "159905c37080f8cc9927b52b17c27228549343a3",
+      "mode": "100644",
+      "bytes": 1163
+    },
+    {
+      "path": "resnet/uv.lock",
+      "sha": "0aabadb1bc1c7f642028585cc024111efc5f921a",
+      "mode": "100644",
+      "bytes": 50980
+    },
+    {
+      "path": "resnet/validation.py",
+      "sha": "32b8ef53c4ec4c9e9fef4faf72893d529f69d22f",
+      "mode": "100644",
+      "bytes": 9606
+    },
+    {
+      "path": "resnet/validation_faster.py",
+      "sha": "8955cab64b7a1bc8ca921115b27f87d337d6c355",
+      "mode": "100644",
+      "bytes": 9834
+    },
+    {
+      "path": "structure.png",
+      "sha": "bf4f60d836023efd80252150a95406d4c5bab950",
+      "mode": "100644",
+      "bytes": 949471
+    },
+    {
+      "path": "tools/coco.sh",
+      "sha": "cef1b243aa81f625c0c05f28de9048d70d045389",
+      "mode": "100644",
+      "bytes": 329
+    },
+    {
+      "path": "vit/.gitignore",
+      "sha": "67d1b298369d1ebc2f592b4a7bc47461c8277eba",
+      "mode": "100644",
+      "bytes": 332
+    },
+    {
+      "path": "vit/.python-version",
+      "sha": "bd28b9c5c27e0dfa60da94179ec9b23f2be8be0c",
+      "mode": "100644",
+      "bytes": 4
+    },
+    {
+      "path": "vit/LICENSE",
+      "sha": "f9220083d3dea8ada5fe0c28191c78f1274ac156",
+      "mode": "100644",
+      "bytes": 206
+    },
+    {
+      "path": "vit/README.md",
+      "sha": "db1a2d9301e3479f19fd39728e1233a005b43798",
+      "mode": "100644",
+      "bytes": 8208
+    },
+    {
+      "path": "vit/baseline/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "vit/baseline/psaq/LICENSE",
+      "sha": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+      "mode": "100644",
+      "bytes": 11357
+    },
+    {
+      "path": "vit/baseline/psaq/README.md",
+      "sha": "8ab335fe7af7bce83e564fd0e0398c139dc1a5e6",
+      "mode": "100644",
+      "bytes": 2761
+    },
+    {
+      "path": "vit/baseline/psaq/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "vit/baseline/psaq/generate_data.py",
+      "sha": "86e3051643aa531483788415d26623225d74ed75",
+      "mode": "100644",
+      "bytes": 8470
+    },
+    {
+      "path": "vit/baseline/psaq/models/__init__.py",
+      "sha": "59d4bc950178b6d133ff345f02a05f731f83fcbf",
+      "mode": "100644",
+      "bytes": 51
+    },
+    {
+      "path": "vit/baseline/psaq/models/layers_quant.py",
+      "sha": "1a7b9a12362d0b191fa20d5b2466811fa26a5355",
+      "mode": "100644",
+      "bytes": 8691
+    },
+    {
+      "path": "vit/baseline/psaq/models/quantization_utils/__init__.py",
+      "sha": "1b53ef0525898be71f75b5a016e9eafeb12e146b",
+      "mode": "100644",
+      "bytes": 62
+    },
+    {
+      "path": "vit/baseline/psaq/models/quantization_utils/quant_modules.py",
+      "sha": "1c741a3294070c3f3635d69c5aec9df863b44eca",
+      "mode": "100644",
+      "bytes": 4480
+    },
+    {
+      "path": "vit/baseline/psaq/models/quantization_utils/quant_utils.py",
+      "sha": "7b180bfac47761547e3d55c297bdf0f9dc9cce23",
+      "mode": "100644",
+      "bytes": 4115
+    },
+    {
+      "path": "vit/baseline/psaq/models/swin_quant.py",
+      "sha": "c2a5721e8d90a9fcca0d0a331246f9b1b0419a27",
+      "mode": "100644",
+      "bytes": 24943
+    },
+    {
+      "path": "vit/baseline/psaq/models/utils.py",
+      "sha": "53c320f7b681ff0952cd09a3ce0a580487868bbf",
+      "mode": "100644",
+      "bytes": 8959
+    },
+    {
+      "path": "vit/baseline/psaq/models/vit_quant.py",
+      "sha": "150d7ffadde08c37e150ce43495ac62ff1441f7b",
+      "mode": "100644",
+      "bytes": 10918
+    },
+    {
+      "path": "vit/baseline/psaq/overview.png",
+      "sha": "eff4418db173eab5299ac6aa86548230864a069f",
+      "mode": "100644",
+      "bytes": 457888
+    },
+    {
+      "path": "vit/baseline/psaq/utils/__init__.py",
+      "sha": "206e25cb9c5db5b5c81c114e59e6f3d2128c3dff",
+      "mode": "100644",
+      "bytes": 105
+    },
+    {
+      "path": "vit/baseline/psaq/utils/build_model.py",
+      "sha": "ab5a4bec8e4fd0978bee0ee0baf8dd1754441db9",
+      "mode": "100644",
+      "bytes": 4418
+    },
+    {
+      "path": "vit/baseline/psaq/utils/data_utils.py",
+      "sha": "98eac59325547a4ecd270a60bfcfcee1151b391f",
+      "mode": "100644",
+      "bytes": 2394
+    },
+    {
+      "path": "vit/baseline/psaq/utils/kde.py",
+      "sha": "b8f712c062f751b029c205612a8a29b03e882040",
+      "mode": "100644",
+      "bytes": 4720
+    },
+    {
+      "path": "vit/configs/_base_/datasets/coco_detection.py",
+      "sha": "21b12eb1b2e5772d1c654d33ca2b48d4eca9e1a7",
+      "mode": "100644",
+      "bytes": 1787
+    },
+    {
+      "path": "vit/configs/_base_/datasets/coco_instance.py",
+      "sha": "0d5f65a81b0c594db267bb1782132c3ba8d43752",
+      "mode": "100644",
+      "bytes": 1813
+    },
+    {
+      "path": "vit/configs/_base_/default_runtime.py",
+      "sha": "64c0e761082799cd24e0200a3f4239284c094c2c",
+      "mode": "100644",
+      "bytes": 455
+    },
+    {
+      "path": "vit/configs/_base_/models/cascade_mask_rcnn_r50_fpn.py",
+      "sha": "3ece53a8dfb1a7a8b1d3a36462a7f12d9e74659c",
+      "mode": "100644",
+      "bytes": 7184
+    },
+    {
+      "path": "vit/configs/_base_/models/cascade_rcnn_r50_fpn.py",
+      "sha": "5d20d91791e2c168b2ec064326e6bf8267d5f869",
+      "mode": "100644",
+      "bytes": 6531
+    },
+    {
+      "path": "vit/configs/_base_/models/fast_rcnn_r50_fpn.py",
+      "sha": "ffbfa7f470db90a8ba37c76c2f82457899dd96d1",
+      "mode": "100644",
+      "bytes": 2109
+    },
+    {
+      "path": "vit/configs/_base_/models/faster_rcnn_r50_caffe_c4.py",
+      "sha": "745c5de5343db1848dad6324ae55bbd5a1053379",
+      "mode": "100644",
+      "bytes": 3845
+    },
+    {
+      "path": "vit/configs/_base_/models/faster_rcnn_r50_caffe_dc5.py",
+      "sha": "c187ef02b71fb5ff3fa26c68b2743876c65ff63c",
+      "mode": "100644",
+      "bytes": 3620
+    },
+    {
+      "path": "vit/configs/_base_/models/faster_rcnn_r50_fpn.py",
+      "sha": "a0670107c31c30ea04e9843beae6b984b018679d",
+      "mode": "100644",
+      "bytes": 3753
+    },
+    {
+      "path": "vit/configs/_base_/models/mask_rcnn_convnext_fpn.py",
+      "sha": "32eb89f3942fa037fbd780d711e1c187edf3ddda",
+      "mode": "100644",
+      "bytes": 4331
+    },
+    {
+      "path": "vit/configs/_base_/models/mask_rcnn_r50_caffe_c4.py",
+      "sha": "e4b31e1bf1a046186f0ff9d0b9436febaca82d49",
+      "mode": "100644",
+      "bytes": 4230
+    },
+    {
+      "path": "vit/configs/_base_/models/mask_rcnn_r50_fpn.py",
+      "sha": "3115b544b452b5f244432e00e02a65e89842755d",
+      "mode": "100644",
+      "bytes": 4208
+    },
+    {
+      "path": "vit/configs/_base_/models/mask_rcnn_swin_fpn.py",
+      "sha": "1f9db549ddd2f4f20b2a17ccc0f09d6a1d8b22ca",
+      "mode": "100644",
+      "bytes": 4328
+    },
+    {
+      "path": "vit/configs/_base_/models/retinanet_r50_fpn.py",
+      "sha": "61a832a67655d76e14cf17d5af62cb6a3ffd08df",
+      "mode": "100644",
+      "bytes": 1794
+    },
+    {
+      "path": "vit/configs/_base_/models/rpn_r50_caffe_c4.py",
+      "sha": "a820daba17b1fe0ea22f1d2896859625dd6bc221",
+      "mode": "100644",
+      "bytes": 1867
+    },
+    {
+      "path": "vit/configs/_base_/models/rpn_r50_fpn.py",
+      "sha": "c5f0dafa5bb862bfaeba8c937cf704abdbb9dd60",
+      "mode": "100644",
+      "bytes": 1871
+    },
+    {
+      "path": "vit/configs/_base_/models/ssd300.py",
+      "sha": "d7bc56285053eef9a378461af02b770048f95fdd",
+      "mode": "100644",
+      "bytes": 1789
+    },
+    {
+      "path": "vit/configs/_base_/schedules/schedule_1x.py",
+      "sha": "4a405bcb30338ceee3eb22ca155c5eac7ed538c1",
+      "mode": "100644",
+      "bytes": 304
+    },
+    {
+      "path": "vit/configs/_base_/schedules/schedule_20e.py",
+      "sha": "433e07c033f707412aa20e637696f9b183c7efc3",
+      "mode": "100644",
+      "bytes": 305
+    },
+    {
+      "path": "vit/configs/_base_/schedules/schedule_2x.py",
+      "sha": "6c1d1e93b4a3c70b236d9e39fd8fbc5c1818e658",
+      "mode": "100644",
+      "bytes": 305
+    },
+    {
+      "path": "vit/configs/_base_/schedules/schedule_3x.py",
+      "sha": "9efbef06d923a27ff8f5aa9ddaa750e35f4ae418",
+      "mode": "100644",
+      "bytes": 305
+    },
+    {
+      "path": "vit/configs/_base_/schedules/schedule_6x.py",
+      "sha": "6223d145cbe8d3fc27f9809e7c3e133cd55bc456",
+      "mode": "100644",
+      "bytes": 306
+    },
+    {
+      "path": "vit/configs/datasets/coco_128.py",
+      "sha": "2b1ba35f662ab0a65c17240b8aeffef8d4a14c1e",
+      "mode": "100644",
+      "bytes": 1765
+    },
+    {
+      "path": "vit/configs/datasets/coco_2048.py",
+      "sha": "16c8eb2937b038cf91868e398de0ddf63a4ecc67",
+      "mode": "100644",
+      "bytes": 1766
+    },
+    {
+      "path": "vit/configs/datasets/generation.py",
+      "sha": "630341807d00b99a87d9cfa6643e9b25f5da3858",
+      "mode": "100644",
+      "bytes": 633
+    },
+    {
+      "path": "vit/configs/datasets/syn.py",
+      "sha": "fbe3c5c2cb4a3fa682b01fa90d1c257d854c7ef8",
+      "mode": "100644",
+      "bytes": 1215
+    },
+    {
+      "path": "vit/configs/mask_rcnn/README.md",
+      "sha": "abab315ad207d063bf7e3359195e9e5ea6c1ce9a",
+      "mode": "100644",
+      "bytes": 4885
+    },
+    {
+      "path": "vit/configs/mask_rcnn/mask_rcnn_deit_base_fpn_3x_coco.py",
+      "sha": "8ecd0095da6e3b4bcbda4323af034f86a083a043",
+      "mode": "100644",
+      "bytes": 4206
+    },
+    {
+      "path": "vit/configs/mask_rcnn/mask_rcnn_deit_small_fpn_3x_coco.py",
+      "sha": "76919ae34f5f1ef36fc100b496eb5ea7cfb3cc25",
+      "mode": "100644",
+      "bytes": 4163
+    },
+    {
+      "path": "vit/configs/mask_rcnn/mask_rcnn_deit_tiny_fpn_3x_coco.py",
+      "sha": "e0723ce7614e6a6f12dda9b0146d329dd9f9eb8e",
+      "mode": "100644",
+      "bytes": 4162
+    },
+    {
+      "path": "vit/configs/mask_rcnn/mask_rcnn_swin-s-p4-w7_fpn_fp16_ms-crop-3x_coco.py",
+      "sha": "aac4f3a5eca9c7da0f281e697f4a390099ed83ae",
+      "mode": "100644",
+      "bytes": 316
+    },
+    {
+      "path": "vit/configs/mask_rcnn/mask_rcnn_swin-t-p4-w7_fpn_1x_coco.py",
+      "sha": "f90ba5d60abddeb3009e2ab96abd456a3914949b",
+      "mode": "100644",
+      "bytes": 1327
+    },
+    {
+      "path": "vit/configs/mask_rcnn/mask_rcnn_swin-t-p4-w7_fpn_fp16_ms-crop-3x_coco.py",
+      "sha": "1377c4bb33411b119ff1e367c1ef49f4c05b1e00",
+      "mode": "100644",
+      "bytes": 169
+    },
+    {
+      "path": "vit/configs/mask_rcnn/mask_rcnn_swin-t-p4-w7_fpn_ms-crop-3x_coco.py",
+      "sha": "88eb47b54667bc911e70cf75f475616d5d785f27",
+      "mode": "100644",
+      "bytes": 3759
+    },
+    {
+      "path": "vit/configs/mask_rcnn/metafile.yml",
+      "sha": "6c07f17512e7e6c2d6075e9fab38ad91b09f2cb2",
+      "mode": "100644",
+      "bytes": 4301
+    },
+    {
+      "path": "vit/configs/mask_rcnn/retinanet_swin-t-p4-w7_fpn_1x_coco.py",
+      "sha": "99ca1fd50d604f0102ad07d991b8827fec7f250d",
+      "mode": "100644",
+      "bytes": 1088
+    },
+    {
+      "path": "vit/configs/mask_rcnn/swin-t_coco128.py",
+      "sha": "a723fae8746832761af3287371ab1a70335275da",
+      "mode": "100644",
+      "bytes": 3856
+    },
+    {
+      "path": "vit/configs/mask_rcnn/swin-t_coco2048.py",
+      "sha": "75286f6fedc1b58a41c1b90209e8e9cffae2c5aa",
+      "mode": "100644",
+      "bytes": 3859
+    },
+    {
+      "path": "vit/mmcv_custom/__init__.py",
+      "sha": "28d01e8106d21b2cb21f8ca028d7b8f146227d4c",
+      "mode": "100644",
+      "bytes": 193
+    },
+    {
+      "path": "vit/mmcv_custom/checkpoint.py",
+      "sha": "71b9684e93951d63cd6843c17efa4d7068c7c661",
+      "mode": "100644",
+      "bytes": 24185
+    },
+    {
+      "path": "vit/mmcv_custom/my_checkpoint.py",
+      "sha": "e22a0b92cae8626fbe4293de0dcde9495a32c7d5",
+      "mode": "100644",
+      "bytes": 8929
+    },
+    {
+      "path": "vit/mmdet_custom/__init__.py",
+      "sha": "344bd7d887679f37582febbf684508041e747310",
+      "mode": "100644",
+      "bytes": 266
+    },
+    {
+      "path": "vit/mmdet_custom/datasets/coco_fraction.py",
+      "sha": "2bf19a62900d394cb5d11ccf781b5430e29091dd",
+      "mode": "100644",
+      "bytes": 1037
+    },
+    {
+      "path": "vit/mmdet_custom/datasets/syn_data.py",
+      "sha": "ee703692a01f31acd2b778ea0151bc8bad4caeb7",
+      "mode": "100644",
+      "bytes": 3565
+    },
+    {
+      "path": "vit/mmdet_custom/earlystop.py",
+      "sha": "9591223a26e596ecf1ca30d9ad7370b8d1c5bc38",
+      "mode": "100644",
+      "bytes": 6176
+    },
+    {
+      "path": "vit/mmdet_custom/models/quant_swin.py",
+      "sha": "479e0453fe874075a57ba8eb7f31d2ee093ab2b5",
+      "mode": "100644",
+      "bytes": 21222
+    },
+    {
+      "path": "vit/mmdet_custom/models/quant_vit.py",
+      "sha": "403af54c9c30a6e3c6ae9c6bf4d745b28f31dfff",
+      "mode": "100644",
+      "bytes": 9583
+    },
+    {
+      "path": "vit/mmdet_custom/models/vit.py",
+      "sha": "5710d611037d4f97ea2ebd4cdaa56ebc6cb0c078",
+      "mode": "100644",
+      "bytes": 17200
+    },
+    {
+      "path": "vit/mmdet_custom/models/vit_baseline.py",
+      "sha": "cb7f02264aaa6afb91911179dffa69945a40eec9",
+      "mode": "100644",
+      "bytes": 3909
+    },
+    {
+      "path": "vit/pyproject.toml",
+      "sha": "e257df9e25387a0e0d1d886f22343ba6bffb0aaa",
+      "mode": "100644",
+      "bytes": 853
+    },
+    {
+      "path": "vit/quant/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "vit/quant/lsqplus.py",
+      "sha": "11060f7cbee46be32bb04941c0e1531f30b06a43",
+      "mode": "100644",
+      "bytes": 14194
+    },
+    {
+      "path": "vit/quant/ptqops.py",
+      "sha": "4bfb9ff0ece89392c71e55a6cffc111c605354a7",
+      "mode": "100644",
+      "bytes": 6409
+    },
+    {
+      "path": "vit/quant/qatops.py",
+      "sha": "361ba54397a42049a3ac5d669cb11f2a96637d79",
+      "mode": "100644",
+      "bytes": 16725
+    },
+    {
+      "path": "vit/quant/quant_mode.py",
+      "sha": "530e6ddf5c19026f709aa82a494af5b7337f6599",
+      "mode": "100644",
+      "bytes": 505
+    },
+    {
+      "path": "vit/quant/quantize.py",
+      "sha": "00d46d169bda60239f1ebcaa3dc570bd6de290ae",
+      "mode": "100644",
+      "bytes": 2972
+    },
+    {
+      "path": "vit/scripts/README.md",
+      "sha": "8371897f30be015d9b071519bdd50de96e9282a4",
+      "mode": "100644",
+      "bytes": 871
+    },
+    {
+      "path": "vit/scripts/stage_one/gen_s.sh",
+      "sha": "59bab77b37d770a52eb80bd9c1eee2ec7845a397",
+      "mode": "100644",
+      "bytes": 571
+    },
+    {
+      "path": "vit/scripts/stage_one/gen_s_8.sh",
+      "sha": "3dc22b686589fa622873aa96dbce13cd595f74d6",
+      "mode": "100644",
+      "bytes": 639
+    },
+    {
+      "path": "vit/scripts/stage_one/gen_t.sh",
+      "sha": "4513603c5fed2534495f55733d023bd7cc88fedf",
+      "mode": "100644",
+      "bytes": 571
+    },
+    {
+      "path": "vit/scripts/stage_one/gen_t_8.sh",
+      "sha": "787713229f3955b4f219f79e7d4c0d51e802a64d",
+      "mode": "100644",
+      "bytes": 639
+    },
+    {
+      "path": "vit/scripts/stage_two/exact_2k/exact2k_s_8.sh",
+      "sha": "7705ad9e3439b14d71bd73ea15d6604f03dc5551",
+      "mode": "100644",
+      "bytes": 581
+    },
+    {
+      "path": "vit/scripts/stage_two/exact_2k/exact2k_t_8.sh",
+      "sha": "529fc8b60e5fd9a41749bbf65876317365c7cc3d",
+      "mode": "100644",
+      "bytes": 381
+    },
+    {
+      "path": "vit/scripts/stage_two/exact_full/exactfull_s_8.sh",
+      "sha": "fd2f37d6076c6321add4adb0a48afa0d64b334c1",
+      "mode": "100644",
+      "bytes": 615
+    },
+    {
+      "path": "vit/scripts/stage_two/exact_full/exactfull_t_8.sh",
+      "sha": "d69243f84efc07d9404c3897a620df13ab26ad32",
+      "mode": "100644",
+      "bytes": 414
+    },
+    {
+      "path": "vit/scripts/stage_two/ours/ours_s_8.sh",
+      "sha": "832e5041156289fb54e72778f83056957efd07e2",
+      "mode": "100644",
+      "bytes": 761
+    },
+    {
+      "path": "vit/scripts/stage_two/ours/ours_t_8.sh",
+      "sha": "ba38a669ae5f57e4d9c1c9ce2f793d66f263fa4f",
+      "mode": "100644",
+      "bytes": 561
+    },
+    {
+      "path": "vit/tools/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "vit/tools/annotate_model.py",
+      "sha": "5b810ba009bedc4d1b31653f608ec576e9d9f5ba",
+      "mode": "100644",
+      "bytes": 4831
+    },
+    {
+      "path": "vit/tools/config/128_qat.json",
+      "sha": "26bb64fd17b1fdddeccdc9053cfdc6b76f4b2fd0",
+      "mode": "100644",
+      "bytes": 543
+    },
+    {
+      "path": "vit/tools/config/2048_qat.json",
+      "sha": "cd2944959ed1466b587814e2c8eb5772001f158f",
+      "mode": "100644",
+      "bytes": 645
+    },
+    {
+      "path": "vit/tools/config/2048_qatkd.json",
+      "sha": "c0214b07c91d84fccea8567aaea727c743848edc",
+      "mode": "100644",
+      "bytes": 644
+    },
+    {
+      "path": "vit/tools/config/generation.json",
+      "sha": "03817fec98cdd292816fdc47c65873a2b5cb0918",
+      "mode": "100644",
+      "bytes": 479
+    },
+    {
+      "path": "vit/tools/config/qat_full.json",
+      "sha": "1b16a171d7d99a25e11f76f6e4612082a3fd20cd",
+      "mode": "100644",
+      "bytes": 681
+    },
+    {
+      "path": "vit/tools/config/qat_full_deit.json",
+      "sha": "1067c045e3ac59f597a978cd22d3b1fe2e3ae8e4",
+      "mode": "100644",
+      "bytes": 508
+    },
+    {
+      "path": "vit/tools/config/qat_syn.json",
+      "sha": "cd26b4c5fb5d9314333c1ff9c398e712f029749f",
+      "mode": "100644",
+      "bytes": 516
+    },
+    {
+      "path": "vit/tools/dist_test.sh",
+      "sha": "354c856471c89527e99c436d8ea0e86df7de9623",
+      "mode": "100755",
+      "bytes": 272
+    },
+    {
+      "path": "vit/tools/dist_train.sh",
+      "sha": "e7943398cd46e956f733134e69efc4890c5a2075",
+      "mode": "100755",
+      "bytes": 247
+    },
+    {
+      "path": "vit/tools/download_models.py",
+      "sha": "16836bc05ea53db96d1159c35d3b8802a23c75ec",
+      "mode": "100644",
+      "bytes": 2318
+    },
+    {
+      "path": "vit/tools/generate_gauss.py",
+      "sha": "d6365083553a121b88cbeeac8f878f84cccf5549",
+      "mode": "100644",
+      "bytes": 865
+    },
+    {
+      "path": "vit/tools/generation.py",
+      "sha": "15a8ccade99e00a8ff946d786651e3db998677e1",
+      "mode": "100644",
+      "bytes": 11579
+    },
+    {
+      "path": "vit/tools/get_flops.py",
+      "sha": "53a61d0e60fe11a872da01fac669293507552c5d",
+      "mode": "100644",
+      "bytes": 3951
+    },
+    {
+      "path": "vit/tools/image_demo.py",
+      "sha": "2c6beb2150934f621be97edf0919f789fa070729",
+      "mode": "100644",
+      "bytes": 2384
+    },
+    {
+      "path": "vit/tools/kd/kd_loss.py",
+      "sha": "fb1556e8295ea904944cd35d032a8063a4bc98cf",
+      "mode": "100644",
+      "bytes": 4653
+    },
+    {
+      "path": "vit/tools/kd/kl_div.py",
+      "sha": "404a5b1e8d567e585116d627fdc4fc50dffa5c8a",
+      "mode": "100644",
+      "bytes": 2379
+    },
+    {
+      "path": "vit/tools/kd/mse.py",
+      "sha": "4be30c3ff04dbd1c60b68c711fb26ba549e31141",
+      "mode": "100644",
+      "bytes": 662
+    },
+    {
+      "path": "vit/tools/kde.py",
+      "sha": "05cbbb78ecc8d8a9577c6694b8fcea0c3c52f90c",
+      "mode": "100644",
+      "bytes": 4593
+    },
+    {
+      "path": "vit/tools/rescale_images.py",
+      "sha": "e7aa7c452053187a6cfa8b1de57bb8cb5479197c",
+      "mode": "100644",
+      "bytes": 1756
+    },
+    {
+      "path": "vit/tools/test.py",
+      "sha": "3cc6ffdbcb3c8fba4d4735779a99a64cf8fa3b17",
+      "mode": "100644",
+      "bytes": 9907
+    },
+    {
+      "path": "vit/tools/train.py",
+      "sha": "58a143a5f8e504ee8e1b38a0d1487e6c0803703a",
+      "mode": "100644",
+      "bytes": 7386
+    },
+    {
+      "path": "vit/tools/train_qat.py",
+      "sha": "63264c960bebbf9dc5575791938fcf45d7aab7ac",
+      "mode": "100644",
+      "bytes": 11483
+    },
+    {
+      "path": "vit/tools/visualize.py",
+      "sha": "7a074e394d35edb97001ced87a5e63957d603c1d",
+      "mode": "100644",
+      "bytes": 727
+    },
+    {
+      "path": "vit/uv.lock",
+      "sha": "3e39774d693dacd6d191c8cbf919db94126638f9",
+      "mode": "100644",
+      "bytes": 302908
+    },
+    {
+      "path": "yolo11/.python-version",
+      "sha": "e4fba2183587225f216eeada4c78dfab6b2e65f5",
+      "mode": "100644",
+      "bytes": 5
+    },
+    {
+      "path": "yolo11/README.md",
+      "sha": "c9181a1b2c6f52b4b9521b67202376ce552e99c2",
+      "mode": "100644",
+      "bytes": 8839
+    },
+    {
+      "path": "yolo11/data/.gitignore",
+      "sha": "64a5542b421340e86cda2211b8b0c1f07bce4648",
+      "mode": "100644",
+      "bytes": 14
+    },
+    {
+      "path": "yolo11/data/cocoonebox.yaml",
+      "sha": "8b06ad23f04d2006d34633a60c80a63f3a2c5535",
+      "mode": "100644",
+      "bytes": 1617
+    },
+    {
+      "path": "yolo11/external/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "yolo11/external/base_trainer.py",
+      "sha": "345892744410f9a1accfa027a74ee43322a4a603",
+      "mode": "100644",
+      "bytes": 42952
+    },
+    {
+      "path": "yolo11/external/config.py",
+      "sha": "7102c67c55fd9e6048c45b2d5d7b2838fd07ced4",
+      "mode": "100644",
+      "bytes": 3583
+    },
+    {
+      "path": "yolo11/external/config/gimg.json",
+      "sha": "d0f3fc583d7324012adc97122deeb15cc9bc79a0",
+      "mode": "100644",
+      "bytes": 619
+    },
+    {
+      "path": "yolo11/external/config/kd.json",
+      "sha": "b2f12e50cd2576ada2f186f0318d19b456f12e3c",
+      "mode": "100644",
+      "bytes": 882
+    },
+    {
+      "path": "yolo11/external/config/ptq.json",
+      "sha": "1244c7bfd0d5ccaea108509e209d36d7a4790c42",
+      "mode": "100644",
+      "bytes": 618
+    },
+    {
+      "path": "yolo11/external/config/qat.json",
+      "sha": "f00bc7644a339dabead286777feeb6938624b62e",
+      "mode": "100644",
+      "bytes": 604
+    },
+    {
+      "path": "yolo11/external/config/qat_full.json",
+      "sha": "41407cf8692629757d7353a0498da296d4607b50",
+      "mode": "100644",
+      "bytes": 602
+    },
+    {
+      "path": "yolo11/external/data.py",
+      "sha": "6fb59e069ad283a3c36b16cefa536f11278158e3",
+      "mode": "100644",
+      "bytes": 10914
+    },
+    {
+      "path": "yolo11/external/detection_trainer.py",
+      "sha": "7993797f2eb481c8bf385b563cf60888ba7a980c",
+      "mode": "100644",
+      "bytes": 8173
+    },
+    {
+      "path": "yolo11/external/dist.py",
+      "sha": "1e158efa29f2aa9c489962df309e264835875e36",
+      "mode": "100644",
+      "bytes": 3863
+    },
+    {
+      "path": "yolo11/external/gimg_loader.py",
+      "sha": "39194a3112f892fa6d7ca8e9344abe06a91e9af3",
+      "mode": "100644",
+      "bytes": 1254
+    },
+    {
+      "path": "yolo11/external/main.py",
+      "sha": "573a318668d8efc23df905fe2525a9dd03c4cc2b",
+      "mode": "100644",
+      "bytes": 5725
+    },
+    {
+      "path": "yolo11/external/yolo.py",
+      "sha": "6c6a619f5de7f492b72f35b13e1f3648eab4d562",
+      "mode": "100644",
+      "bytes": 4353
+    },
+    {
+      "path": "yolo11/generation/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "yolo11/generation/config.py",
+      "sha": "a17b52c17cd324d907de96dc76d3f45ef350668b",
+      "mode": "100644",
+      "bytes": 7473
+    },
+    {
+      "path": "yolo11/generation/config/genlabel.json",
+      "sha": "52cbf358c76c699a10939ac23a2b932835fd81f8",
+      "mode": "100644",
+      "bytes": 964
+    },
+    {
+      "path": "yolo11/generation/config/relabel-syn.json",
+      "sha": "839988faabd4880c278f758173a78374d73ce07f",
+      "mode": "100644",
+      "bytes": 974
+    },
+    {
+      "path": "yolo11/generation/config/true_label.json",
+      "sha": "eb277b6f9b0caf4f850780a54498ffda55fa1a1f",
+      "mode": "100644",
+      "bytes": 797
+    },
+    {
+      "path": "yolo11/generation/distill_trainer.py",
+      "sha": "734d7e6c166e7dba6cb8f6d506a1618cd221c1eb",
+      "mode": "100644",
+      "bytes": 20637
+    },
+    {
+      "path": "yolo11/generation/fp_sampler.py",
+      "sha": "d54a23a9019385453f80e9b3556860b6e133d8b9",
+      "mode": "100644",
+      "bytes": 4572
+    },
+    {
+      "path": "yolo11/generation/main.py",
+      "sha": "b2bf2364b4a3e9573e9b2357bda888a44dbd7c19",
+      "mode": "100644",
+      "bytes": 882
+    },
+    {
+      "path": "yolo11/generation/metrics.py",
+      "sha": "7f46143a25dbae1c9bce3c135006e585fca76dfa",
+      "mode": "100644",
+      "bytes": 7114
+    },
+    {
+      "path": "yolo11/generation/utils.py",
+      "sha": "de9c6cbf4e2f093183f41beb7dfa6d0a400ff754",
+      "mode": "100644",
+      "bytes": 5454
+    },
+    {
+      "path": "yolo11/generation/v8_loss.py",
+      "sha": "30ec19c1f5eb886459a6c59b3fffffcfe6dab644",
+      "mode": "100644",
+      "bytes": 7333
+    },
+    {
+      "path": "yolo11/label/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "yolo11/label/generate_one_label.py",
+      "sha": "fa4357aeca8ca66e43d013a723d78ca82469cf18",
+      "mode": "100644",
+      "bytes": 3311
+    },
+    {
+      "path": "yolo11/pyproject.toml",
+      "sha": "9f3cb7b68ed0600ae8a628cfcfb44f038d4555bc",
+      "mode": "100644",
+      "bytes": 746
+    },
+    {
+      "path": "yolo11/quant/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "yolo11/quant/dist_kd.py",
+      "sha": "08bbda8708f816663ff2b4ef68ecb6f15f5d5e39",
+      "mode": "100644",
+      "bytes": 1864
+    },
+    {
+      "path": "yolo11/quant/kd_loss.py",
+      "sha": "668db12f0e1f8571324104dc1a9a77bc937ac8cc",
+      "mode": "100644",
+      "bytes": 5164
+    },
+    {
+      "path": "yolo11/quant/kd_mode.py",
+      "sha": "27c43dab6fa020cd4d798a7194c70c7937cf40c3",
+      "mode": "100644",
+      "bytes": 1597
+    },
+    {
+      "path": "yolo11/quant/kl_div.py",
+      "sha": "2b5798a853212ba5883c41afc2069b08f9def244",
+      "mode": "100644",
+      "bytes": 2492
+    },
+    {
+      "path": "yolo11/quant/lsqplus.py",
+      "sha": "92b2a420d2d6e6734631b73de5aebae381041e2c",
+      "mode": "100644",
+      "bytes": 12385
+    },
+    {
+      "path": "yolo11/quant/module.py",
+      "sha": "05321086365a6eff64a1b8dbcb8c7e0cec190e9e",
+      "mode": "100644",
+      "bytes": 27737
+    },
+    {
+      "path": "yolo11/quant/mse.py",
+      "sha": "4cfd2d1030476c8f25e346f9dabc63a4940b6cd8",
+      "mode": "100644",
+      "bytes": 663
+    },
+    {
+      "path": "yolo11/quant/ptqops.py",
+      "sha": "7c27177a9bad92db9c594d981ef3a15f2c20a88a",
+      "mode": "100644",
+      "bytes": 6494
+    },
+    {
+      "path": "yolo11/quant/qatops.py",
+      "sha": "49e9472e3b9ca7919ec1e41a617f60e3ecb67e05",
+      "mode": "100644",
+      "bytes": 13075
+    },
+    {
+      "path": "yolo11/quant/quant_mode.py",
+      "sha": "b0c91d63c86dd9d40c6f8ed82c62a572aacb1cee",
+      "mode": "100644",
+      "bytes": 1607
+    },
+    {
+      "path": "yolo11/quant/quantize.py",
+      "sha": "955577a512283aa5c295e24d78fb26a491543b67",
+      "mode": "100644",
+      "bytes": 2023
+    },
+    {
+      "path": "yolo11/scripts/README.md",
+      "sha": "94ea26ebf3b11ff9a9bdc7ab62a67582950e555f",
+      "mode": "100644",
+      "bytes": 509
+    },
+    {
+      "path": "yolo11/scripts/stage_one/adaptive_label_sampling/create_label.sh",
+      "sha": "c51becae3a94151c84542139bd71ec600e9b7fb8",
+      "mode": "100755",
+      "bytes": 170
+    },
+    {
+      "path": "yolo11/scripts/stage_one/adaptive_label_sampling/sample_label.sh",
+      "sha": "8d5c8d8c295103491f85d653fd237d43f3ee7619",
+      "mode": "100755",
+      "bytes": 484
+    },
+    {
+      "path": "yolo11/scripts/stage_one/adaptive_label_sampling/synthesize_image.sh",
+      "sha": "682d70701081ff57a0995d7cec657e0f47bfecb4",
+      "mode": "100755",
+      "bytes": 100
+    },
+    {
+      "path": "yolo11/scripts/stage_one/true_label/yolo11l.sh",
+      "sha": "c979422c01c354081bffe253510de21df2fc1882",
+      "mode": "100644",
+      "bytes": 191
+    },
+    {
+      "path": "yolo11/scripts/stage_one/true_label/yolo11m.sh",
+      "sha": "bf44b24f561c7be8ba671894d089289ec6041b97",
+      "mode": "100644",
+      "bytes": 191
+    },
+    {
+      "path": "yolo11/scripts/stage_one/true_label/yolo11s.sh",
+      "sha": "b0b830c04499eb20d85624880793732419efe4be",
+      "mode": "100644",
+      "bytes": 191
+    },
+    {
+      "path": "yolo11/scripts/stage_two/exact_2k/l.sh",
+      "sha": "4d0911dbe1268a5838ddc97db3436bdbfadfa9b0",
+      "mode": "100755",
+      "bytes": 418
+    },
+    {
+      "path": "yolo11/scripts/stage_two/exact_2k/m.sh",
+      "sha": "11e8d157b2460f5a368314871e8e96318de4c82b",
+      "mode": "100755",
+      "bytes": 418
+    },
+    {
+      "path": "yolo11/scripts/stage_two/exact_2k/s.sh",
+      "sha": "4d4266fdd919ff9f57a6e16f5e24a50e76401406",
+      "mode": "100755",
+      "bytes": 418
+    },
+    {
+      "path": "yolo11/scripts/stage_two/exact_full/l.sh",
+      "sha": "8a5eacab31f86325e4be646cc37a03d792ea8901",
+      "mode": "100755",
+      "bytes": 423
+    },
+    {
+      "path": "yolo11/scripts/stage_two/exact_full/m.sh",
+      "sha": "e28a526daa1609ad955a2f91ac683c17ca810231",
+      "mode": "100755",
+      "bytes": 423
+    },
+    {
+      "path": "yolo11/scripts/stage_two/exact_full/s.sh",
+      "sha": "9f9fef6c42e47b57921cfe901b21d96c23e2c195",
+      "mode": "100755",
+      "bytes": 423
+    },
+    {
+      "path": "yolo11/scripts/stage_two/ours/l.sh",
+      "sha": "ef910d7b1d0c39e743f95e607a12e0e6457bfa69",
+      "mode": "100755",
+      "bytes": 515
+    },
+    {
+      "path": "yolo11/scripts/stage_two/ours/m.sh",
+      "sha": "1d73f98470c5e6a575908bf4bff2e957713fbc05",
+      "mode": "100755",
+      "bytes": 516
+    },
+    {
+      "path": "yolo11/scripts/stage_two/ours/s.sh",
+      "sha": "5b8953bf10e2076392b0259bb7501fccc595f09a",
+      "mode": "100755",
+      "bytes": 516
+    },
+    {
+      "path": "yolo11/tools/scale_image.py",
+      "sha": "38ee6029b0fadb9716b39167aa70d8f090741c02",
+      "mode": "100644",
+      "bytes": 2254
+    },
+    {
+      "path": "yolo11/tools/visualize.py",
+      "sha": "48dd4e57de4345ecdc5d9a03e116077424ab0665",
+      "mode": "100644",
+      "bytes": 1296
+    },
+    {
+      "path": "yolo11/uv.lock",
+      "sha": "568cdb9f83b62ee7a5af23ea06b69989ed6a67ef",
+      "mode": "100644",
+      "bytes": 178421
+    },
+    {
+      "path": "yolov5/.dockerignore",
+      "sha": "3b669254e7799c0460d6be8523ed15ef1d2c3ac6",
+      "mode": "100644",
+      "bytes": 3701
+    },
+    {
+      "path": "yolov5/.gitattributes",
+      "sha": "dad4239ebad5b72917cbc4bba95206c1e55d519e",
+      "mode": "100644",
+      "bytes": 75
+    },
+    {
+      "path": "yolov5/.gitignore",
+      "sha": "5a61353de299d7f7bc51c95d52921ad478382116",
+      "mode": "100755",
+      "bytes": 4290
+    },
+    {
+      "path": "yolov5/CITATION.cff",
+      "sha": "c277230d922f869978cedaabc214d5236c6cb191",
+      "mode": "100644",
+      "bytes": 393
+    },
+    {
+      "path": "yolov5/CONTRIBUTING.md",
+      "sha": "556c554a2514a2cb3969bbaadca0e63b5587eda3",
+      "mode": "100644",
+      "bytes": 4998
+    },
+    {
+      "path": "yolov5/LICENSE",
+      "sha": "be3f7b28e564e7dd05eaf59d64adba1a4065ac0e",
+      "mode": "100644",
+      "bytes": 34523
+    },
+    {
+      "path": "yolov5/README.md",
+      "sha": "750144dc47d2d6747bc084d5d351ecfe4145eae1",
+      "mode": "100644",
+      "bytes": 10595
+    },
+    {
+      "path": "yolov5/benchmarks.py",
+      "sha": "e0507264affe3284c5507fdf26acd6b45107ed57",
+      "mode": "100644",
+      "bytes": 9201
+    },
+    {
+      "path": "yolov5/data/Argoverse.yaml",
+      "sha": "17b286cb7320b62c8053a256ce7e4bef49128220",
+      "mode": "100644",
+      "bytes": 2728
+    },
+    {
+      "path": "yolov5/data/GlobalWheat2020.yaml",
+      "sha": "36d79302fc8740eb02e398db42a2e02db6278c37",
+      "mode": "100644",
+      "bytes": 1883
+    },
+    {
+      "path": "yolov5/data/ImageNet.yaml",
+      "sha": "fee72c796a1d3d5e5a0babf8be5414e9487f335f",
+      "mode": "100644",
+      "bytes": 18866
+    },
+    {
+      "path": "yolov5/data/ImageNet10.yaml",
+      "sha": "a3f19342d6e8b42c3bd3e162d30ebf367e824153",
+      "mode": "100644",
+      "bytes": 932
+    },
+    {
+      "path": "yolov5/data/ImageNet1000.yaml",
+      "sha": "c5224786a9e759f986939d3294d845a15c2081ef",
+      "mode": "100644",
+      "bytes": 18868
+    },
+    {
+      "path": "yolov5/data/Objects365.yaml",
+      "sha": "2a4fef135f382a22a6db67afa1d496b88c8aa2f3",
+      "mode": "100644",
+      "bytes": 9199
+    },
+    {
+      "path": "yolov5/data/SKU-110K.yaml",
+      "sha": "b072f671e482afa55dab8e9d93bc8b54d27181fa",
+      "mode": "100644",
+      "bytes": 2336
+    },
+    {
+      "path": "yolov5/data/VOC.yaml",
+      "sha": "27fa80bccaedc3a0c967d95afa7a5f10344208f2",
+      "mode": "100644",
+      "bytes": 3492
+    },
+    {
+      "path": "yolov5/data/VisDrone.yaml",
+      "sha": "6b6e797226dfb42788ae7e7f7b83fe4786c35c23",
+      "mode": "100644",
+      "bytes": 2966
+    },
+    {
+      "path": "yolov5/data/coco.yaml",
+      "sha": "65adcd87bdc162fe8a431c9cb40c725b9b2d9e14",
+      "mode": "100644",
+      "bytes": 2485
+    },
+    {
+      "path": "yolov5/data/coco128-seg.yaml",
+      "sha": "9a40c28a4d678351e1c152b62b278dcb5533266a",
+      "mode": "100644",
+      "bytes": 1863
+    },
+    {
+      "path": "yolov5/data/coco128.yaml",
+      "sha": "7e3e6c03feeca652a471d6247be65923c4b1c1ed",
+      "mode": "100644",
+      "bytes": 1847
+    },
+    {
+      "path": "yolov5/data/cocoonebox.yaml",
+      "sha": "0047bc7059a5e8e7441b65f386f9291b577c337e",
+      "mode": "100644",
+      "bytes": 2484
+    },
+    {
+      "path": "yolov5/data/hyps/hyp.Objects365.yaml",
+      "sha": "c4b6e8051d7bafd93155c8e03e1b264b468f68a7",
+      "mode": "100644",
+      "bytes": 674
+    },
+    {
+      "path": "yolov5/data/hyps/hyp.VOC.yaml",
+      "sha": "ce20dbbddbdbdb7228ca3262fade10b64b798087",
+      "mode": "100644",
+      "bytes": 1157
+    },
+    {
+      "path": "yolov5/data/hyps/hyp.distill.yaml",
+      "sha": "175fb5b601738757059c81de17379c56f3b0c3a1",
+      "mode": "100644",
+      "bytes": 1664
+    },
+    {
+      "path": "yolov5/data/hyps/hyp.no-augmentation.yaml",
+      "sha": "74e10145e34a7d0f2048db5e98df47df27832315",
+      "mode": "100644",
+      "bytes": 1656
+    },
+    {
+      "path": "yolov5/data/hyps/hyp.scratch-high.yaml",
+      "sha": "d9110f93f67b391d0e2a5c93cb32ad038a46caa0",
+      "mode": "100644",
+      "bytes": 1656
+    },
+    {
+      "path": "yolov5/data/hyps/hyp.scratch-low.yaml",
+      "sha": "cb29929bb0da8517eaef353c0f80a5670d36bd69",
+      "mode": "100644",
+      "bytes": 1664
+    },
+    {
+      "path": "yolov5/data/hyps/hyp.scratch-med.yaml",
+      "sha": "183e47bd0c03900bd7f43ac05df08826371a07e9",
+      "mode": "100644",
+      "bytes": 1658
+    },
+    {
+      "path": "yolov5/data/hyps/hyps.qat.yaml",
+      "sha": "f812273c0508ba42239f77b4c71e81a53f822b65",
+      "mode": "100644",
+      "bytes": 1694
+    },
+    {
+      "path": "yolov5/data/images/bus.jpg",
+      "sha": "b43e311165c785f000eb7493ff8fb662d06a3f83",
+      "mode": "100644",
+      "bytes": 487438
+    },
+    {
+      "path": "yolov5/data/images/zidane.jpg",
+      "sha": "92d72ea124760ce5dbf9425e3aa8f371e7481328",
+      "mode": "100644",
+      "bytes": 168949
+    },
+    {
+      "path": "yolov5/data/xView.yaml",
+      "sha": "e215868efb6e15aeb426d5faa2e3832a284ef75a",
+      "mode": "100644",
+      "bytes": 5166
+    },
+    {
+      "path": "yolov5/datafree_qat.py",
+      "sha": "d2c0c7b6142d8dd06b18baa5674e7c64d436cc28",
+      "mode": "100644",
+      "bytes": 53688
+    },
+    {
+      "path": "yolov5/datafree_qat_ckpt.py",
+      "sha": "aaebcef49dae33ab9f71e07927a24ca78c3e0de5",
+      "mode": "100644",
+      "bytes": 52199
+    },
+    {
+      "path": "yolov5/dataloader.py",
+      "sha": "675806be0ee73fcaf5ddd6978d19a6519cec9d15",
+      "mode": "100644",
+      "bytes": 3847
+    },
+    {
+      "path": "yolov5/detect.py",
+      "sha": "02e9042cb9eb002c299c7790c63d5fce1e18928a",
+      "mode": "100644",
+      "bytes": 17960
+    },
+    {
+      "path": "yolov5/distill_data.py",
+      "sha": "17c808863688734c270f45f68a0adcaa6f95ba0b",
+      "mode": "100644",
+      "bytes": 39318
+    },
+    {
+      "path": "yolov5/distill_image.py",
+      "sha": "0f7067d01563a622a08c36df8f0c3303febcdf03",
+      "mode": "100644",
+      "bytes": 46233
+    },
+    {
+      "path": "yolov5/distill_scalebox.py",
+      "sha": "d645e303d36294d645a1b626bf18d7cc9bca07fd",
+      "mode": "100644",
+      "bytes": 39060
+    },
+    {
+      "path": "yolov5/export.py",
+      "sha": "89e31c6617d0783cf52e413799a4e111a4911cd9",
+      "mode": "100644",
+      "bytes": 44668
+    },
+    {
+      "path": "yolov5/generate_multi_label_coco.py",
+      "sha": "a65c37d30ed45c53975938520fc5000d0b56d83b",
+      "mode": "100644",
+      "bytes": 4065
+    },
+    {
+      "path": "yolov5/generate_multi_label_random.py",
+      "sha": "e9bb4caadfcf8afe811df3cd14cecfb3729f1bf0",
+      "mode": "100644",
+      "bytes": 2950
+    },
+    {
+      "path": "yolov5/generate_one_label.py",
+      "sha": "c57729554f77242d023fae3bf92566e422b87d56",
+      "mode": "100644",
+      "bytes": 2748
+    },
+    {
+      "path": "yolov5/hubconf.py",
+      "sha": "ea5cb074a38a9ecac31fa7e7a428d82d3c3d2c4c",
+      "mode": "100644",
+      "bytes": 9312
+    },
+    {
+      "path": "yolov5/models/4bitLSQ_yolov5s.yaml",
+      "sha": "9f4c378c8d4cdc5ae546f46a7b2f30ef9eb9bf75",
+      "mode": "100644",
+      "bytes": 1508
+    },
+    {
+      "path": "yolov5/models/4bitlsq_yolov5l.yaml",
+      "sha": "91b7124bbfc2bfd7f84c2a0a49fb8f5751c6196d",
+      "mode": "100644",
+      "bytes": 1508
+    },
+    {
+      "path": "yolov5/models/4bitlsq_yolov5m.yaml",
+      "sha": "34ca02e68101ee5999837088beddfa0db95238b1",
+      "mode": "100644",
+      "bytes": 1510
+    },
+    {
+      "path": "yolov5/models/4bitlsq_yolov5n.yaml",
+      "sha": "aac6216279e8bc654eba6ff722276b393e9df7d4",
+      "mode": "100644",
+      "bytes": 1510
+    },
+    {
+      "path": "yolov5/models/4bitlsq_yolov5s.yaml",
+      "sha": "ed5192dac0c303ba3a7ccc949e9e477312cfb51a",
+      "mode": "100644",
+      "bytes": 1510
+    },
+    {
+      "path": "yolov5/models/5bitlsq_yolov5l.yaml",
+      "sha": "478e334882d71d15ac11e1980b5c8af7824897cf",
+      "mode": "100644",
+      "bytes": 1508
+    },
+    {
+      "path": "yolov5/models/5bitlsq_yolov5m.yaml",
+      "sha": "ff3c72e297954f4a0589e301b2c0278e216062c4",
+      "mode": "100644",
+      "bytes": 1510
+    },
+    {
+      "path": "yolov5/models/5bitlsq_yolov5n.yaml",
+      "sha": "1157f15439ae951e57b421618741f689dca339ec",
+      "mode": "100644",
+      "bytes": 1510
+    },
+    {
+      "path": "yolov5/models/5bitlsq_yolov5s.yaml",
+      "sha": "83421676294c0676570294001294896455258845",
+      "mode": "100644",
+      "bytes": 1510
+    },
+    {
+      "path": "yolov5/models/6bitlsq_yolov5l.yaml",
+      "sha": "2cc273656d5218017eff327241b664112940aa36",
+      "mode": "100644",
+      "bytes": 1508
+    },
+    {
+      "path": "yolov5/models/6bitlsq_yolov5m.yaml",
+      "sha": "5d7962963f3d583b440b5c3d6df5045fd2ecc9ad",
+      "mode": "100644",
+      "bytes": 1510
+    },
+    {
+      "path": "yolov5/models/6bitlsq_yolov5n.yaml",
+      "sha": "223dfee155f18096ff3a5f013b6b443f749d4c7e",
+      "mode": "100644",
+      "bytes": 1510
+    },
+    {
+      "path": "yolov5/models/6bitlsq_yolov5s.yaml",
+      "sha": "99e7fbb33f972b6fca14568261c11a240526e083",
+      "mode": "100644",
+      "bytes": 1510
+    },
+    {
+      "path": "yolov5/models/7bitlsq_yolov5l.yaml",
+      "sha": "e3889f362d26631dab15c6c9f98128580515f1c9",
+      "mode": "100644",
+      "bytes": 1508
+    },
+    {
+      "path": "yolov5/models/7bitlsq_yolov5m.yaml",
+      "sha": "42c4af27273e083fa5eb513685593f3c1aae2e42",
+      "mode": "100644",
+      "bytes": 1510
+    },
+    {
+      "path": "yolov5/models/7bitlsq_yolov5n.yaml",
+      "sha": "5bce4e82f28f4ea499354b2796980159650a4bc7",
+      "mode": "100644",
+      "bytes": 1510
+    },
+    {
+      "path": "yolov5/models/7bitlsq_yolov5s.yaml",
+      "sha": "d27c3e928d52974ce5ed8cb233120a3d03301a0c",
+      "mode": "100644",
+      "bytes": 1510
+    },
+    {
+      "path": "yolov5/models/8bitlsq_yolov5l.yaml",
+      "sha": "bed3fa0a380f6c3aaf4e72a009ff36bc914bd599",
+      "mode": "100644",
+      "bytes": 1508
+    },
+    {
+      "path": "yolov5/models/8bitlsq_yolov5m.yaml",
+      "sha": "071a5b3715eb409a2716c064b9ae52ad1c89ad6d",
+      "mode": "100644",
+      "bytes": 1510
+    },
+    {
+      "path": "yolov5/models/8bitlsq_yolov5n.yaml",
+      "sha": "b7c50b05d7b5d1a5f3027447e9ce8e1099631c87",
+      "mode": "100644",
+      "bytes": 1510
+    },
+    {
+      "path": "yolov5/models/8bitlsq_yolov5s.yaml",
+      "sha": "b94b6c11eb3fefba2d47f0732c1cffbc2cbc2cc4",
+      "mode": "100644",
+      "bytes": 1510
+    },
+    {
+      "path": "yolov5/models/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "yolov5/models/common.py",
+      "sha": "1bd43035fafd622ed7c59f11956e804108d57f39",
+      "mode": "100644",
+      "bytes": 58450
+    },
+    {
+      "path": "yolov5/models/experimental.py",
+      "sha": "26e6907e26663658cd0ab7acf05dec1388fea0c1",
+      "mode": "100644",
+      "bytes": 5550
+    },
+    {
+      "path": "yolov5/models/hub/anchors.yaml",
+      "sha": "eb77a25b91b9c04e207c4e1f1fc7c42057f192e9",
+      "mode": "100644",
+      "bytes": 3339
+    },
+    {
+      "path": "yolov5/models/hub/yolov3-spp.yaml",
+      "sha": "31d3df8d087c0140e3f492fd87a40474c1b51c69",
+      "mode": "100644",
+      "bytes": 1592
+    },
+    {
+      "path": "yolov5/models/hub/yolov3-tiny.yaml",
+      "sha": "ba06f22f878849a2a0a50743dd2c3dbddd553665",
+      "mode": "100644",
+      "bytes": 1249
+    },
+    {
+      "path": "yolov5/models/hub/yolov3.yaml",
+      "sha": "cc00d7a5098b7b929ffa59a7481876cbd60b781f",
+      "mode": "100644",
+      "bytes": 1583
+    },
+    {
+      "path": "yolov5/models/hub/yolov5-bifpn.yaml",
+      "sha": "948f4a746b83b0844bb1158b8c44daf5961e86f2",
+      "mode": "100644",
+      "bytes": 1443
+    },
+    {
+      "path": "yolov5/models/hub/yolov5-fpn.yaml",
+      "sha": "9882a1bfae905f62cae2cca624617b1c1292399e",
+      "mode": "100644",
+      "bytes": 1232
+    },
+    {
+      "path": "yolov5/models/hub/yolov5-p2.yaml",
+      "sha": "6f84c44ca4486f851e9aa25890f19f926cd39ef9",
+      "mode": "100644",
+      "bytes": 1703
+    },
+    {
+      "path": "yolov5/models/hub/yolov5-p34.yaml",
+      "sha": "745ac9c975990806cd1079bb5dd99ca03876f868",
+      "mode": "100644",
+      "bytes": 1243
+    },
+    {
+      "path": "yolov5/models/hub/yolov5-p6.yaml",
+      "sha": "a6d2107819daa89c27232678335a4f26e5fdac8f",
+      "mode": "100644",
+      "bytes": 1758
+    },
+    {
+      "path": "yolov5/models/hub/yolov5-p7.yaml",
+      "sha": "d7a0bd33c27809aaab48d9c807aab395a72aa6c6",
+      "mode": "100644",
+      "bytes": 2143
+    },
+    {
+      "path": "yolov5/models/hub/yolov5-panet.yaml",
+      "sha": "85ad66d6b18b060474a8d428ace7f7315c901dc5",
+      "mode": "100644",
+      "bytes": 1427
+    },
+    {
+      "path": "yolov5/models/hub/yolov5l6.yaml",
+      "sha": "5bc5b8c438120d52a8171105dfb64f6810296138",
+      "mode": "100644",
+      "bytes": 1838
+    },
+    {
+      "path": "yolov5/models/hub/yolov5m6.yaml",
+      "sha": "a8e4580b095d467819cc8c53ac02f93a985cde30",
+      "mode": "100644",
+      "bytes": 1840
+    },
+    {
+      "path": "yolov5/models/hub/yolov5n6.yaml",
+      "sha": "b54031053835af06bec66e56657f99ef57faef0d",
+      "mode": "100644",
+      "bytes": 1840
+    },
+    {
+      "path": "yolov5/models/hub/yolov5s-LeakyReLU.yaml",
+      "sha": "7219c24380b4ecb9a3218d002e9a4fd9de80a521",
+      "mode": "100644",
+      "bytes": 1516
+    },
+    {
+      "path": "yolov5/models/hub/yolov5s-ghost.yaml",
+      "sha": "866d87e4126e92776ca6b58eba0594b845d8e951",
+      "mode": "100644",
+      "bytes": 1503
+    },
+    {
+      "path": "yolov5/models/hub/yolov5s-transformer.yaml",
+      "sha": "6bf0fe057c445c6c32658a419e4bb56492e3935d",
+      "mode": "100644",
+      "bytes": 1460
+    },
+    {
+      "path": "yolov5/models/hub/yolov5s6.yaml",
+      "sha": "0772d9827b48db1cb008ac1cf7a91727f70bc60f",
+      "mode": "100644",
+      "bytes": 1840
+    },
+    {
+      "path": "yolov5/models/hub/yolov5x6.yaml",
+      "sha": "c5a850ed31599ac3db0b4f6d1f515d8b58a29d25",
+      "mode": "100644",
+      "bytes": 1840
+    },
+    {
+      "path": "yolov5/models/lsqops.py",
+      "sha": "536ee0d16e5e20c1cea3a0ab78c7a27d41aac753",
+      "mode": "100644",
+      "bytes": 24075
+    },
+    {
+      "path": "yolov5/models/lsqops2.py",
+      "sha": "dd7b462d0aba147314745eec2bedfb6ae7546d92",
+      "mode": "100644",
+      "bytes": 5931
+    },
+    {
+      "path": "yolov5/models/lsqplus.py",
+      "sha": "4330e2534f83afa1d50911139965e9e9b7a5951e",
+      "mode": "100644",
+      "bytes": 21616
+    },
+    {
+      "path": "yolov5/models/lsqplus2.py",
+      "sha": "417e6939c6e6cd4853b8701f953d0477e3d55229",
+      "mode": "100644",
+      "bytes": 12643
+    },
+    {
+      "path": "yolov5/models/ops.py",
+      "sha": "fca9752c59c837b0068a63cd156b25e3623fd313",
+      "mode": "100644",
+      "bytes": 16605
+    },
+    {
+      "path": "yolov5/models/qat_yolo.py",
+      "sha": "8e04770ff480fb09774fa12e4a47d22ebd684938",
+      "mode": "100644",
+      "bytes": 24560
+    },
+    {
+      "path": "yolov5/models/qatops.py",
+      "sha": "1f169a8d55b7ad790ac450b417cd86a29c32482d",
+      "mode": "100644",
+      "bytes": 15415
+    },
+    {
+      "path": "yolov5/models/segment/yolov5l-seg.yaml",
+      "sha": "77fa4977d1d813b5263641951c616fc7456495db",
+      "mode": "100644",
+      "bytes": 1431
+    },
+    {
+      "path": "yolov5/models/segment/yolov5m-seg.yaml",
+      "sha": "bb2b266a041263d9eb6aed40a55f0ed99cc56aa7",
+      "mode": "100644",
+      "bytes": 1433
+    },
+    {
+      "path": "yolov5/models/segment/yolov5n-seg.yaml",
+      "sha": "fac31af2ff4330bdf9bc411836b5ae87bcb3191a",
+      "mode": "100644",
+      "bytes": 1433
+    },
+    {
+      "path": "yolov5/models/segment/yolov5s-seg.yaml",
+      "sha": "10d876aaeffe7016bf784392b7b6de5218292938",
+      "mode": "100644",
+      "bytes": 1432
+    },
+    {
+      "path": "yolov5/models/segment/yolov5x-seg.yaml",
+      "sha": "9f04e449278960d4aacd47eb93a0931f0f0a7b8d",
+      "mode": "100644",
+      "bytes": 1433
+    },
+    {
+      "path": "yolov5/models/tf.py",
+      "sha": "61a618e96c4d66a70c8bf78f88f9bb66430ddd3a",
+      "mode": "100644",
+      "bytes": 33490
+    },
+    {
+      "path": "yolov5/models/wandaops.py",
+      "sha": "427f64ca9cddfe36b8b1d73d23f15babcdedf5e7",
+      "mode": "100644",
+      "bytes": 5447
+    },
+    {
+      "path": "yolov5/models/yolo.py",
+      "sha": "cd6c412ac4e1386fd641e18e6f2726fc3a16c889",
+      "mode": "100644",
+      "bytes": 21655
+    },
+    {
+      "path": "yolov5/models/yolov5l.yaml",
+      "sha": "f22eab9575a970fa3be56fde54ed7b32aff72740",
+      "mode": "100644",
+      "bytes": 1421
+    },
+    {
+      "path": "yolov5/models/yolov5m.yaml",
+      "sha": "0a3f484c77eb760a43204ed19d1fb36931d2b30e",
+      "mode": "100644",
+      "bytes": 1423
+    },
+    {
+      "path": "yolov5/models/yolov5n.yaml",
+      "sha": "6f08a0b3e921ed64f109260ba73e905d3c81ea62",
+      "mode": "100644",
+      "bytes": 1423
+    },
+    {
+      "path": "yolov5/models/yolov5s.yaml",
+      "sha": "5cd3c6c22870a023e6725a7099ec70a5ab194983",
+      "mode": "100644",
+      "bytes": 1423
+    },
+    {
+      "path": "yolov5/models/yolov5x.yaml",
+      "sha": "26a5ba7253dc30b0cd75af4517a7daf6ace4aee9",
+      "mode": "100644",
+      "bytes": 1423
+    },
+    {
+      "path": "yolov5/pyproject.toml",
+      "sha": "fa3b547f608d5b82578cede2dac2e88cfad2485c",
+      "mode": "100644",
+      "bytes": 5632
+    },
+    {
+      "path": "yolov5/qat.py",
+      "sha": "1cf4fd32f9495a9d805a55cdb064aa1e8b1ec322",
+      "mode": "100644",
+      "bytes": 49218
+    },
+    {
+      "path": "yolov5/relabel.py",
+      "sha": "e398c070e4b249414fe69b9435015578bb0bbff0",
+      "mode": "100644",
+      "bytes": 21294
+    },
+    {
+      "path": "yolov5/requirements.txt",
+      "sha": "b8e5fbcbf9c4c269f67037a77b0c4be4181214ce",
+      "mode": "100644",
+      "bytes": 2016
+    },
+    {
+      "path": "yolov5/train.py",
+      "sha": "c55a99696a6ec5a20d3e1ec0bb35ada62916b96e",
+      "mode": "100644",
+      "bytes": 40477
+    },
+    {
+      "path": "yolov5/utils/__init__.py",
+      "sha": "55db45839f677a4303a41d3b5bea10089a302acf",
+      "mode": "100644",
+      "bytes": 3201
+    },
+    {
+      "path": "yolov5/utils/activations.py",
+      "sha": "928ae55a0b604bfb673bc383d85a9d7c123e4489",
+      "mode": "100644",
+      "bytes": 4609
+    },
+    {
+      "path": "yolov5/utils/augmentations.py",
+      "sha": "e5b488f10912eb448febbf7f77fd83e0055db28c",
+      "mode": "100644",
+      "bytes": 19800
+    },
+    {
+      "path": "yolov5/utils/autoanchor.py",
+      "sha": "9f7a8ecbff56a748b6c59a2bec1f18ea7106fa98",
+      "mode": "100644",
+      "bytes": 7711
+    },
+    {
+      "path": "yolov5/utils/autobatch.py",
+      "sha": "5952a0e37721b234603bf9a8b184a94caccce5ac",
+      "mode": "100644",
+      "bytes": 3139
+    },
+    {
+      "path": "yolov5/utils/aws/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "yolov5/utils/aws/resume.py",
+      "sha": "a259664084088745beefbc6a4e6f173fa8bc1a16",
+      "mode": "100644",
+      "bytes": 1212
+    },
+    {
+      "path": "yolov5/utils/callbacks.py",
+      "sha": "fe3f2586506af8c1094632f29e2124f512535ba0",
+      "mode": "100644",
+      "bytes": 2802
+    },
+    {
+      "path": "yolov5/utils/dataloaders.py",
+      "sha": "b50a9c2748df9b50493bd8cf2b37ea97e5d6f3c8",
+      "mode": "100644",
+      "bytes": 66012
+    },
+    {
+      "path": "yolov5/utils/dist_kd.py",
+      "sha": "35ffa5159c18754402fa3cf8af0a568ad45b2f62",
+      "mode": "100644",
+      "bytes": 1585
+    },
+    {
+      "path": "yolov5/utils/docker/Dockerfile",
+      "sha": "f4727162065a1b1b1fd2b54cc1eac4bfb4a62289",
+      "mode": "100644",
+      "bytes": 2560
+    },
+    {
+      "path": "yolov5/utils/docker/Dockerfile-arm64",
+      "sha": "0de85bf8d6098812fea0c3db1e5a14aa65b3a2cd",
+      "mode": "100644",
+      "bytes": 1571
+    },
+    {
+      "path": "yolov5/utils/docker/Dockerfile-cpu",
+      "sha": "573ad3276e731ba08ef84ef747a7ae326367c94d",
+      "mode": "100644",
+      "bytes": 1824
+    },
+    {
+      "path": "yolov5/utils/downloads.py",
+      "sha": "29da2b5fab6aa4b7bc4af9a9f3a1ab2e8d1ab5ae",
+      "mode": "100644",
+      "bytes": 5626
+    },
+    {
+      "path": "yolov5/utils/flask_rest_api/README.md",
+      "sha": "b18a3011cf32d792e5447fca10d3278617732ab4",
+      "mode": "100644",
+      "bytes": 1709
+    },
+    {
+      "path": "yolov5/utils/flask_rest_api/example_request.py",
+      "sha": "7b850051cca02fbefdd315d9c6ed3f6302464f39",
+      "mode": "100644",
+      "bytes": 368
+    },
+    {
+      "path": "yolov5/utils/flask_rest_api/restapi.py",
+      "sha": "e21d98768b669772acefad8553ad9913c911f5b0",
+      "mode": "100644",
+      "bytes": 1666
+    },
+    {
+      "path": "yolov5/utils/general.py",
+      "sha": "a0b26fc8e63de09876ff89a2455341a0f578c3ba",
+      "mode": "100644",
+      "bytes": 52589
+    },
+    {
+      "path": "yolov5/utils/google_app_engine/Dockerfile",
+      "sha": "0155618f475104e9858b81470339558156c94e13",
+      "mode": "100644",
+      "bytes": 821
+    },
+    {
+      "path": "yolov5/utils/google_app_engine/additional_requirements.txt",
+      "sha": "c1a2af2c114512f3d28793e15e4ba220193b5a98",
+      "mode": "100644",
+      "bytes": 187
+    },
+    {
+      "path": "yolov5/utils/google_app_engine/app.yaml",
+      "sha": "5056b7c1186d6ad278957bbd6e976c3a0f169a30",
+      "mode": "100644",
+      "bytes": 174
+    },
+    {
+      "path": "yolov5/utils/kd_loss.py",
+      "sha": "b86fa2d2e1c67bee7693e828f30f22b095085393",
+      "mode": "100644",
+      "bytes": 5211
+    },
+    {
+      "path": "yolov5/utils/kl_div.py",
+      "sha": "2b5798a853212ba5883c41afc2069b08f9def244",
+      "mode": "100644",
+      "bytes": 2492
+    },
+    {
+      "path": "yolov5/utils/loggers/__init__.py",
+      "sha": "653ca179e3e60ba9d0b1cf61549e556dbf38a885",
+      "mode": "100644",
+      "bytes": 21440
+    },
+    {
+      "path": "yolov5/utils/loggers/clearml/README.md",
+      "sha": "bc40919ab0ea1152e18db4bc041b638629b15b27",
+      "mode": "100644",
+      "bytes": 10868
+    },
+    {
+      "path": "yolov5/utils/loggers/clearml/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "yolov5/utils/loggers/clearml/clearml_utils.py",
+      "sha": "78f6eac8861a2e1887c7751130b2b23154222b28",
+      "mode": "100644",
+      "bytes": 10052
+    },
+    {
+      "path": "yolov5/utils/loggers/clearml/hpo.py",
+      "sha": "07f99dd9ec71585ca7238585f8821697f1ade3b4",
+      "mode": "100644",
+      "bytes": 5422
+    },
+    {
+      "path": "yolov5/utils/loggers/comet/README.md",
+      "sha": "52f344dba6847b57a31afb40a89217301e213afc",
+      "mode": "100644",
+      "bytes": 10810
+    },
+    {
+      "path": "yolov5/utils/loggers/comet/__init__.py",
+      "sha": "2614c6129863fed3a3cfe0002322d7bbe4e4a3d2",
+      "mode": "100644",
+      "bytes": 22028
+    },
+    {
+      "path": "yolov5/utils/loggers/comet/comet_utils.py",
+      "sha": "6ad2b468f900edc0c1199dfacb3d75cde5f157a5",
+      "mode": "100644",
+      "bytes": 4872
+    },
+    {
+      "path": "yolov5/utils/loggers/comet/hpo.py",
+      "sha": "e9bbbba2c8d9b42cc206f95c494263fa95226aca",
+      "mode": "100644",
+      "bytes": 7930
+    },
+    {
+      "path": "yolov5/utils/loggers/wandb/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "yolov5/utils/loggers/wandb/wandb_utils.py",
+      "sha": "31a5c273a022b31d3970754a3975f4729cccc3d9",
+      "mode": "100644",
+      "bytes": 8418
+    },
+    {
+      "path": "yolov5/utils/loss.py",
+      "sha": "16a7cc1e05316c0015e2d8ed6820ebf04cdd6380",
+      "mode": "100644",
+      "bytes": 11673
+    },
+    {
+      "path": "yolov5/utils/metrics.py",
+      "sha": "b4455c5638b0c869c9d035a1f7d7068bdf8b6f6c",
+      "mode": "100644",
+      "bytes": 16057
+    },
+    {
+      "path": "yolov5/utils/mse.py",
+      "sha": "dd35d9b4c738f9055cbd25c53f7ea1fb535cc6ac",
+      "mode": "100644",
+      "bytes": 669
+    },
+    {
+      "path": "yolov5/utils/plots.py",
+      "sha": "4847a3ba7ec09e4b34422c924bcc9d6e92fc8c88",
+      "mode": "100644",
+      "bytes": 26259
+    },
+    {
+      "path": "yolov5/utils/segment/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "yolov5/utils/segment/augmentations.py",
+      "sha": "1bd37032c7a12ddbe347ac54b248b778aedb3fe2",
+      "mode": "100644",
+      "bytes": 3817
+    },
+    {
+      "path": "yolov5/utils/segment/dataloaders.py",
+      "sha": "e27fc086f57f0b7cd48b4b114414860fa8a3ee82",
+      "mode": "100644",
+      "bytes": 14255
+    },
+    {
+      "path": "yolov5/utils/segment/general.py",
+      "sha": "ed34278fefd59f0c6e350788ce4ebfe9d5aa9290",
+      "mode": "100644",
+      "bytes": 6068
+    },
+    {
+      "path": "yolov5/utils/segment/loss.py",
+      "sha": "66a8351070902c08a5ffaf25de08ae05cf19268a",
+      "mode": "100644",
+      "bytes": 9887
+    },
+    {
+      "path": "yolov5/utils/segment/metrics.py",
+      "sha": "bcd55976ca3bbd2af94863d4291c895c4f9aeb8a",
+      "mode": "100644",
+      "bytes": 5733
+    },
+    {
+      "path": "yolov5/utils/segment/plots.py",
+      "sha": "3a34b3df92cffbfcd6dee917f935af6cf8cc0dc0",
+      "mode": "100644",
+      "bytes": 7082
+    },
+    {
+      "path": "yolov5/utils/torch_utils.py",
+      "sha": "61f1f3d480ad3b12307c586ce3dacf5e57b16af4",
+      "mode": "100644",
+      "bytes": 23116
+    },
+    {
+      "path": "yolov5/utils/triton.py",
+      "sha": "7182efd12c958ee750d1ac4763d8443110dff400",
+      "mode": "100644",
+      "bytes": 3915
+    },
+    {
+      "path": "yolov5/utils/utils.py",
+      "sha": "9c6abf0346d58c2939d9370f8a077d2f4ced6baa",
+      "mode": "100644",
+      "bytes": 5586
+    },
+    {
+      "path": "yolov5/uv.lock",
+      "sha": "da0dbffa1e91279e59db58ac976dcbf90bf282f3",
+      "mode": "100644",
+      "bytes": 1979560
+    },
+    {
+      "path": "yolov5/val.py",
+      "sha": "a4dcea1c9dabe992ffdfb147f6d075335043d5ab",
+      "mode": "100644",
+      "bytes": 22706
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
   "provenance_file": "SOURCE.md"
 }
