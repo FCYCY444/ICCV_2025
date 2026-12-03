@@ -1,0 +1,6 @@
+Original source: https://github.com/VISION-SJTU/PVMamba
+Resolved source: https://github.com/VISION-SJTU/PVMamba
+Imported upstream SHA: fe502e5cf4bfd256c9f1457142a6e03d1d31f4c8
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
