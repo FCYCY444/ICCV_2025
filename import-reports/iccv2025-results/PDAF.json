@@ -1,0 +1,366 @@
+{
+  "folder": "PDAF",
+  "repo": "pdaf-iccv/PDAF",
+  "resolved_repo": "pdaf-iccv/PDAF",
+  "status": "imported",
+  "upstream_commit": "91cbb9673d48d56bf77a8016c3f084a7b086fa06",
+  "ref": "main",
+  "checked_on": "2026-12-03",
+  "manifest_fingerprint": "77f5b36fb82bd427bafc52c5d4c536451071d4fc758dd470855dc09f9101ffc9",
+  "scope_paths": [],
+  "license_label": "BSD (see original terms)",
+  "source_file_count": 57,
+  "code_file_count": 50,
+  "source_bytes": 330328,
+  "example_file": "config.py",
+  "omitted": [],
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha": "7040e027ea3b47e172ba222399b4fae2cb84e3be",
+      "mode": "100644",
+      "bytes": 40
+    },
+    {
+      "path": "LICENSE",
+      "sha": "2f14b4ef65450e8b6f220cd5292329367d58e404",
+      "mode": "100644",
+      "bytes": 1668
+    },
+    {
+      "path": "README.md",
+      "sha": "91737ae6ff3e6be477b08427d126288ff959b063",
+      "mode": "100644",
+      "bytes": 1671
+    },
+    {
+      "path": "config.py",
+      "sha": "e6493a57b2111f80e86c0eb9ad2fb73c0a57beb6",
+      "mode": "100644",
+      "bytes": 4226
+    },
+    {
+      "path": "datasets/__init__.py",
+      "sha": "e03a19b84c99b6005e33acba522f969441472466",
+      "mode": "100644",
+      "bytes": 9670
+    },
+    {
+      "path": "datasets/bdd100k.py",
+      "sha": "1509d3b989fb43bdd63e912307766f192defbcf4",
+      "mode": "100755",
+      "bytes": 10712
+    },
+    {
+      "path": "datasets/cityscapes.py",
+      "sha": "f79b5201e490fb12013a0bf146570217fb98df8c",
+      "mode": "100644",
+      "bytes": 12359
+    },
+    {
+      "path": "datasets/cityscapes_labels.py",
+      "sha": "4c00ce0f281a333e991bc62dafb514389527841b",
+      "mode": "100644",
+      "bytes": 12834
+    },
+    {
+      "path": "datasets/gtav.py",
+      "sha": "7f176dec696b1f741441d5e3d4dee3fedc5d813c",
+      "mode": "100755",
+      "bytes": 10825
+    },
+    {
+      "path": "datasets/mapillary.py",
+      "sha": "2f1306fe4b2c2b0301b7cf83922097fd0478d570",
+      "mode": "100644",
+      "bytes": 9797
+    },
+    {
+      "path": "datasets/multi_loader.py",
+      "sha": "0e5738fd512ae6e2fb6c313f0288728edacaee23",
+      "mode": "100644",
+      "bytes": 2528
+    },
+    {
+      "path": "datasets/nullloader.py",
+      "sha": "de840625484ea772f2b265933760fad6282df49f",
+      "mode": "100644",
+      "bytes": 576
+    },
+    {
+      "path": "datasets/sampler.py",
+      "sha": "5bd3251c4b2e26713b88eba91e4f0010c6cec950",
+      "mode": "100644",
+      "bytes": 4347
+    },
+    {
+      "path": "datasets/synthia.py",
+      "sha": "f74d9b7bc02b1fe2ceae0c41c5ac767f26ce75ed",
+      "mode": "100644",
+      "bytes": 11623
+    },
+    {
+      "path": "datasets/uniform.py",
+      "sha": "5e47dd31c3587343f33a0a52d76b95de974c9c9e",
+      "mode": "100644",
+      "bytes": 10222
+    },
+    {
+      "path": "demo.sh",
+      "sha": "2a577a1778402946ad10bb18fca45a7cd3b95bdd",
+      "mode": "100644",
+      "bytes": 644
+    },
+    {
+      "path": "hyps/deeplab_res50.yaml",
+      "sha": "923a475e47daee43411dcb6d04c3e2a6df726561",
+      "mode": "100644",
+      "bytes": 542
+    },
+    {
+      "path": "models/DeepLabV3Plus_Pytorch/LICENSE",
+      "sha": "f3a59ca920ea4beabb91090a0d3e9bc573973d73",
+      "mode": "100644",
+      "bytes": 1069
+    },
+    {
+      "path": "models/DeepLabV3Plus_Pytorch/README.md",
+      "sha": "643ec683ee1e42ede96827221d5a828f208a9ecb",
+      "mode": "100644",
+      "bytes": 10588
+    },
+    {
+      "path": "models/DeepLabV3Plus_Pytorch/__init__.py",
+      "sha": "7a03d07581fdb1e50a740c6d1e2285b19e28368c",
+      "mode": "100644",
+      "bytes": 382
+    },
+    {
+      "path": "models/DeepLabV3Plus_Pytorch/metrics/__init__.py",
+      "sha": "7042c873090bcd41d3421d8a4932e3a7ace9441d",
+      "mode": "100644",
+      "bytes": 60
+    },
+    {
+      "path": "models/DeepLabV3Plus_Pytorch/metrics/stream_metrics.py",
+      "sha": "7e89a00bd22c577fc327dadc0ba66527d0abd66d",
+      "mode": "100644",
+      "bytes": 3695
+    },
+    {
+      "path": "models/DeepLabV3Plus_Pytorch/network/__init__.py",
+      "sha": "ad24f3360b6ebbfb837304a55ad5bbe9e72450df",
+      "mode": "100644",
+      "bytes": 71
+    },
+    {
+      "path": "models/DeepLabV3Plus_Pytorch/network/_deeplab.py",
+      "sha": "15c6e15ef259407e62092dbfc18cb961535b5c0c",
+      "mode": "100644",
+      "bytes": 6720
+    },
+    {
+      "path": "models/DeepLabV3Plus_Pytorch/network/backbone/__init__.py",
+      "sha": "2fe6e12b1e685f588b5984685d7bcfeee7446f13",
+      "mode": "100644",
+      "bytes": 92
+    },
+    {
+      "path": "models/DeepLabV3Plus_Pytorch/network/backbone/hrnetv2.py",
+      "sha": "a33c6f2624e7e0a0e9b8e4d6e738c5edd984bbd6",
+      "mode": "100644",
+      "bytes": 14495
+    },
+    {
+      "path": "models/DeepLabV3Plus_Pytorch/network/backbone/mobilenetv2.py",
+      "sha": "234dbc7f95999c9a76f771a4b5148fc0e943c5ba",
+      "mode": "100644",
+      "bytes": 7035
+    },
+    {
+      "path": "models/DeepLabV3Plus_Pytorch/network/backbone/resnet.py",
+      "sha": "4de33137f1f4e70cd0fc8d12cfd51c7f6e8a3f7d",
+      "mode": "100644",
+      "bytes": 13737
+    },
+    {
+      "path": "models/DeepLabV3Plus_Pytorch/network/backbone/xception.py",
+      "sha": "8e7012de707b77a1714da7878f733dd7f60fdd32",
+      "mode": "100644",
+      "bytes": 9341
+    },
+    {
+      "path": "models/DeepLabV3Plus_Pytorch/network/modeling.py",
+      "sha": "ecaf384eb3980de015051c5daa48b96e6b9afea0",
+      "mode": "100644",
+      "bytes": 10066
+    },
+    {
+      "path": "models/DeepLabV3Plus_Pytorch/network/utils.py",
+      "sha": "7d797daf9a19eae97ee26469d00ee30ea29c7b91",
+      "mode": "100644",
+      "bytes": 4417
+    },
+    {
+      "path": "models/DeepLabV3Plus_Pytorch/utils/__init__.py",
+      "sha": "172d9f83a0c16ede458172f9345e86cbdc529425",
+      "mode": "100644",
+      "bytes": 113
+    },
+    {
+      "path": "models/DeepLabV3Plus_Pytorch/utils/ext_transforms.py",
+      "sha": "6bcadbb7acfac3bc879c0098882b9772734c4b2c",
+      "mode": "100644",
+      "bytes": 20828
+    },
+    {
+      "path": "models/DeepLabV3Plus_Pytorch/utils/loss.py",
+      "sha": "64a5f542cf24c407d3394d33a5ba141fcbda6a5b",
+      "mode": "100644",
+      "bytes": 721
+    },
+    {
+      "path": "models/DeepLabV3Plus_Pytorch/utils/scheduler.py",
+      "sha": "65ffcec807e170d1a581a71a72561a1407bb95b8",
+      "mode": "100644",
+      "bytes": 509
+    },
+    {
+      "path": "models/DeepLabV3Plus_Pytorch/utils/utils.py",
+      "sha": "20a1d90f663b21e2feafb68a8cc47db3ed7d88fe",
+      "mode": "100644",
+      "bytes": 1008
+    },
+    {
+      "path": "models/DeepLabV3Plus_Pytorch/utils/visualizer.py",
+      "sha": "d1280e2f7eacab47c864de81d8db55acb990a13a",
+      "mode": "100644",
+      "bytes": 2782
+    },
+    {
+      "path": "models/__init__.py",
+      "sha": "80b9fec033a4dbfa27d83a8d7439be38000dcbc2",
+      "mode": "100644",
+      "bytes": 147
+    },
+    {
+      "path": "models/base.py",
+      "sha": "7abde64ac61caeb79821ce263827c8dbbce5f751",
+      "mode": "100644",
+      "bytes": 927
+    },
+    {
+      "path": "models/common.py",
+      "sha": "2fd20ba8aeb01f50ea01c3cdf67020bd26451ed4",
+      "mode": "100644",
+      "bytes": 1976
+    },
+    {
+      "path": "models/dcm.py",
+      "sha": "9ed1cbf1e711431f3e60ea17a10e78d1f1923532",
+      "mode": "100644",
+      "bytes": 4182
+    },
+    {
+      "path": "models/deeplabv3.py",
+      "sha": "a2e013a6b29dc82c5624ac31b4f3b036ac7251ab",
+      "mode": "100644",
+      "bytes": 1701
+    },
+    {
+      "path": "models/dpe.py",
+      "sha": "1856030e592c4ac75b18966643f6caa55cf14b50",
+      "mode": "100644",
+      "bytes": 3627
+    },
+    {
+      "path": "models/evaluator.py",
+      "sha": "b80c8e5cf06566426bf752bd286dd25514c5bc40",
+      "mode": "100644",
+      "bytes": 984
+    },
+    {
+      "path": "models/lpe.py",
+      "sha": "b65998063b0dc574c4b392266cd833e47268128c",
+      "mode": "100644",
+      "bytes": 2868
+    },
+    {
+      "path": "models/model.py",
+      "sha": "4ea0ac644293c7d01febe847aa65ed81a6bea7b3",
+      "mode": "100644",
+      "bytes": 336
+    },
+    {
+      "path": "models/pdaf.py",
+      "sha": "d54469206af282008f15f37b358fb8a81c1ced12",
+      "mode": "100644",
+      "bytes": 3409
+    },
+    {
+      "path": "requirements.txt",
+      "sha": "7355b63568062645890a61e2f08a93449af979e0",
+      "mode": "100644",
+      "bytes": 5815
+    },
+    {
+      "path": "run.py",
+      "sha": "6e1b778aa1e3d347287ba1da2d580363c560ff82",
+      "mode": "100755",
+      "bytes": 11042
+    },
+    {
+      "path": "transforms/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "transforms/joint_transforms.py",
+      "sha": "3f52816585aa95008b6150476e191a7fd6db309a",
+      "mode": "100644",
+      "bytes": 25471
+    },
+    {
+      "path": "transforms/joint_transforms2.py",
+      "sha": "507af009a71770d0a1dfe9dba4bba3f13f754c2f",
+      "mode": "100644",
+      "bytes": 28973
+    },
+    {
+      "path": "transforms/transforms.py",
+      "sha": "e638fe550acbcf618662ee27fa3b7f0c056d49db",
+      "mode": "100644",
+      "bytes": 12026
+    },
+    {
+      "path": "utils/__init__.py",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "mode": "100644",
+      "bytes": 0
+    },
+    {
+      "path": "utils/attr_dict.py",
+      "sha": "b97d95d8eb965386678f1c745fc5845e16568496",
+      "mode": "100644",
+      "bytes": 2466
+    },
+    {
+      "path": "utils/misc.py",
+      "sha": "85eca770591572c72476ace0e474f864fbbfa41d",
+      "mode": "100644",
+      "bytes": 3759
+    },
+    {
+      "path": "utils/my_data_parallel.py",
+      "sha": "cf23e54d697ae8ac0fc712f4d8123e2bf118d427",
+      "mode": "100644",
+      "bytes": 8606
+    }
+  ],
+  "metadata_files": [
+    "SOURCE.md",
+    "UPSTREAM_COMMIT.txt"
+  ],
+  "provenance_file": "SOURCE.md"
+}

@@ -1,0 +1,6 @@
+Original source: https://github.com/pdaf-iccv/PDAF
+Resolved source: https://github.com/pdaf-iccv/PDAF
+Imported upstream SHA: 91cbb9673d48d56bf77a8016c3f084a7b086fa06
+Branch: main
+Scope: all tracked files
+Snapshot checked on: 2026-12-03
